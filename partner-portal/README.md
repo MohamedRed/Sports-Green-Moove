@@ -2,6 +2,15 @@
 
 ## Current Publication Policy
 
+The 6dcc Android ordinary command reaches its unchanged twelve-minute host limit
+after 291 starts and 290 ends out of 354 cases. The separate replay and eleven
+focused jobs pass; they do not repair the incomplete ordinary gate. An independent
+bounded reader is prepared to retain the existing hashed timing callbacks; local
+process/privacy checks pass and actual CI timing analysis remains pending.
+Publish one short incomplete-Android note, preserving all historical outcomes,
+flows, dates, media, tours, blockers and public access. No physical, provider,
+tracking or release claim is added. See `android-clock-observer-2026-12-04`.
+
 The dd09 iPhone gate builds and executes all eleven cases: nine pass; the parent
 cancellation query and older Connect-label query fail. The actual snapshot shows
 the cancellation button with its row's identifier. Add explicit row containment,

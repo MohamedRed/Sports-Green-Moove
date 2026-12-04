@@ -6,7 +6,7 @@ import {bookingDateVisualProgress} from './booking-date-visual-flow.mjs';
 import {formFeedbackVisualProgress} from './form-feedback-visual-flow.mjs';
 import {paymentReturnIncidentProgress} from './payment-return-incident.mjs';
 import {compatibleSecurityProgress} from './compatible-security-patches.mjs';
-import {androidCutoffProgress} from './android-cutoff-recheck.mjs';
+import {androidCutoffProgressHistory} from './android-clock-observer-progress.mjs';
 import {nativeCopyProgress} from './native-copy-recheck.mjs';
 import {iosMvpProgress} from './ios-mvp-baseline.mjs';
 import {iosSearchSafetyProgress} from './ios-search-safety.mjs';
@@ -133,6 +133,7 @@ import {teamAlertProgress} from './team-alerts.mjs';
 
 export const currentProgress = [
   ...productionReleaseProgress,
+  ...androidCutoffProgressHistory,
   ...latestReleaseProgress,
   iosProfileCityProgress,
   iosMembershipProgress,
@@ -164,7 +165,6 @@ export const currentProgress = [
   iosSearchSafetyProgress,
   iosMvpProgress,
   nativeCopyProgress,
-  androidCutoffProgress,
   compatibleSecurityProgress,
   paymentReturnIncidentProgress,
   formFeedbackVisualProgress,
