@@ -40,6 +40,7 @@ on:
       - "tests/capture-window-calibration.test.mjs"
       - "tests/android-junit-transcript.test.mjs"
       - "tests/ordinary-process-observation.mjs"
+      - "tests/ordinary-clock-stream.test.mjs"
       - "tests/ordinary-case-timing.mjs"
       - "tests/fixtures/ordinary-case-timing/**"
       - "scripts/qa/check-ordinary-case-timing.mjs"
@@ -223,6 +224,7 @@ on:
       - "tests/capture-window-calibration.test.mjs"
       - "tests/android-junit-transcript.test.mjs"
       - "tests/ordinary-process-observation.mjs"
+      - "tests/ordinary-clock-stream.test.mjs"
       - "tests/ordinary-case-timing.mjs"
       - "tests/fixtures/ordinary-case-timing/**"
       - "scripts/qa/check-ordinary-case-timing.mjs"
@@ -440,7 +442,7 @@ jobs:
         run: node --test tests/hosted-android-disk.test.mjs
 
       - name: Validate preinstalled full-matrix APKs and complete raw JUnit inventory
-        run: node --test tests/android-junit-transcript.test.mjs tests/android-matrix-preparation.test.mjs tests/manual-trip-components.test.mjs
+        run: node --test tests/android-junit-transcript.test.mjs tests/android-matrix-preparation.test.mjs tests/manual-trip-components.test.mjs tests/ordinary-clock-stream.test.mjs
 
       - name: Validate membership cursor regression and client decoder evidence
         run: node --test tests/membership-cursor-contract.test.mjs

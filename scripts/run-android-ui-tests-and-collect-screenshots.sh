@@ -26,7 +26,7 @@ trap restore_test_store EXIT
 export SGM_PREINSTALLED_TEST_APKS_RECEIPT="$device_receipt"
 
 set +e
-node "$repo_root/scripts/qa/run-ordinary-android-ui.mjs"
+node "$repo_root/scripts/qa/observe-and-run-ordinary-android-ui.mjs"
 test_status=$?
 set -e
 
