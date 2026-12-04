@@ -8,6 +8,7 @@ import {parseDocument} from 'yaml';
 import {network959Folder, network959Identity, validateNetwork959Evidence} from '../scripts/qa/native-network-959-evidence.mjs';
 import {content} from '../partner-portal/content.mjs';
 import {withoutHostDnsSteps} from './helpers/host-dns-workload.mjs';
+import {withoutOrdinaryClockChecks, withoutOrdinaryClockLauncher} from './helpers/ordinary-clock-workload.mjs';
 
 const root = resolve(import.meta.dirname, '..'), sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const read = path => readFileSync(resolve(root, path), 'utf8');
@@ -35,14 +36,16 @@ for (const [file, change] of [
 test('the full-matrix candidate adds only the existing passive prerequisite, preserving every original command', () => {
   const source = JSON.parse(read(network959Folder + 'source-sha256.json'));
   const path = 'scripts/run-android-ui-tests-and-collect-screenshots.sh';
-  const before = read('docs/release/evidence/source-archive/' + source.baseline[path] + '.txt'), current = read(path);
+  const before = read('docs/release/evidence/source-archive/' + source.baseline[path] + '.txt');
+  const current = withoutOrdinaryClockLauncher(read(path));
   const added = 'node "$repo_root/scripts/qa/wait-disposable-wifi.mjs" "$output_dir/network-readiness" || exit 1\n';
   assert.equal(current.split(added).length, 2); assert.equal(current.replace(added, ''), before);
   assert(current.indexOf('wait-disposable-wifi.mjs') < current.indexOf('configure-continuous-disposable.mjs'));
   assert(current.indexOf('observe-network-bootstrap.mjs') < current.indexOf('wait-disposable-wifi.mjs'));
   const workflowPath = '.github/workflows/native-ci.yml';
   const original = parseDocument(read('docs/release/evidence/source-archive/' + source.baseline[workflowPath] + '.txt')).toJSON();
-  const workflow = parseDocument(read(workflowPath)).toJSON(); assert.deepEqual(withoutHostDnsSteps(workflow.jobs), original.jobs);
+  const workflow = parseDocument(read(workflowPath)).toJSON();
+  assert.deepEqual(withoutHostDnsSteps(withoutOrdinaryClockChecks(workflow.jobs)), original.jobs);
   assert.equal(workflow.jobs['android-native-ui']['timeout-minutes'], 50);
 });
 test('the public note describes success and the separate incomplete run without technical names or new media', () => {

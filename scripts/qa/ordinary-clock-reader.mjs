@@ -34,10 +34,11 @@ function line(value) {
     row = parseOrdinaryClockLine(value);
   } catch { return failed('INVALID_CLOCK_LINE'); }
   if (!row) return;
-  const bytes = Buffer.byteLength(value + '\n');
+  const retainedLine = `I/SGMOrdinaryTiming( ${row.pid}): ${JSON.stringify(row.record)}\n`;
+  const bytes = Buffer.byteLength(retainedLine);
   if (rows.length >= clockLimits.records || retainedBytes + bytes > clockLimits.retainedBytes)
     return failed('RETAINED_LIMIT');
-  try { writeFileSync(fd, value + '\n'); }
+  try { writeFileSync(fd, retainedLine); }
   catch (error) { return failed(code(error)); }
   retainedBytes += bytes; rows.push(row);
   if (row.record.event === 'limit-reached') stop('producer-limit');

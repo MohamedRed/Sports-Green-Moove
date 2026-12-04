@@ -67,6 +67,7 @@ function fixture(t, { status = 0, invalid = false, oversized = false, missingRea
     "fs.writeFileSync(config.pidFile, String(process.pid));",
     "const rows = []; for (let i = 1; i <= 708; i++) rows.push('I/SGMOrdinaryTiming( 321): ' + JSON.stringify({schemaVersion:1, scope:" +
       JSON.stringify(clockScope) + ", sequence:i,event:i%2?'started':'finished',elapsedMs:i*10,caseSha256:'a'.repeat(64)}));",
+    "rows[0] = rows[0].replace('{', '{\"caseSha256\":\"PRIVATE_TEST_VALUE\",');",
     "const output = config.oversized ? 'PRIVATE_TEST_VALUE'.repeat(200) : config.invalid ? 'I/SGMOrdinaryTiming( 321): {\"password\":\"PRIVATE_TEST_VALUE\"}\\n' : rows.join('\\n')+'\\n';",
     "process.stderr.write('PRIVATE_TEST_VALUE');",
     "process.stdout.write(output, () => fs.writeFileSync(config.ready, 'ready'));",
@@ -107,6 +108,7 @@ for (const status of [0, 7]) test('independent reader retains early and late eve
     assert.equal(result.observer.clocks.completedClocks, 354);
     assert.equal(result.observer.clocks.prefixConsistent, true);
     const retained = readFileSync(join(f.directory, 'ordinary-clock-stream.log'), 'utf8').trim().split('\n');
+    assert(!retained.some(line => line.includes('PRIVATE_TEST_VALUE')));
     assert.equal(parseOrdinaryClockLine(retained[0]).record.sequence, 1);
     assert.equal(parseOrdinaryClockLine(retained.at(-1)).record.sequence, 708);
     assert.equal(readFileSync(f.calls, 'utf8'), 'called\n');

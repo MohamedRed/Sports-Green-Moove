@@ -7,6 +7,7 @@ import { parseDocument } from 'yaml';
 import { fileURLToPath } from 'node:url';
 import { validateFlowCheckRecoveryEvidence } from '../scripts/qa/flow-check-recovery-evidence.mjs';
 import { childPhoneStartupAttempt } from '../partner-portal/progress-2026-10-26.mjs';
+import { withoutOrdinaryClockCheckArgument } from './helpers/ordinary-clock-workload.mjs';
 
 const file = new URL('../.github/workflows/web-integration-smoke.yml', import.meta.url);
 const workflow = parseDocument(readFileSync(file, 'utf8')).toJSON();
@@ -18,7 +19,7 @@ test('original terminal CI outcomes and the zero-checkpoint phone attempt remain
 });
 
 test('all 111 original workload steps retain their exact commands, environments, IDs and multiplicity', () => {
-  const rows = smokeGroups.flatMap(key => workflow.jobs[key].steps)
+  const rows = withoutOrdinaryClockCheckArgument(smokeGroups.flatMap(key => workflow.jobs[key].steps))
     .filter(step => step.run && !setup.has(step.name) && step.name !== 'Validate complete smoke partitioning' &&
       step.name !== 'Test child contact discovery through verified-parent approval')
     .filter(step => step.name !== 'Test primary capture observation protocol')
@@ -230,7 +231,7 @@ test('the unchanged required check only succeeds after all three complete groups
 });
 
 test('the timeout correction preserves every current workload and artifact upload byte-for-byte', () => {
-  const currentSteps = smokeGroups.flatMap(key => workflow.jobs[key].steps);
+  const currentSteps = withoutOrdinaryClockCheckArgument(smokeGroups.flatMap(key => workflow.jobs[key].steps));
   assert.deepEqual(currentSteps.filter(step => step.name === 'Verify exact publication price input'),
     [{name: 'Verify exact publication price input', run: 'node scripts/qa/check-publication-price.mjs && node --test tests/publication-price-input.test.mjs'}]);
   assert.deepEqual(currentSteps.filter(step => step.name === 'Verify iPhone navigation viewport'),
