@@ -48,3 +48,11 @@ workflow command passed 146 checks, including all seventeen clock-stream cases.
 Actual device emission and cause analysis for this candidate remain pending CI.
 Web Integration Smoke and Native CI run the same added checks. No production,
 Terraform, billing, provider credentials or app UI changes are involved.
+
+The first diagnostic commit, `171fa7f7`, also exposed an older host-DNS workflow
+contract that rejected the additional validation command. The corrected contract
+accepts only that exact added test argument before comparing every original job
+and step with its archived workflow. Negative checks still reject altered test
+commands, duplicate arguments, conditional skipping and ignored failures. All 48
+combined DNS and clock checks pass locally. This contract correction does not
+change the Android runner or explain its timeout.
