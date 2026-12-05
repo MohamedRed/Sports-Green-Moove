@@ -13,6 +13,7 @@ import { matrixRendererConfiguration } from '../scripts/qa/select-matrix-rendere
 import {nativeTimeoutFolder, validateNativeTimeout, validateNativeBudgetFollowup} from '../scripts/qa/native-timeout-evidence.mjs';
 import {nativeBudgetExecutionFolder, validateNativeBudgetExecution} from '../scripts/qa/native-budget-execution-evidence.mjs';
 import {withoutHostDnsSteps} from './helpers/host-dns-workload.mjs';
+import {withoutAndroidGradleDependencyCache} from './helpers/android-gradle-workload.mjs';
 
 test('the executed fifty-minute budget retains the terminal primary-copy failure and independently restored device', () => {
   assert.deepEqual(validateNativeBudgetExecution(new URL('..', import.meta.url).pathname),
@@ -42,7 +43,8 @@ test('bounded preparation headroom and capacity reservation preserve every origi
   assert.deepEqual(validateNativeBudgetFollowup(new URL('..', import.meta.url).pathname),
     {fullGatePassed: true, groups: 37, nativeCases: 40, primaryCopies: 17, newBudgetApplied: false, releaseAccepted: false});
   const prior = YAML.parse(read(nativeTimeoutFolder + 'source-native-ci.yml.txt')).jobs['android-native-ui'];
-  const current = withoutHostDnsSteps(YAML.parse(read('.github/workflows/native-ci.yml')).jobs)['android-native-ui'];
+  const withCache = YAML.parse(read('.github/workflows/native-ci.yml')).jobs;
+  const current = withoutHostDnsSteps(withoutAndroidGradleDependencyCache(withCache, 'android-native-ui'))['android-native-ui'];
   const {'timeout-minutes': oldLimit, ...oldBody} = prior, {'timeout-minutes': newLimit, ...newBody} = current;
   const capacityName = 'Reserve disk space for the unchanged disposable Android device';
   assert.deepEqual(newBody.steps.filter(step => step.name === capacityName),
@@ -143,7 +145,17 @@ test('renderer CLI writes exact options once and refuses invalid modes without c
 test('both APK pairs compile and stage before device boot without an in-device rebuild', () => {
   const workflow = YAML.parse(read('.github/workflows/native-ci.yml'));
   const steps = workflow.jobs['android-native-ui'].steps;
+  const javaIndex = steps.findIndex((step) => step.uses === 'actions/setup-java@v6');
+  assert(javaIndex >= 0);
+  const java = steps[javaIndex].with;
+  const focused = YAML.parse(read('.github/workflows/native-focused-ui.yml'));
+  const focusedJava = focused.jobs['focused-case'].steps.find((step) => step.uses === 'actions/setup-java@v5').with;
+  assert.equal(java.cache, 'gradle');
+  assert.equal(java['cache-read-only'], true);
+  assert.equal(java['cache-jdk'], false);
+  assert.equal(java['cache-dependency-path'], focusedJava['cache-dependency-path']);
   const buildIndex = steps.findIndex((step) => step.name === 'Compile app and tests before starting the disposable device');
+  assert(javaIndex < buildIndex);
   const bootIndex = steps.findIndex((step) => step.uses === 'reactivecircus/android-emulator-runner@v2');
   assert(buildIndex > steps.findIndex((step) => step.uses === 'android-actions/setup-android@v4'));
   assert(buildIndex < bootIndex); assert.equal(steps[buildIndex]['continue-on-error'], undefined);

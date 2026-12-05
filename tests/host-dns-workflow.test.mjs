@@ -5,6 +5,7 @@ import {resolve} from 'node:path';
 import test from 'node:test';
 import {parseDocument} from 'yaml';
 import {withoutHostDnsSteps, hostDnsTestStep} from './helpers/host-dns-workload.mjs';
+import {withoutAndroidGradleDependencyCache} from './helpers/android-gradle-workload.mjs';
 import {withoutOrdinaryClockChecks} from './helpers/ordinary-clock-workload.mjs';
 
 const root = resolve(import.meta.dirname, '..'), read = path => readFileSync(resolve(root, path), 'utf8');
@@ -17,8 +18,8 @@ const original = baseline('65fa9f5a78a300dcbfbcde419f498f288efb7cae4a5916c261ffd
 const focusedOriginal = baseline('a4f5be5c3bf78554a2ccd74beed7f7849f1c0afb97d9db1b04c1cebe52be20eb');
 test('both existing network cases add only passive pre-launch observation, with every original job and case preserved', () => {
   const main = workflow('.github/workflows/native-ci.yml'), focused = workflow('.github/workflows/native-focused-ui.yml');
-  assert.deepEqual(withoutHostDnsSteps(withoutOrdinaryClockChecks(main.jobs)), original.jobs);
-  assert.deepEqual(withoutHostDnsSteps(focused.jobs, true), focusedOriginal.jobs);
+  assert.deepEqual(withoutHostDnsSteps(withoutOrdinaryClockChecks(withoutAndroidGradleDependencyCache(main.jobs, 'android-native-ui'))), original.jobs);
+  assert.deepEqual(withoutHostDnsSteps(withoutAndroidGradleDependencyCache(focused.jobs, 'focused-case'), true), focusedOriginal.jobs);
   assert.equal(main.jobs['android-native-ui']['timeout-minutes'], 50);
   assert.equal(focused.jobs['focused-case']['timeout-minutes'], 25);
 });
@@ -26,6 +27,7 @@ test('the workflow contract rejects extra phones, resolver overrides, skips, cha
   const jobs = workflow('.github/workflows/native-ci.yml').jobs;
   for (const change of [
     jobs => jobs['android-native-ui']['timeout-minutes'] = 51,
+    jobs => jobs['android-native-ui'].steps.find(row => row.uses === 'actions/setup-java@v6').with['cache-read-only'] = false,
     jobs => jobs['android-native-ui'].steps.find(row => row.name === 'Run Android Compose UI tests').with['emulator-options'] += ' -dns-server 8.8.8.8',
     jobs => jobs['android-native-ui'].steps.find(row => row.name === 'Observe host DNS before disposable launch').if = 'false',
     jobs => jobs['android-native-ui'].steps.find(row => row.name === 'Observe host DNS before disposable launch')['continue-on-error'] = true,
@@ -37,15 +39,16 @@ test('the workflow contract rejects extra phones, resolver overrides, skips, cha
     jobs => jobs['native-ui-coverage'].steps.find(row => row.name.startsWith('Validate preinstalled full-matrix'))['continue-on-error'] = true,
   ]) {
     const changed = structuredClone(jobs); change(changed);
-    assert.throws(() => assert.deepEqual(withoutHostDnsSteps(withoutOrdinaryClockChecks(changed)), original.jobs));
+    assert.throws(() => assert.deepEqual(withoutHostDnsSteps(withoutOrdinaryClockChecks(withoutAndroidGradleDependencyCache(changed, 'android-native-ui'))), original.jobs));
   }
   const focused = workflow('.github/workflows/native-focused-ui.yml').jobs;
   for (const change of [
     jobs => jobs['focused-case'].strategy.matrix.case.push('another-phone'),
+    jobs => jobs['focused-case'].steps.find(row => row.uses === 'actions/setup-java@v5').with.cache = 'maven',
     jobs => jobs['focused-case'].steps.find(row => row.name === 'Observe host DNS before disposable launch').if = 'true',
   ]) {
     const changed = structuredClone(focused); change(changed);
-    assert.throws(() => assert.deepEqual(withoutHostDnsSteps(changed, true), focusedOriginal.jobs));
+    assert.throws(() => assert.deepEqual(withoutHostDnsSteps(withoutAndroidGradleDependencyCache(changed, 'focused-case'), true), focusedOriginal.jobs));
   }
 });
 test('web verification runs the same bounded host tests as native coverage without replacing any older workload', () => {

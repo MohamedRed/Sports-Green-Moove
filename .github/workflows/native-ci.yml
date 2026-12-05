@@ -193,6 +193,7 @@ on:
       - "scripts/qa/*host-dns*.mjs"
       - "tests/host-dns-*.test.mjs"
       - "tests/helpers/host-dns-*.mjs"
+      - "tests/helpers/android-gradle-workload.mjs"
       - "tests/full-matrix-network-prerequisite.test.mjs"
       - "scripts/qa/wait-disposable-wifi.mjs"
       - "scripts/qa/disposable-wifi-readiness.mjs"
@@ -378,6 +379,7 @@ on:
       - "scripts/qa/*host-dns*.mjs"
       - "tests/host-dns-*.test.mjs"
       - "tests/helpers/host-dns-*.mjs"
+      - "tests/helpers/android-gradle-workload.mjs"
       - "tests/full-matrix-network-prerequisite.test.mjs"
       - "scripts/qa/wait-disposable-wifi.mjs"
       - "scripts/qa/disposable-wifi-readiness.mjs"
@@ -541,11 +543,18 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: Set up JDK
-        uses: actions/setup-java@v5
+      - name: Set up JDK and restore Android dependencies
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
+          cache: gradle
+          cache-jdk: false
+          cache-read-only: true
+          cache-dependency-path: |
+            android/**/*.gradle.kts
+            android/**/gradle.properties
+            android/**/gradle-wrapper.properties
 
       - name: Set up Node for isolated app flows
         uses: actions/setup-node@v6
