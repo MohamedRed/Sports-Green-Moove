@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'booking', title: 'Un téléphone de test est de nouveau accessible',
+    text: 'L’application s’ouvre et revient après une mise en arrière-plan ou un arrêt forcé. Le mode hors ligne a pu être activé puis désactivé. Les essais connectés et le suivi simultané restent à vérifier.',
+    source: 'docs/release/evidence/android-app-live-reactivation-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'booking', title: 'L’accès aux téléphones de test doit être rétabli',
     text: 'Le service de test demande de réactiver l’accès aux appareils avant de lancer une session. Les essais connectés attendent aussi le déploiement de la mise à jour du service en ligne.',
     source: 'docs/release/evidence/provider-prerequisite-review-2026-10-28/README.md' },

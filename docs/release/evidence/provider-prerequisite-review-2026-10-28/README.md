@@ -58,3 +58,7 @@ requires Team Pro or above to run concurrent devices in one Chrome tab. A
 single-device session would cover only scenarios that do not require a driver,
 child and parent session to remain active together. The production backend
 prerequisites are tracked in the [authenticated inventory](../production-routing-recheck-2026-12-05/README.md).
+
+Later on 5 December, App Live showed an active subscription and the existing
+test app launched on one Pixel 10. Add Device still presented a Team Pro offer.
+See the [reactivation and device check](../android-app-live-reactivation-2026-12-05/README.md).
