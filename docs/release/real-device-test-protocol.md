@@ -95,6 +95,10 @@ started an isolated ride and recorded both simulated points in the backend.
 The ride screen still displayed an old-position warning after the second
 point arrived. Live display remains an open prerequisite on this route.
 
+The [authenticated readback check](evidence/android-driver-position-readback-2026-12-05/README.md)
+returned the fresh point to the driver and parent in the isolated backend.
+The device preflight still requires a live update with the ride screen open.
+
 To diagnose that prerequisite on a disposable Android phone, use an
 isolated debug build compiled with `SGM_LOCAL_RIDE_TRACE=true` and the
 same approved loopback host. The [build audit](evidence/android-ride-trace-build-2026-12-05/README.md)

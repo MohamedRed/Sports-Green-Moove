@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'tracking', title: 'Le service renvoie la nouvelle position au conducteur',
+    text: 'Le conducteur et le parent reçoivent la même position récente lorsqu’ils consultent le trajet de test. L’écran du conducteur reste à vérifier lors des mises à jour en direct.',
+    source: 'docs/release/evidence/android-driver-position-readback-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'booking', title: 'Un téléphone de test est de nouveau accessible',
     text: 'L’application s’ouvre et revient après une mise en arrière-plan ou un arrêt forcé. Le mode hors ligne a pu être activé puis désactivé. Les essais connectés et le suivi simultané restent à vérifier.',
     source: 'docs/release/evidence/android-app-live-reactivation-2026-12-05/README.md' },

@@ -26,12 +26,35 @@ async function runChecks() {
   assert.deepEqual(selected.observation, { vehicleAgeMs: null, childAgeMs: null, vehicleHasPoint: false,
     childHasPoint: false, vehicleSource: null, childSource: null });
   record('missing-point-remains-explicitly-unverified');
-  await call('writeLocationBatch', driver, { updates: [{ rideSessionId: first.rideSessionId, role: 'driver',
-    lat: 50.715, lng: 4.612, accuracyM: 8, capturedAt: Date.now() - 30_000 }] });
+  const writeVehicle = async (point) => {
+    const result = await call('writeLocationBatch', driver, { updates: [{ rideSessionId: first.rideSessionId,
+      role: 'driver', accuracyM: 8, ...point }] });
+    assert.equal(result.written, 1);
+    assert.equal(result.receipts[0].status, 'written');
+  };
+  const olderPoint = { lat: 50.714, lng: 4.611, capturedAt: Date.now() - 125_000 };
+  await writeVehicle(olderPoint);
+  const staleDriver = (await call('getActiveRide', driver, { rideSessionId: first.rideSessionId })).ride;
+  assert.equal(staleDriver.rideSessionId, first.rideSessionId);
+  assert.equal(staleDriver.driverUserId, driver.uid);
+  assert.equal(staleDriver.stale, true);
+  assert.deepEqual(staleDriver.vehiclePoint, { ...olderPoint, source: 'nativeFallback' });
+  assert(staleDriver.observation.vehicleAgeMs >= 125_000);
+
+  const newerPoint = { lat: 50.715, lng: 4.612, capturedAt: Date.now() - 30_000 };
+  await writeVehicle(newerPoint);
   const fresh = (await call('getActiveRide', parent, { rideSessionId: first.rideSessionId })).ride;
   assert(fresh.observation.vehicleAgeMs >= 30_000 && fresh.observation.vehicleAgeMs < 60_000);
   assert.equal(fresh.observation.vehicleHasPoint, true); assert.equal(fresh.observation.vehicleSource, 'nativeFallback');
   assert.equal(fresh.stale, false); record('server-returns-capture-age-for-monotonic-client-aging');
+  const freshDriver = (await call('getActiveRide', driver, { rideSessionId: first.rideSessionId })).ride;
+  assert.equal(freshDriver.rideSessionId, first.rideSessionId);
+  assert.equal(freshDriver.driverUserId, driver.uid);
+  assert.equal(freshDriver.stale, false);
+  assert.deepEqual(freshDriver.vehiclePoint, { ...newerPoint, source: 'nativeFallback' });
+  assert.deepEqual(freshDriver.vehiclePoint, fresh.vehiclePoint);
+  assert(freshDriver.observation.vehicleAgeMs >= 30_000 && freshDriver.observation.vehicleAgeMs < 60_000);
+  record('driver-and-parent-read-the-newer-vehicle-point');
   await auth.createUser({ uid: 'qa-ride-observer-outsider', email: 'ride-outsider@example.test', password: process.env.SGM_QA_PASSWORD });
   const outsider = await signIn('ride-outsider@example.test');
   await denied('getActiveRide', outsider, { rideSessionId: first.rideSessionId }, 'PERMISSION_DENIED');
@@ -60,4 +83,4 @@ let report;
 try { report = await runChecks(); }
 finally { await deleteApp(getApp()); }
 writeFileSync(process.env.SGM_LOCAL_FLOW_OUTPUT, JSON.stringify({ ...report, adminClientClosed: true }, null, 2) + '\n', { flag: 'wx' });
-console.log('Seven actual ride-observer callable groups passed; native UI and physical GPS remain separate.');
+console.log(`${report.checks.length} ride-observer callable groups passed.`);
