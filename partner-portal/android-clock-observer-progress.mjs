@@ -24,6 +24,12 @@ export const androidFullGateProgress = {
   source: 'docs/release/evidence/android-full-gate-c589695d-2026-12-05/README.md',
 };
 
+export const androidCaptureTransferProgress = {
+  date: '2026-12-05', flow: 'publication', title: 'La copie des captures s’interrompt après la confirmation du parent',
+  text: 'La confirmation passe en simulation. La première copie échoue, puis les captures sont récupérées. Le simulateur était le même lors des vérifications avant et après la coupure.',
+  source: 'docs/release/evidence/android-matrix-copy-recheck-2026-12-05/guest-recovery-observation.md',
+};
+
 export const androidCutoffProgressHistory = [
   { date: '2026-12-05', flow: 'messages', title: 'Le parent retrouve sa conversation après reconnexion',
     text: 'Sur un même téléphone de test, le parent et le conducteur se connectent à tour de rôle et échangent deux messages. Le parent retrouve le fil à son retour et la lecture de la réponse est enregistrée.',
@@ -31,9 +37,6 @@ export const androidCutoffProgressHistory = [
   { date: '2026-12-05', flow: 'messages', title: 'Le contrôle complet réussit de nouveau en simulation',
     text: 'Sur 354 cas, 299 passent et 55 sont ignorés comme prévu. Les 40 essais complémentaires passent aussi et leurs preuves sont récupérées. Les essais de suivi sur téléphone restent à vérifier.',
     source: 'docs/release/evidence/android-full-gate-1d50ee24-2026-12-05/README.md' },
-  { date: '2026-12-05', flow: 'publication', title: 'La copie des captures s’interrompt après la confirmation du parent',
-    text: 'La confirmation passe en simulation. La première copie échoue, puis les captures sont récupérées. Le simulateur était le même lors des vérifications avant et après la coupure.',
-    source: 'docs/release/evidence/android-matrix-copy-recheck-2026-12-05/guest-recovery-observation.md' },
   { date: '2026-12-05', flow: 'messages', title: 'Le simulateur perd sa connexion pendant la copie des preuves',
     text: 'Dans chacun des quatre passages, 299 cas passent et 55 sont ignorés comme prévu. Le scénario contrôlé réussit avant la coupure pendant la copie de ses preuves. Les scénarios suivants restent à vérifier.',
     source: 'docs/release/evidence/android-matrix-copy-recheck-2026-12-05/FOLLOWUP.md' },

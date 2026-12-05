@@ -39,6 +39,8 @@ import {androidTeamAccessRetryProgress} from './android-team-access-retry.mjs';
 import {androidAppLiveStartupProgress} from './android-app-live-pixel-10.mjs';
 import {androidTeamPhoneCheckpointProgress, androidTeamPhoneRepeatProgress} from './android-team-phone-checkpoint.mjs';
 import {androidTeamDraftReplayProgress} from './android-team-draft-replay.mjs';
+import {sessionRestorationProgress} from './session-restoration-flow.mjs';
+import {androidCaptureTransferProgress} from './android-clock-observer-progress.mjs';
 
 export const latestReleaseProgress = [
   androidTeamPhoneRepeatProgress,
@@ -56,6 +58,8 @@ export const latestReleaseProgress = [
   { date: '2026-12-05', flow: 'child-emergency', title: 'Les onze essais iPhone passent en simulation',
     text: 'Les onze essais d’écran passent sur simulateur, dont l’accès de l’enfant au contact d’urgence. Le suivi en trajet et les notifications restent à vérifier sur téléphone.',
     source: 'docs/release/evidence/ios-fixture-gate-c589695-2026-12-05/README.md' },
+  sessionRestorationProgress,
+  androidCaptureTransferProgress,
   { date: '2026-12-05', flow: 'payments', title: 'La configuration des paiements est vérifiée',
     text: 'Les paiements et virements sont activés. Les notifications de paiement sont configurées et les adresses de retour répondent. Le rapprochement d’un paiement lié à un trajet reste à vérifier.',
     source: 'docs/release/evidence/stripe-production-recheck-2026-12-05.md' },
