@@ -15,7 +15,6 @@ export function createSessionRestorationFlow() {
     summary: 'Le parent retrouve son compte après Réessayer et reste connecté en tournant l’écran, en local.',
     verified: 'L’essai local du 29 octobre passe : erreur visible, Réessayer, puis même compte et profil retrouvés. Deux captures sont ajoutées.',
     remaining: 'Rejouer sur téléphone après une vraie coupure. Les interruptions précédentes restent à expliquer.',
-    rotationRetest: { source: rotationRetest, checkedAt: sessionRestorationProgress.date },
     restorationRecheck: { source: 'docs/release/evidence/session-restoration-transport-2026-10-21/results.json', checkedAt: '2026-10-21' },
     restorationRecovery: { source: 'docs/release/evidence/session-restoration-native-2026-10-21/session-restoration-results.json', checkedAt: '2026-10-21' },
     ui: { source: source + 'session-restoration-results.json', checkedAt: '2026-10-20', groups: ['session-restoration'] },
