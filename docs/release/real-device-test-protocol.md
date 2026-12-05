@@ -54,10 +54,15 @@ showed that the double-tap lock gesture was off and the App Live toolbar
 offered no visible lock or wake control. Verify an actual lock and wake
 cycle on the selected device before using it for `locked_screen_tracking`.
 
-In a [Pixel 10 GPS check](evidence/android-gps-app-live-2026-12-05/README.md),
-App Live resolved the requested location on its map but did not confirm
-that it reached the device. Verify the reported device position before
-starting a scenario that depends on simulated GPS.
+Before starting a scenario that depends on simulated GPS, enter a synthetic
+coordinate in **Change Location → Device GPS** and leave **Set as default**
+unchecked. Use the read-only `dumpsys location` command in App Live ADB
+Shell to confirm that the phone's GPS provider reports that coordinate as
+mock. The [Pixel 10 device check](evidence/android-gps-native-app-live-2026-12-05/README.md)
+confirmed two successive coordinates while App Live still displayed its
+simulation progress message. The earlier
+[city-search session](evidence/android-gps-app-live-2026-12-05/README.md)
+ended without a device reading.
 
 BrowserStack App Automate remains the preferred repeatable automated cloud path
 only when an App Automate subscription is available. Use the inert workflow
