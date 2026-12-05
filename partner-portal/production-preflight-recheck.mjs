@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'tracking', title: 'Le suivi s’actualise sur le téléphone simulé',
+    text: 'Sur l’écran du conducteur, la position passe de 30 secondes à « à l’instant » sans quitter le trajet. Le retard observé sur les deux téléphones de test reste à expliquer.',
+    source: 'docs/release/evidence/android-driver-live-display-ci-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'tracking', title: 'Un deuxième téléphone reproduit le retard du suivi',
     text: 'Le conducteur ouvre le trajet réservé et le service enregistre les deux positions. L’écran reste ouvert et affiche encore une position ancienne après le second envoi.',
     source: 'docs/release/evidence/android-pixel8-live-display-app-live-2026-12-05/README.md' },

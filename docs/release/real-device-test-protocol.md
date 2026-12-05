@@ -103,6 +103,11 @@ The [authenticated readback check](evidence/android-driver-position-readback-202
 returned the fresh point to the driver and parent in the isolated backend.
 The device preflight still requires a live update with the ride screen open.
 
+The [hosted Android emulator](evidence/android-driver-live-display-ci-2026-12-05/README.md)
+verified that the driver's displayed age reset after a second confirmed
+point while the ride stayed open. The BrowserStack connection trace remains
+the open physical-device diagnostic.
+
 To diagnose that prerequisite on a disposable Android phone, use an
 isolated debug build compiled with `SGM_LOCAL_RIDE_TRACE=true` and the
 same approved loopback host. The [build audit](evidence/android-ride-trace-build-2026-12-05/README.md)
