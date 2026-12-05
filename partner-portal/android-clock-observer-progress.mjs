@@ -25,6 +25,9 @@ export const androidFullGateProgress = {
 };
 
 export const androidCutoffProgressHistory = [
+  { date: '2026-12-05', flow: 'messages', title: 'La copie s’interrompt de nouveau en simulation',
+    text: 'Les 354 cas de la première série se terminent, puis la copie des preuves s’interrompt. Dans un essai de messagerie séparé, la connexion mobile du simulateur reste indisponible.',
+    source: 'docs/release/evidence/android-repeat-copy-e1f114ec-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'messages', title: 'Le nouveau contrôle s’arrête pendant une copie',
     text: 'Les 354 cas de la première série se terminent. La connexion au simulateur se coupe pendant la copie des preuves de réservation. Le premier contrôle complet reste disponible dans l’historique.',
     source: 'docs/release/evidence/android-repeat-copy-6af62e3d-2026-12-05/README.md' },
