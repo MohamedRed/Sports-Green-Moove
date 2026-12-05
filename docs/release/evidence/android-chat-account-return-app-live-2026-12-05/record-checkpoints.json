@@ -1,0 +1,57 @@
+{
+  "scope": "single physical Android phone with synthetic booking records",
+  "observedOn": "2026-12-05",
+  "device": {
+    "provider": "BrowserStack App Live",
+    "model": "Google Pixel 8",
+    "osVersion": "Android 14"
+  },
+  "upload": {
+    "name": "app-debug.apk",
+    "version": "0.1.0",
+    "listedDate": "2026-11-17",
+    "installedBytesAttested": false
+  },
+  "isolatedBackendSource": "f0c6c96f50bc2d5843ca39649b79627c45341811",
+  "parentHomeFirstObservationMsAfterSubmit": 4287,
+  "uiAccountOrder": [
+    "parent",
+    "driver",
+    "parent"
+  ],
+  "recordCheckpoints": [
+    {
+      "phase": "ready",
+      "messageCount": 0,
+      "parentReadDriverReply": false,
+      "observedAt": "2026-12-05T19:07:53.747Z"
+    },
+    {
+      "phase": "returned",
+      "messageCount": 2,
+      "parentReadDriverReply": true,
+      "observedAt": "2026-12-05T19:16:53.209Z"
+    }
+  ],
+  "exactSenderAndBookingMatch": true,
+  "backendSubmittedMessages": 0,
+  "capture": {
+    "file": "parent-returned-conversation.png",
+    "width": 1080,
+    "height": 2400,
+    "sha256": "073a6359921fd64a8e115693f67ddf9e42645a83045dd6813714b5f06f7fd7a3"
+  },
+  "cleanup": {
+    "phoneSessionEnded": true,
+    "signedOut": true,
+    "handoffRemoved": true,
+    "localRuntimeRemoved": true,
+    "loopbackPortsClosed": [
+      5001,
+      8080,
+      9000,
+      9099
+    ]
+  },
+  "physicalTrackingAccepted": false
+}

@@ -1,0 +1,330 @@
+{
+  "retained": [
+    {
+      "member": "outputs/store-review-screenshots/ordinary-instrumentation.txt",
+      "file": "ordinary-instrumentation.txt.gz",
+      "encoding": "gzip",
+      "originalBytes": 323947,
+      "originalSha256": "1dd58d0350fed2578b3e4032a271a0a7fae324e2885191f89c82636c656cc2eb",
+      "retainedSha256": "5783ccdea3032a9c9075215099d314e19050b002d5266880cf55d49c01ab6b1d"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-process.json",
+      "file": "ordinary-process.json",
+      "encoding": "identity",
+      "originalBytes": 165,
+      "originalSha256": "7ed27be06670b17634c294eb5c676d6ec64defba9f5a144d96e81a7c92c17d57",
+      "retainedSha256": "7ed27be06670b17634c294eb5c676d6ec64defba9f5a144d96e81a7c92c17d57"
+    },
+    {
+      "member": "outputs/store-review-screenshots/native-suite-status.json",
+      "file": "native-suite-status.json",
+      "encoding": "identity",
+      "originalBytes": 115,
+      "originalSha256": "4f0522dbdf13e10918920a0897e5c328173ef29ba7898485f5700b0e0fd8402b",
+      "retainedSha256": "4f0522dbdf13e10918920a0897e5c328173ef29ba7898485f5700b0e0fd8402b"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-clock-stream.log",
+      "file": "ordinary-clock-stream.log.gz",
+      "encoding": "gzip",
+      "originalBytes": 175681,
+      "originalSha256": "624949d675e12b921aa9fe9c8af6de87bd9a7c09a4034bda022d08f2b7c1db6e",
+      "retainedSha256": "264ffb5e539bc2f43c352b5cd5f56ae7b866c001be7083c3e7dda1286d6c03cc"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-clock-stream.json",
+      "file": "ordinary-clock-stream.json",
+      "encoding": "identity",
+      "originalBytes": 2156,
+      "originalSha256": "54acdfbd8e7c20307795aea7ea33bac7d74a7a1569a65a04828a66e7f3ed637e",
+      "retainedSha256": "54acdfbd8e7c20307795aea7ea33bac7d74a7a1569a65a04828a66e7f3ed637e"
+    },
+    {
+      "member": "outputs/store-review-screenshots/disposable-store-restore.json",
+      "file": "disposable-store-restore.json",
+      "encoding": "identity",
+      "originalBytes": 368,
+      "originalSha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+      "retainedSha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f"
+    },
+    {
+      "member": "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml",
+      "file": "TEST-guarded-components.xml.gz",
+      "encoding": "gzip",
+      "originalBytes": 56579,
+      "originalSha256": "9326888afbc9e3def1900a279e65d0752285cdb093844f0c7cbdd1aba13d79f6",
+      "retainedSha256": "86075e53e2790ea9dc90078427273cdc6a19bbb3f9c2569980ce949d80855245"
+    },
+    {
+      "member": "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json",
+      "file": "complete.json",
+      "encoding": "identity",
+      "originalBytes": 389,
+      "originalSha256": "035f4d721685bcf796e0118468c3d40cf7b1789223a5100dd264de5b8a083541",
+      "retainedSha256": "035f4d721685bcf796e0118468c3d40cf7b1789223a5100dd264de5b8a083541"
+    }
+  ],
+  "replayMemberHashes": [
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalAppFlowTest-LocalDriverFlowTest-LocalLandscapeLoginTest-LocalUiRegressionTest-SearchSessionFlowTest-SearchCriteriaFlowTest-instrumentation.txt",
+      "originalBytes": 416,
+      "originalSha256": "3e114999ac51fc1d6ac252f50d62b7eb18a1939cfb2839f4e37dd7c3059dc70f"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalBookingDecisionsFlowTest-instrumentation.txt",
+      "originalBytes": 174,
+      "originalSha256": "f154c3e62cebe7315875d933942a8231a0082c0bf06dbd8537a23d2458feaf03"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalBookingResponseLossTest#prepareUnconfirmedBooking-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "276020dc2fa0eca86aa9da7f23f07075728d25318351f9076ae3a6e1f52692b8"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalBookingResponseLossTest#recoverUnconfirmedBooking-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "0b67b4e3c24800ed914a95576fdb17a1db116c8be4d6e1aa63126509a53b8ae2"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalBookingResponseLossUiTest-instrumentation.txt",
+      "originalBytes": 174,
+      "originalSha256": "7a2abc8d1a6237cf695b761c36a2b93416b172abd93575432c3280547564a144"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalChatFlowTest-instrumentation.txt",
+      "originalBytes": 162,
+      "originalSha256": "d57105aa347050907804f58d6e74fde166177c8bd04da2fedd6c99651ccbf2d8"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalChatNetworkFlowTest-instrumentation.txt",
+      "originalBytes": 169,
+      "originalSha256": "e0bf04f752a786c0a255fa72b3b0c2d63ddc590d429c72ad3af78caed8c44117"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt",
+      "originalBytes": 170,
+      "originalSha256": "f57b18d3098c90567fc18febc830ad7d9f4d49cdba1d1ad8ceec38957e81fe36"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "c5cf6555effde0c7e08ed72a6c2e33bae0181997664b8aae27fa979b3a6dc190"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalChatResponseLossTest-instrumentation.txt",
+      "originalBytes": 169,
+      "originalSha256": "36c2de74be28105b7cea29de8247173a220e6baac79af7182fecf764c2534e0d"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalConversationDirectoryFlowTest-instrumentation.txt",
+      "originalBytes": 179,
+      "originalSha256": "dcadbbc116f83c6d11dbeb52fdbe1b1e18120414c0de562ce120ffcdf434120e"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalEmergencyContactFlowTest-instrumentation.txt",
+      "originalBytes": 174,
+      "originalSha256": "942b593ab54b8c216c4b427ecb9307965c0907e06811480aedcbc018a4e738fd"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalGuardianVerificationFlowTest-instrumentation.txt",
+      "originalBytes": 178,
+      "originalSha256": "7c7abb3ae60d8ac2de733b986271b4bb1ad1b1dc321b04ecc872d58ab0293d0c"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalMembershipFlowTest-instrumentation.txt",
+      "originalBytes": 168,
+      "originalSha256": "afc0898545f1cba4847596100b3c86d2eeb7d388c450cf3a14c2bd2e3827e9f5"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalMultiSeatSdkTest-instrumentation.txt",
+      "originalBytes": 165,
+      "originalSha256": "93cbfb73c61ea6e213828185861a418e3b1ae8ce1dcfe1d8e3afe57d825eed1b"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalNotificationReadFlowTest#readSelectedNotificationAndSwitchAccounts-instrumentation.txt",
+      "originalBytes": 174,
+      "originalSha256": "578a239afea84a5becfb42147b9fa1465c83473e00308cd52438775148c18780"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalNotificationReadFlowTest#reopenReadNotificationAfterProcessDeath-instrumentation.txt",
+      "originalBytes": 173,
+      "originalSha256": "d8b3aa1687b4747499760af41f0415a0c6585a06b914bc8804dc8c91ad7a09db"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalRideFlowTest-instrumentation.txt",
+      "originalBytes": 162,
+      "originalSha256": "dde9de05503fc2f3e3b4ca0f8db377ff686c5d8321c6084e505e0127f1741a4f"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTeamEnrollmentFlowTest-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "5b6b643e95626b44e01825f9ab0cc34e9f43337ed499f1666cd2f099032e8aef"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalThemeRestartTest-instrumentation.txt",
+      "originalBytes": 165,
+      "originalSha256": "4c3a4b929709850ccdaf1a4423808b11f1530c9412b26f095492f91f6ef80791"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripCancellationFlowTest-instrumentation.txt",
+      "originalBytes": 174,
+      "originalSha256": "c5ff6092178661fc7c62222cff2995a27bb38e5e1ff71e58f91dfa966e3d9a6f"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripChangeFlowTest-instrumentation.txt",
+      "originalBytes": 168,
+      "originalSha256": "906d522af970f1c56be1bbb4184ae0445f46700ce60c16cc3d03646fd1613383"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripChangeInputsFlowTest-instrumentation.txt",
+      "originalBytes": 174,
+      "originalSha256": "79b77b1182a28536a95c95a4c765565b73ca45a1e7de3d17b6475289e60bec79"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripChangeScheduleFlowTest-instrumentation.txt",
+      "originalBytes": 176,
+      "originalSha256": "12cfa546434a2c66923d627fd3a3276b5f37cbb6fae93e715b989b15f1752dc3"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripConsentRecoveryTest#prepareRecoveryStates-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "e3c6ba4cba8ee4a036f41d362f9564395540de9e55655dc4729b430dbdd8fb9c"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripConsentRecoveryTest#reopenRecoveryStates-instrumentation.txt",
+      "originalBytes": 173,
+      "originalSha256": "9cd87689e002ab20a40fbb098f530cdbe8f02b163756f93cdbf2f64475a74a7c"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripConsentRestartTest#prepareConfirmedConsent-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "fac8e8aae3981348c851a66849e7b17aad4b953db315b365e087a882d9851ff3"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripConsentRestartTest#reopenConfirmedConsent-instrumentation.txt",
+      "originalBytes": 172,
+      "originalSha256": "693b5f2a679da270209560951c5a53dd8c60aa126676e38e946e56ece3f9bc2c"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripDraftRestartTest#prepareUnfinishedTripDraft-instrumentation.txt",
+      "originalBytes": 170,
+      "originalSha256": "96ac81b88ea199cf28b145746ab0cbbe0de02c0eff3207ff1b3c74fdcfae45ea"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripDraftRestartTest#recoverUnfinishedTripDraftInNewProcess-instrumentation.txt",
+      "originalBytes": 169,
+      "originalSha256": "2662098b03935f360f721b73174e647cb0e882f5879799a4502b7d52355cc1d4"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripScheduleDraftRestartTest#prepareScheduleDraft-instrumentation.txt",
+      "originalBytes": 178,
+      "originalSha256": "151462225bc4301098c8be94de4ef2a108b63e978725349d30040362f7a5e187"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/LocalTripScheduleDraftRestartTest#recoverScheduleDraftInNewProcess-instrumentation.txt",
+      "originalBytes": 177,
+      "originalSha256": "795748f99ec38227f64fab2a6cda1f78d6bfa0aeb3e36e2855cd3c6384cfb515"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-booking-response-loss.json",
+      "originalBytes": 6638,
+      "originalSha256": "224b4ed2a585693f6f2c75c746ac6e27e5740f6809473a27905576f9a6235580"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-booking-ui-response-loss.json",
+      "originalBytes": 6641,
+      "originalSha256": "a7b807f1ea5005131f4d6a6ea6def7b7fdab4ac7a72e8d4fc21aa65525a65a44"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-confirmed-restart.json",
+      "originalBytes": 6636,
+      "originalSha256": "db679c9dfe1e6b6d675f9889a87e86b9aa584f382a562f2a663c4e9d07b7b1cd"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-emergency-contact.json",
+      "originalBytes": 6633,
+      "originalSha256": "7b51e86a985f17412f779ce4c01798683c979537c3598f17461e01cfe28ed31f"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-guardian-parent-verification.json",
+      "originalBytes": 6643,
+      "originalSha256": "7861c85f648430bc2213b85de1ae275cb8d37bf2b832bc8de2de2c54e0642dd7"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-network-recovery.json",
+      "originalBytes": 6635,
+      "originalSha256": "d6f1372690cebf6d3baeada2c4c6468a33f84ba6a089462c410285ccdb21695a"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-notification-read-restart.json",
+      "originalBytes": 6642,
+      "originalSha256": "28341ce2b29d60b3efd2a5a31a00ef6e2bd0fbf69ee4d863eb1966b347c43787"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-response-loss.json",
+      "originalBytes": 6632,
+      "originalSha256": "df731fe0ca76d2e5dd0dcd25c87b9d5151e600f40beaf277a6825201e816eb23"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-ride-emergency.json",
+      "originalBytes": 6631,
+      "originalSha256": "0251fbf2b43921f4b938e275f1cbd1139cf97076b1d3f8ae78cac1385a49b82a"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-team-enrollment.json",
+      "originalBytes": 6632,
+      "originalSha256": "ee0cf2e38a8c02756be4781e0a44b59ccbf276e27a2f7d2a0be4da0be6efe60c"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-change-inputs.json",
+      "originalBytes": 6637,
+      "originalSha256": "682dfe125c8aae729df696928d1fec161dd3d6942878b1fbbff026826a32aa6a"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-change-parent-confirmation.json",
+      "originalBytes": 6649,
+      "originalSha256": "57d72ef1c439ed318a8c567017cd953f9d6bfa9cb0c727ba97a5a6f3c5e2a988"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-change-schedule.json",
+      "originalBytes": 6639,
+      "originalSha256": "8e8a4a9705c990e82df9bbaceed26b29d2daf249f3cd885c91c624a8288b56d6"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-consent-recovery.json",
+      "originalBytes": 6640,
+      "originalSha256": "f8ae0cdab2041ef4d9fa3154c50b5d8574b4060bba68eaf0cd99ac36f15139e4"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-consent-restart.json",
+      "originalBytes": 6639,
+      "originalSha256": "6f8276fed43348e9c429cf98abdbc238095302772585ff3494519ace9e30fa0d"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-draft-restart.json",
+      "originalBytes": 6637,
+      "originalSha256": "bec967bfe8f38ad1e10003e713c9a56018b244f3f365c349aa29688b970b3cea"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/adb-pull-trip-schedule-draft-restart.json",
+      "originalBytes": 6646,
+      "originalSha256": "68691bbe165d8d0728c796fa4ef6036cc7915d0d1fbe8d534449c5dc5efd16c4"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/local-chat-loss-proxy.json",
+      "originalBytes": 2043,
+      "originalSha256": "6f86381bd4e513067fe6ea0da78c4cdd69eee69be73f1aabf9cd8094b8cd36ae"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/local-chat-loss-ui.json",
+      "originalBytes": 365,
+      "originalSha256": "b70d9585319902eb7fe010133b6c3b43ba48eac821206b66e39e304d9f3dd805"
+    },
+    {
+      "member": "outputs/local-ui-evidence/f80caaab998b5ca241fc18b70b392ffe/results.json",
+      "originalBytes": 71694,
+      "originalSha256": "d64b3ad242a0d4c2ecb24a890511791c633e871dc2be3d5e0aae69a48e41fb8c"
+    }
+  ]
+}

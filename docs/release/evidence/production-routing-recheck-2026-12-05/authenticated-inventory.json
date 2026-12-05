@@ -1,0 +1,58 @@
+{
+  "checkedAt": "2026-12-05T09:06:53.255391+00:00",
+  "candidateCommit": "f256d32bdd3c91438049d01f4af506df42246f8d",
+  "project": "sports-green-moove-prod",
+  "functions": {
+    "candidateExports": 101,
+    "deployed": 31,
+    "active": 31,
+    "regions": [
+      "us-central1"
+    ],
+    "runtimes": [
+      "nodejs22"
+    ],
+    "missing": 70,
+    "deployedOnly": 0,
+    "sameMissingSetAsNov22": true,
+    "selectedProductionRoutes": {
+      "startRide": "ACTIVE",
+      "getActiveRide": "ACTIVE",
+      "getEmergencyContact": "NOT_DEPLOYED",
+      "getCurrentChildRideEmergencyContact": "NOT_DEPLOYED",
+      "listReservations": "NOT_DEPLOYED",
+      "registerTeamPushDevice": "NOT_DEPLOYED",
+      "getChatConversation": "NOT_DEPLOYED",
+      "submitSupportReport": "NOT_DEPLOYED",
+      "getRidePaymentStatus": "NOT_DEPLOYED"
+    }
+  },
+  "firestoreIndexes": {
+    "candidateDefinitions": 36,
+    "deployed": 10,
+    "ready": 10,
+    "missing": 26,
+    "deployedOnly": 0,
+    "sameDeployedDefinitionsAsNov22": true
+  },
+  "firestoreRulesRelease": {
+    "httpStatus": 200,
+    "updateTime": "2026-06-14T12:22:38.380333Z",
+    "sameReleaseAsNov22": true,
+    "candidateSha256": "456c338efa467879a2d9ea9ae3f5b84dad828cb5f2a108b3c65a9698f0eee350",
+    "remoteSourceSha256": [
+      "710d2f66f782a54a3f259e6b0044962cfe71a1f0fde961d8c60ebaccc9321b26"
+    ],
+    "exactSourceMatch": false
+  },
+  "secretResources": {
+    "SUPPORT_EMAIL_API_KEY": "NOT_FOUND",
+    "SUPPORT_EMAIL_CONFIG": "NOT_FOUND"
+  },
+  "scope": {
+    "productionRecordsRead": false,
+    "secretVersionsAccessed": false,
+    "productionWrites": false,
+    "terraformPlanRun": false
+  }
+}

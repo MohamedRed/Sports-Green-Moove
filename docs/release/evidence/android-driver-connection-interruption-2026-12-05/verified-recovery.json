@@ -1,0 +1,25 @@
+{
+  "scope": "android-emulator-realtime-database-interruption-and-recovery",
+  "sourceSha": "d437a5cf7fb662663dd4e4ecec93a84102f84b31",
+  "runId": 47554286133,
+  "jobId": 145780841757,
+  "artifactId": 15946789507,
+  "nativeCases": 1,
+  "connectionStates": [
+    true,
+    false,
+    true
+  ],
+  "warningWhileDisconnected": true,
+  "backendAgeAtWarningMs": 30878,
+  "recoveredDisplayAgeSeconds": 31,
+  "rideScreenStayedOpen": true,
+  "captureAdvanceMs": 60093,
+  "hashedSourceFiles": 43,
+  "verifiedCaptureCount": 7,
+  "databaseReconnectPortRemoved": true,
+  "isolatedRuntimeDestroyed": true,
+  "allServiceEndpointsClosed": true,
+  "deviceRestorationVerified": true,
+  "physicalDevice": false
+}

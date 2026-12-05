@@ -1,0 +1,299 @@
+{
+  "runs": [
+    {
+      "sourceCommit": "c8a57912289a1b0bbebc2eae2bf9ffb7a26cd1b7",
+      "workflowRunId": 47559039513,
+      "jobId": 145795780679,
+      "conclusion": "failure",
+      "artifact": {
+        "id": 15950463036,
+        "sizeBytes": 32756081,
+        "digest": "sha256:0625f0c63a77ac89cf61c2291288252a3c1778661003ab77dac8b30f9d77e1f7"
+      },
+      "suite": {
+        "scope": "native-suite-exit-status-not-flow-verification",
+        "ordinaryTests": 0,
+        "componentEvidence": 0,
+        "localReplay": 1
+      },
+      "focused": [
+        {
+          "case": "emergency-identity",
+          "jobId": 145795780852,
+          "artifactId": 15949422351,
+          "artifactDigest": "sha256:409f4085cf16b5233072c79d3c83ad825b074719ffe6a2479adf179572f6885c",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "79403f2449143329a2766eda0f6d619bda79e60c2efb4fb230bc8f0246e10b5f",
+          "restorationDigest": "2039739225b4ec2042554b1567fcc3fe4112fbdfef2c2255ae7d9523fde3f303"
+        },
+        {
+          "case": "ride-observation",
+          "jobId": 145795780904,
+          "artifactId": 15949382869,
+          "artifactDigest": "sha256:936178af880cdb320d2cfcfe597b6c270a4a61f3b87e98b594a7f6781a2881c9",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "a5619273b6aba465d080eff12e3b0b0f6a2d2a78074a5e67d60e7643af61dba7",
+          "restorationDigest": "48e718fb8002e332fb45aa96cb5026090b548b7b145b628ae20648be32adbc14"
+        },
+        {
+          "case": "native-startup",
+          "jobId": 145795780595,
+          "artifactId": 15948887937,
+          "artifactDigest": "sha256:d3d893d75ee4ae540f3c355a98eadaa52e558433d8ecd494f74f38a843e61711",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "47121b34628122ee0a5329f8489a16bd3b33590d1fa577ec720ca387fbdee1e1",
+          "restorationDigest": "c3d00e0e2adb85c90fd8e5a5094a63dfcec913cc6c0d5fe2460a904f43949cdc"
+        },
+        {
+          "case": "remote-ride-stop",
+          "jobId": 145795780911,
+          "artifactId": 15949671671,
+          "artifactDigest": "sha256:2848fc3a137e74b6676833b360edbc314ae576a916bcadad0fc6a7d54b5c395d",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "5e242d2912dff3feee899a3561d6a004b3ee059c3c00ea66825e1a5fdb35de77",
+          "restorationDigest": "65911bb7fbe5b82ff68ef977b3d7dd4f74a459d652f4cab224f115b5dfb60ab4"
+        },
+        {
+          "case": "session-restoration",
+          "jobId": 145795780797,
+          "artifactId": 15948972580,
+          "artifactDigest": "sha256:a2132f155a4a939fe217347929ac8aa8be9f6044f0b9048015176445579f5874",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "66c1bcb4a4945c635073aa81ea248d0616e9159090a5f3c0aec35841e31156d2",
+          "restorationDigest": "ce0609a9e5f2dd24722dfa5fa8dd49ff54d61e6e3344a50ab8e7a7804195f48f"
+        },
+        {
+          "case": "session-disconnect",
+          "jobId": 145795780871,
+          "artifactId": 15949691174,
+          "artifactDigest": "sha256:7fcc94ef60879794ef4813f371f75ed4e6b47b6d61f5b564a81fc8276eca0b25",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "8573f3f1846d7532397c999da43d422f44fd4c89454fd4a146a4166fa56de967",
+          "restorationDigest": "8332df4c8cad8e9749946d91b0519f73a20f10b5be6ab9c46f9d542be45a59bf"
+        },
+        {
+          "case": "team-conversation",
+          "jobId": 145795780907,
+          "artifactId": 15949053219,
+          "artifactDigest": "sha256:50f825568a089206a03b810a04997da1021a3384603d45dfd6c8cef85397ed13",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "dc0aa6494c89f15665ff66aa0b0170e7eaeca1ff8d19d617d98f86454da05a52",
+          "restorationDigest": "1002f8ec8cf4fddfbf1c64448c085a18491cf6012bf1abf4ce94dd4cdb5c69c2"
+        },
+        {
+          "case": "team-access",
+          "jobId": 145795780867,
+          "artifactId": 15949387321,
+          "artifactDigest": "sha256:cdd9024c481cae01bc76c3d9ceb3690d0901ec1b00cb5027c5ff71c2417e04ce",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "7af041587e45a347462900121f2d76b3b1018586e146342d1701c08405abed71",
+          "restorationDigest": "22c5d2534d0a24da2d326fe6d280708caa18fedb2c025f741c393391edf7b94f"
+        },
+        {
+          "case": "team-draft",
+          "jobId": 145795780732,
+          "artifactId": 15949846339,
+          "artifactDigest": "sha256:30801931b09425d3cb832964481ed5ec606f499fee07802c43d5bd275bd3d075",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "2a2d9698f3671f61e63f26d0adf3079fe8d13b5c2cd8c971b635a7b0e34ca577",
+          "restorationDigest": "2fff0d3ae02ad48ec1ed5ee87a3109945ce75f3532689b4a51aa652fec7a2907"
+        },
+        {
+          "case": "team-read-components",
+          "jobId": 145795780854,
+          "artifactId": 15949492033,
+          "artifactDigest": "sha256:52d27be1f6178924797482ce9f0fd4da3a6646c8b7a4a43fb19020a14bfdc3a3",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "451777604b9d601756ae432c55b1146129e85915b48c214c19a5647a741434a7",
+          "restorationDigest": "d86d9b2fe8c3a97a7e74b437fb2d1f03c0a2060201e9ca0ba46ed773936e1651"
+        },
+        {
+          "case": "chat-network-recovery",
+          "jobId": 145795780982,
+          "artifactId": 15949627001,
+          "artifactDigest": "sha256:cc9c27e60b0182c148e13158ea5f9bd2c60306593445a7523f32e1b51788e016",
+          "suiteExit": 0,
+          "deviceRestorationVerified": true,
+          "statusDigest": "859609943ea143d1f54cbbe6c899138f4e18787aa0fc93ebe84c6e7ad0b3a958",
+          "restorationDigest": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37"
+        }
+      ],
+      "physicalTrackingAccepted": false,
+      "safetyAuditAccepted": false,
+      "releaseAccepted": false,
+      "ordinary": {
+        "cases": 354,
+        "passed": 299,
+        "skipped": 55,
+        "failed": 0,
+        "elapsedMs": 996680,
+        "clockRecords": 708
+      },
+      "deviceRestorationVerified": true,
+      "host": {
+        "finalState": "gone",
+        "targetExitObserved": true
+      },
+      "members": {
+        "native-suite-status.json": {
+          "path": "outputs/store-review-screenshots/native-suite-status.json",
+          "sha256": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b"
+        },
+        "ordinary-instrumentation.txt": {
+          "path": "outputs/store-review-screenshots/ordinary-instrumentation.txt",
+          "sha256": "7129582061a8f18dc835752d7424922a4153d0dc7b9dd2ee758b2ee914254bb0"
+        },
+        "ordinary-results.json": {
+          "path": "outputs/store-review-screenshots/ordinary-results.json",
+          "sha256": "f916e218bd658316c2b5c922db58d1b38ef5dbf8dda3e1828484315d89c8166a"
+        },
+        "TEST-guarded-components.xml": {
+          "path": "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml",
+          "sha256": "9326888afbc9e3def1900a279e65d0752285cdb093844f0c7cbdd1aba13d79f6"
+        },
+        "ordinary-clock-stream.log": {
+          "path": "outputs/store-review-screenshots/ordinary-clock-stream.log",
+          "sha256": "51a9128e0d99d4c01ab34ade1136f033b0aafd522fcae993e1bf708abb58bca1"
+        },
+        "ordinary-process.json": {
+          "path": "outputs/store-review-screenshots/ordinary-process.json",
+          "sha256": "d4707f96c4f57ebc5ae928482d0f5af1047a4cfb129201a196d8a1bf252ee813"
+        },
+        "disposable-store-restore.json": {
+          "path": "outputs/store-review-screenshots/disposable-store-restore.json",
+          "sha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f"
+        },
+        "host-shutdown/complete.json": {
+          "path": "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json",
+          "sha256": "d78c6cd53367e706b5bfe390523de9b73c5b5697b931a8b68856110a27e9d7ad"
+        },
+        "adb-pull-confirmed-restart.json": {
+          "path": "outputs/local-ui-evidence/a331ba20f8c2054da2fb59cc2e59a2e8/adb-pull-confirmed-restart.json",
+          "sha256": "286081d1e97003e3397550895d6f7ffcba655983028be78d24bacf574d104134"
+        },
+        "adb-pull-failure-cleanup.json": {
+          "path": "outputs/local-ui-evidence/a331ba20f8c2054da2fb59cc2e59a2e8/adb-pull-failure-cleanup.json",
+          "sha256": "1a966c5306b5e1d760dabf932fe3b1f3c66c3a26d279272ecbff12c9c0ae2cde"
+        },
+        "adb-sync-confirmed-restart-diagnostics.json": {
+          "path": "outputs/local-ui-evidence/a331ba20f8c2054da2fb59cc2e59a2e8/adb-sync-confirmed-restart-diagnostics.json",
+          "sha256": "c08f27c0179b140573ceb554ef45832cfe48928dae79ccd744608b8f2b1cce5b"
+        }
+      },
+      "firstFailedTransfer": {
+        "phase": "confirmed-restart",
+        "status": 1,
+        "offlineDiagnostics": [
+          "directory-stat",
+          "shell-listing",
+          "sync-listing"
+        ],
+        "cleanupTransferSucceeded": true
+      }
+    },
+    {
+      "sourceCommit": "48ab3d91fc8398580200bd8fdc33d7424266ff25",
+      "workflowRunId": 47559825767,
+      "jobId": 145798299507,
+      "conclusion": "failure",
+      "artifact": {
+        "id": 15950680851,
+        "sizeBytes": 30126437,
+        "digest": "sha256:4446e5250980bd09f9eccc7b9c3f203c4ae3e0f860d07f8a4eda35ae0353b201"
+      },
+      "suite": {
+        "scope": "native-suite-exit-status-not-flow-verification",
+        "ordinaryTests": 0,
+        "componentEvidence": 0,
+        "localReplay": 1
+      },
+      "physicalTrackingAccepted": false,
+      "safetyAuditAccepted": false,
+      "releaseAccepted": false,
+      "ordinary": {
+        "cases": 354,
+        "passed": 299,
+        "skipped": 55,
+        "failed": 0,
+        "elapsedMs": 642434,
+        "clockRecords": 708
+      },
+      "deviceRestorationVerified": true,
+      "host": {
+        "finalState": "gone",
+        "targetExitObserved": true
+      },
+      "members": {
+        "native-suite-status.json": {
+          "path": "outputs/store-review-screenshots/native-suite-status.json",
+          "sha256": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b"
+        },
+        "ordinary-instrumentation.txt": {
+          "path": "outputs/store-review-screenshots/ordinary-instrumentation.txt",
+          "sha256": "f8ee7a450db802c6002f2a5458349c9578063b26bce4ad17de560c4643c1fcd9"
+        },
+        "ordinary-results.json": {
+          "path": "outputs/store-review-screenshots/ordinary-results.json",
+          "sha256": "1bcf9e131f07d5589d733eacfc32019b53f08df1375c352a4d9785a8dd25d8b9"
+        },
+        "TEST-guarded-components.xml": {
+          "path": "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml",
+          "sha256": "9326888afbc9e3def1900a279e65d0752285cdb093844f0c7cbdd1aba13d79f6"
+        },
+        "ordinary-clock-stream.log": {
+          "path": "outputs/store-review-screenshots/ordinary-clock-stream.log",
+          "sha256": "a44c329ff4a08b2c3114fd8d3e119cdb487917f76727f49b736b4aab5e93aff7"
+        },
+        "ordinary-process.json": {
+          "path": "outputs/store-review-screenshots/ordinary-process.json",
+          "sha256": "4835d981166ed9d2fe5a13c95405251ec9b26edc2c4092117b2412bf8e4ded12"
+        },
+        "disposable-store-restore.json": {
+          "path": "outputs/store-review-screenshots/disposable-store-restore.json",
+          "sha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f"
+        },
+        "host-shutdown/complete.json": {
+          "path": "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json",
+          "sha256": "a4d3cdd1b9303daf7fd03af09f809b94845f2bfc6c7967246d3f5076355d1795"
+        },
+        "adb-pull-trip-change-parent-confirmation.json": {
+          "path": "outputs/local-ui-evidence/959237b158cd39f216975dcec41dc804/adb-pull-trip-change-parent-confirmation.json",
+          "sha256": "9c70beb8e333991ee25eac036ce3328ea8e1975ebb39a904ee9b6153b09e2ca7"
+        },
+        "adb-pull-failure-cleanup.json": {
+          "path": "outputs/local-ui-evidence/959237b158cd39f216975dcec41dc804/adb-pull-failure-cleanup.json",
+          "sha256": "91bf527bf6e01a6cb9fd6a8ecf49f29bc3b325227fe0bb924c98e11de606e95b"
+        },
+        "adb-sync-trip-change-parent-confirmation-diagnostics.json": {
+          "path": "outputs/local-ui-evidence/959237b158cd39f216975dcec41dc804/adb-sync-trip-change-parent-confirmation-diagnostics.json",
+          "sha256": "55629b900517b0e1629b88fcdbcc73995bec651de820485efb4816b913690015"
+        }
+      },
+      "firstFailedTransfer": {
+        "phase": "trip-change-parent-confirmation",
+        "status": 1,
+        "offlineDiagnostics": [
+          "directory-stat",
+          "shell-listing",
+          "sync-listing"
+        ],
+        "cleanupTransferSucceeded": true
+      }
+    }
+  ],
+  "webIntegrationSmoke": {
+    "sourceCommit": "c8a57912289a1b0bbebc2eae2bf9ffb7a26cd1b7",
+    "workflowRunId": 47559039411,
+    "conclusion": "success"
+  }
+}

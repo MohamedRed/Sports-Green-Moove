@@ -1,0 +1,36 @@
+{
+  "scope": "isolated-android-phone-foreground-live-display-preflight",
+  "device": "Google Pixel 8",
+  "androidVersion": "14",
+  "appLiveUpload": "app-debug.apk v0.1.0, 17 November 2026",
+  "checks": {
+    "exactRide": true,
+    "exactFixture": true,
+    "protectedRecordsUnchanged": true,
+    "secondPointNewer": true,
+    "observerClientsClosed": true
+  },
+  "samples": [
+    {
+      "checkpoint": "foreground-first",
+      "recordedAt": "2026-12-05T17:29:31.687Z",
+      "capturedAt": "2026-12-05T17:29:31.099Z",
+      "uploadedAt": "2026-12-05T17:29:31.365Z",
+      "source": "nativeFallback"
+    },
+    {
+      "checkpoint": "foreground-moved",
+      "recordedAt": "2026-12-05T17:30:20.539Z",
+      "capturedAt": "2026-12-05T17:30:10.193Z",
+      "uploadedAt": "2026-12-05T17:30:10.476Z",
+      "source": "nativeFallback"
+    }
+  ],
+  "uiWarning": {
+    "observedAt": "2026-12-05T17:31:04.837Z",
+    "message": "Position à vérifier avant confirmation",
+    "ageOfSecondUploadMs": 54361,
+    "rideScreenStayedOpen": true
+  },
+  "liveDisplayPreflightPassed": false
+}

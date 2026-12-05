@@ -1,0 +1,87 @@
+{
+  "runId": "628ad9cd28ab9c1abbb3b285272cd0e3",
+  "scope": "host-side-clock-observer-lifecycle-not-original-test-or-guest-process-proof",
+  "readyObserved": true,
+  "observer": {
+    "runId": "628ad9cd28ab9c1abbb3b285272cd0e3",
+    "scope": "read-only-clock-log-capture-not-suite-or-release-acceptance",
+    "status": "collected",
+    "stopReason": "parent-stopped",
+    "errorCode": null,
+    "inputBytes": 172989,
+    "retainedBytes": 172961,
+    "readerExitCode": null,
+    "readerExitSignal": "SIGINT",
+    "clocks": {
+      "scope": "bounded-log-tag-clock-prefix-not-test-results-or-process-identity-proof",
+      "recordCount": 697,
+      "observedLogcatPids": [
+        4694
+      ],
+      "prefixConsistent": true,
+      "issues": [],
+      "completedClocks": 348,
+      "ignoredCallbacks": 0,
+      "lastElapsedMs": 711250,
+      "longestObservedClocks": [
+        {
+          "caseSha256": "d184bb558be73a0818648d7beff1517ed67a64e700a2899a8b6130ff7b441dc8",
+          "elapsedMs": 26140
+        },
+        {
+          "caseSha256": "f4d0a883d5b594e6a87270d0143ae05296aabaf891018590d13af1c42d6c8195",
+          "elapsedMs": 17897
+        },
+        {
+          "caseSha256": "ac3c24a45bed938585724a7d5c222aee6d8433802d5515b491d5d76460ffb83d",
+          "elapsedMs": 12617
+        },
+        {
+          "caseSha256": "3d4154fbfe0753ffcc38eb8c1d67f12facfb581df3b4e3c0cad584d853bcd4c8",
+          "elapsedMs": 11641
+        },
+        {
+          "caseSha256": "136004cbc2ce000f69946bf29684970820bbe2dd97d0eb13b0545949a634bde1",
+          "elapsedMs": 11194
+        },
+        {
+          "caseSha256": "69d02d2ff900d4c130af1ddfa16c5b62dfce31465b75af855b801cd32711b23f",
+          "elapsedMs": 10958
+        },
+        {
+          "caseSha256": "b8eed8b749e66fe4954dcc0145b114c739cce9bd52637d6fc1e5edc4d58e73ff",
+          "elapsedMs": 10126
+        },
+        {
+          "caseSha256": "638a357c555602fc8d7a6925ab2a1c80409958a0d2fc31b699e10b9d1e0d5a0d",
+          "elapsedMs": 8327
+        },
+        {
+          "caseSha256": "554b7e5902a47a2c28e77aa8f1fcf2bd34186e2bac2f53baa14816cb6b73a4d9",
+          "elapsedMs": 7238
+        },
+        {
+          "caseSha256": "039a7f42fec86e59f88a4abf1110a2eab9ca1e9a07afaf41035dcbfe61c77f32",
+          "elapsedMs": 6748
+        }
+      ],
+      "unfinishedClock": {
+        "caseSha256": "e1922262d01ffacf65138c8adf3aad93aa56a6dbef57f3d60a5768d692407c8a",
+        "startedElapsedMs": 711250
+      },
+      "producerLimitObserved": false,
+      "testResultsProven": false,
+      "guestProcessStoppedProven": false,
+      "flowVerified": false
+    }
+  },
+  "originalCommandExit": {
+    "code": 1,
+    "signal": null,
+    "errorCode": null
+  },
+  "ownedHostGroupsExited": true,
+  "originalGateReplaced": false,
+  "testResultsProven": false,
+  "releaseAccepted": false
+}

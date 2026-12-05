@@ -1,0 +1,51 @@
+{
+  "sourceCommit": "6af62e3decff7ff79c326c4f0cab15995693b813",
+  "runId": 47458948872,
+  "jobId": 145479403793,
+  "artifactId": 15907010981,
+  "archiveBytes": 24455185,
+  "archiveSha256": "7131f3ddb9dd89a82a1243ba7fde79e9f3834dfbd14e78b3eb4bfbb884b34402",
+  "workflowConclusion": "failure",
+  "ordinaryCases": 354,
+  "ordinaryPassed": 299,
+  "ordinarySkipped": 55,
+  "ordinaryFailed": 0,
+  "ordinaryElapsedMs": 705705,
+  "suiteStatus": {
+    "scope": "native-suite-exit-status-not-flow-verification",
+    "ordinaryTests": 0,
+    "componentEvidence": 0,
+    "localReplay": 1
+  },
+  "primaryPhase": "booking-ui-response-loss",
+  "primaryCopyStatus": 1,
+  "bookingMarkerRecoveredByCleanup": true,
+  "bookingSdkCallsInMarker": 2,
+  "offlineDiagnostics": [
+    "directory-stat",
+    "shell-listing",
+    "sync-listing"
+  ],
+  "hostDaemonProcessSamplesMatch": true,
+  "hostTransportEvent": "connection-terminated-read-failed",
+  "primaryRecordedAt": "2026-12-05T01:27:52.357Z",
+  "cleanupRecordedAt": "2026-12-05T01:27:53.364Z",
+  "cleanupFilesCopied": 49,
+  "cleanupPeerChanged": true,
+  "devicePolicyRestored": true,
+  "hostEmulatorExitObserved": true,
+  "transportDisconnectCauseConfirmed": false,
+  "fullRepeatPassed": false,
+  "releaseAccepted": false,
+  "originalMemberSha256": {
+    "outputs/store-review-screenshots/ordinary-process.json": "d4f197a3ace8e0de9aafe94bfbb78aa7bcac6dccfb6919e8dba6bafb37e33d42",
+    "outputs/store-review-screenshots/ordinary-results.json": "f1001a6c0528f902a0721b455fa4fe9e95615b7673681213789bc42af6a013d4",
+    "outputs/store-review-screenshots/native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+    "outputs/store-review-screenshots/disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+    "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json": "e9be2de5c96d56d0b6ab286cddcdf6675a5e77cc0946e7f1609db5474e973f29",
+    "outputs/local-ui-evidence/64e3d0fc8a4bb5d8994977596f4c31b8/adb-pull-booking-ui-response-loss.json": "b02458d0a9abc73a8888414c7448bd61a5c36abd3dcdb3040827ed5d30f91b8d",
+    "outputs/local-ui-evidence/64e3d0fc8a4bb5d8994977596f4c31b8/adb-pull-failure-cleanup.json": "3e29eabdbb1eeaeb5fd854814d73d10cdb9ed56cbe52a7198576f3bcdbfadd55",
+    "outputs/local-ui-evidence/64e3d0fc8a4bb5d8994977596f4c31b8/adb-sync-booking-ui-response-loss-diagnostics.json": "7eccd43d58528a0e0186af00f3f39e8d03a34bb48902640892f355614c3a0bd3",
+    "outputs/local-ui-evidence/64e3d0fc8a4bb5d8994977596f4c31b8/local-booking-ui-loss.json": "befb98b148b2fe317b98b3f9df930f1f56cafc4cb4cfdd7910622cfd5aeae7a0"
+  }
+}
