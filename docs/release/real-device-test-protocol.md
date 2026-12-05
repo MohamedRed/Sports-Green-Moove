@@ -44,6 +44,12 @@ entitlement. Record unavailable controls against the affected scenarios.
 [App Live toolbar](https://www.browserstack.com/docs/app-live/get-started/toolbar) ·
 [Network simulation](https://www.browserstack.com/docs/app-live/advanced-features/network-simulation).
 
+The [Galaxy S24 check](evidence/android-network-controls-2026-12-05/README.md)
+confirmed that App Live could apply Offline Mode, restore the default
+network and reopen the app at sign-in on Android 16. Use the same controls
+with an active ride and match the on-device state to the upload timestamps
+before accepting `network_loss`.
+
 On 5 December 2026, the Galaxy S24 on Android 16 could enable and restore
 Power saving in its native Settings. The Pixel 10 on Android 16 showed a
 disabled Battery Saver switch in the tested session. The [device check](evidence/android-power-saving-app-live-2026-12-05/README.md)
