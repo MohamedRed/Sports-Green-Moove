@@ -25,3 +25,21 @@ The [sanitized summary](verified-summary.json) binds the results to the exact
 [main artifact](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47554286133/artifacts/15948356825)
 and [focused artifact](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47554286133/artifacts/15947556338).
 Both downloaded archives matched the provider's reported size and SHA-256.
+
+## Passing focused network rerun
+
+The [focused network rerun](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47559039513/job/145795780982)
+at `c8a57912289a1b0bbebc2eae2bf9ffb7a26cd1b7` passed. It reached the controlled
+network interruption, retained the unsent draft, restored the connection and
+confirmed an explicit retry. The synthetic case verified two message records,
+two notification records and zero duplicate messages. After switching users,
+the other account's draft was clear and the parent's private draft returned
+with the parent account.
+
+The original [artifact](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47559039513/artifacts/15949627001)
+matched the provider's size and SHA-256. All 31 recorded source hashes matched
+the producing commit. The primary capture transfer passed, both network
+requests were released, the device was restored, and the four test endpoints
+closed. The rerun confirms this focused case. The earlier cellular prerequisite
+failure and the full replay's parent Home timeout remain separate observations.
+[Verified focused recovery](verified-focused-recovery.json)
