@@ -249,9 +249,10 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed on the repeat at 896060f3 with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies and restored device policy. The host observer reached an unreaped emulator entry. Earlier completed and interrupted runs are retained.",
+        "description": "Full Android CI passed at 896060f3 with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies and restored device policy. The host observer reached an unreaped emulator entry. Four subsequent runs stopped during required evidence transfers after the preceding native cases passed.",
         "evidenceRefs": [
           "evidence/android-full-gate-896060f3-2026-12-05/README.md",
+          "evidence/android-matrix-copy-recheck-2026-12-05/FOLLOWUP.md",
           "evidence/android-full-gate-896060f3-2026-12-05/summary.json",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962",
           "evidence/android-full-gate-c589695d-2026-12-05/README.md",

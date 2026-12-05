@@ -1,0 +1,343 @@
+{
+  "scope": "hosted-app-replay-transfer-followup",
+  "pairedSamples": [
+    {
+      "sourceCommit": "c8a57912289a1b0bbebc2eae2bf9ffb7a26cd1b7",
+      "workflowRunId": 47559039513,
+      "jobId": 145795780679,
+      "artifact": {
+        "id": 15950463036,
+        "sizeBytes": 32756081,
+        "digest": "sha256:0625f0c63a77ac89cf61c2291288252a3c1778661003ab77dac8b30f9d77e1f7"
+      },
+      "phase": "confirmed-restart",
+      "precedingInstrumentationPassed": true,
+      "sameHostAdbProcessAndListeningSocket": true,
+      "establishedPeerPresentBefore": true,
+      "establishedPeerPresentAfter": false,
+      "additionalReadFailureEvents": 1,
+      "primaryCopyReceipt": {
+        "path": "outputs/local-ui-evidence/a331ba20f8c2054da2fb59cc2e59a2e8/adb-pull-confirmed-restart.json",
+        "sha256": "286081d1e97003e3397550895d6f7ffcba655983028be78d24bacf574d104134"
+      },
+      "precedingInstrumentation": {
+        "path": "outputs/local-ui-evidence/a331ba20f8c2054da2fb59cc2e59a2e8/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt",
+        "sha256": "641b05c28fac92ed5567eba1dcbd9f25df2ced86d4d760becd0a8d5f43ce1097"
+      },
+      "deviceRestorationVerified": true,
+      "hostShutdown": {
+        "finalState": "gone",
+        "targetExitObserved": true
+      },
+      "ordinary": {
+        "cases": 354,
+        "passed": 299,
+        "skipped": 55,
+        "failed": 0,
+        "elapsedMs": 996680,
+        "clockRecords": 708
+      }
+    },
+    {
+      "sourceCommit": "48ab3d91fc8398580200bd8fdc33d7424266ff25",
+      "workflowRunId": 47559825767,
+      "jobId": 145798299507,
+      "artifact": {
+        "id": 15950680851,
+        "sizeBytes": 30126437,
+        "digest": "sha256:4446e5250980bd09f9eccc7b9c3f203c4ae3e0f860d07f8a4eda35ae0353b201"
+      },
+      "phase": "trip-change-parent-confirmation",
+      "precedingInstrumentationPassed": true,
+      "sameHostAdbProcessAndListeningSocket": true,
+      "establishedPeerPresentBefore": true,
+      "establishedPeerPresentAfter": false,
+      "additionalReadFailureEvents": 1,
+      "primaryCopyReceipt": {
+        "path": "outputs/local-ui-evidence/959237b158cd39f216975dcec41dc804/adb-pull-trip-change-parent-confirmation.json",
+        "sha256": "9c70beb8e333991ee25eac036ce3328ea8e1975ebb39a904ee9b6153b09e2ca7"
+      },
+      "precedingInstrumentation": {
+        "path": "outputs/local-ui-evidence/959237b158cd39f216975dcec41dc804/LocalTripChangeFlowTest-instrumentation.txt",
+        "sha256": "14d9932b638e5c0d56c84be5359b5319d06e4c0b95b7f681d71e2721ac24f4d9"
+      },
+      "deviceRestorationVerified": true,
+      "hostShutdown": {
+        "finalState": "gone",
+        "targetExitObserved": true
+      },
+      "ordinary": {
+        "cases": 354,
+        "passed": 299,
+        "skipped": 55,
+        "failed": 0,
+        "elapsedMs": 642434,
+        "clockRecords": 708
+      }
+    },
+    {
+      "sourceCommit": "e78894607471624b0dafbaaa759cc24376ef6441",
+      "workflowRunId": 47563944491,
+      "jobId": 145811332386,
+      "artifact": {
+        "id": 15952393688,
+        "sizeBytes": 33501392,
+        "digest": "sha256:cb4a10f4d0b04bdb10a584324036cf6549dbc25131e72576342276f782b65824"
+      },
+      "phase": "confirmed-restart",
+      "precedingInstrumentationPassed": true,
+      "sameHostAdbProcessAndListeningSocket": true,
+      "establishedPeerPresentBefore": true,
+      "establishedPeerPresentAfter": false,
+      "additionalReadFailureEvents": 1,
+      "primaryCopyReceipt": {
+        "path": "outputs/local-ui-evidence/585918854575319a48c9ca7a1372778d/adb-pull-confirmed-restart.json",
+        "sha256": "585ec44fd9bee59592821c57ab7da8d6263a066a1c74b5086bc573f51a171f18"
+      },
+      "precedingInstrumentation": {
+        "path": "outputs/local-ui-evidence/585918854575319a48c9ca7a1372778d/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt",
+        "sha256": "e1e380342dad1700252d658f0899f0c756a6e6fb38404b965d43eed6b7e0165f"
+      },
+      "deviceRestorationVerified": true,
+      "hostShutdown": {
+        "finalState": "zombie",
+        "targetExitObserved": false
+      },
+      "ordinary": {
+        "cases": 354,
+        "passed": 299,
+        "skipped": 55,
+        "failed": 0,
+        "clockRecords": 708,
+        "elapsedMs": 1003177
+      }
+    },
+    {
+      "sourceCommit": "b6b008225cb600466333b20606901ba7ed72ae38",
+      "workflowRunId": 47565017645,
+      "jobId": 145814680024,
+      "artifact": {
+        "id": 15951644830,
+        "sizeBytes": 30472019,
+        "digest": "sha256:2d58807d7fb9a1f3ea4bd08bf3e7e601b377dea559a51ddc1398785e8bbcc738"
+      },
+      "phase": "trip-change-parent-confirmation",
+      "precedingInstrumentationPassed": true,
+      "sameHostAdbProcessAndListeningSocket": true,
+      "establishedPeerPresentBefore": true,
+      "establishedPeerPresentAfter": false,
+      "additionalReadFailureEvents": 1,
+      "primaryCopyReceipt": {
+        "path": "outputs/local-ui-evidence/3a8c50642ff4a87d9e74e70ad7eb84e5/adb-pull-trip-change-parent-confirmation.json",
+        "sha256": "32cacd15d1e8e2cee225ecd824484c2f2aa8d1767deca511884d186388cffd59"
+      },
+      "precedingInstrumentation": {
+        "path": "outputs/local-ui-evidence/3a8c50642ff4a87d9e74e70ad7eb84e5/LocalTripChangeFlowTest-instrumentation.txt",
+        "sha256": "1a7b171fee6e6beba9eaf223d5018b1787d56e49b1ccbe54b5804bf3610be44e"
+      },
+      "deviceRestorationVerified": true,
+      "hostShutdown": {
+        "finalState": "gone",
+        "targetExitObserved": true
+      },
+      "ordinary": {
+        "cases": 354,
+        "passed": 299,
+        "skipped": 55,
+        "failed": 0,
+        "clockRecords": 708,
+        "elapsedMs": 648411
+      }
+    }
+  ],
+  "focusedSource": "e78894607471624b0dafbaaa759cc24376ef6441",
+  "focusedCases": [
+    {
+      "case": "chat-network-recovery",
+      "jobId": 145811332945,
+      "artifactId": 15951535826,
+      "sizeBytes": 584665,
+      "archiveDigest": "sha256:2c1a11d8a9ac018ded826107d3f4454b250c909a24280d06feecf64760d202a5",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/chat-network-recovery/chat-network-recovery-suite-status.json",
+        "sha256": "859609943ea143d1f54cbbe6c899138f4e18787aa0fc93ebe84c6e7ad0b3a958"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/chat-network-recovery/disposable-device-restore.json",
+        "sha256": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37"
+      }
+    },
+    {
+      "case": "emergency-identity",
+      "jobId": 145811333043,
+      "artifactId": 15950788940,
+      "sizeBytes": 452972,
+      "archiveDigest": "sha256:d562252c013f0868f03719506a27ff6e6d19a66c9b37f1351143f37d63fa3a85",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/emergency-identity/emergency-identity-suite-status.json",
+        "sha256": "79403f2449143329a2766eda0f6d619bda79e60c2efb4fb230bc8f0246e10b5f"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/emergency-identity/disposable-device-restore.json",
+        "sha256": "2039739225b4ec2042554b1567fcc3fe4112fbdfef2c2255ae7d9523fde3f303"
+      }
+    },
+    {
+      "case": "native-startup",
+      "jobId": 145811332857,
+      "artifactId": 15951770309,
+      "sizeBytes": 2396212,
+      "archiveDigest": "sha256:44664524a2c688bd4d0172dda140960c419af1180381d77993abd0e146167be5",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/native-startup/native-startup-suite-status.json",
+        "sha256": "47121b34628122ee0a5329f8489a16bd3b33590d1fa577ec720ca387fbdee1e1"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/native-startup/disposable-device-restore.json",
+        "sha256": "c3d00e0e2adb85c90fd8e5a5094a63dfcec913cc6c0d5fe2460a904f43949cdc"
+      }
+    },
+    {
+      "case": "remote-ride-stop",
+      "jobId": 145811332948,
+      "artifactId": 15951880337,
+      "sizeBytes": 691681,
+      "archiveDigest": "sha256:c6d7a0811a74e7f8371ad276b504e222dcb0ee777fd8bc510959850cd42e5699",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/remote-ride-stop/remote-ride-stop-suite-status.json",
+        "sha256": "5e242d2912dff3feee899a3561d6a004b3ee059c3c00ea66825e1a5fdb35de77"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/remote-ride-stop/disposable-device-restore.json",
+        "sha256": "65911bb7fbe5b82ff68ef977b3d7dd4f74a459d652f4cab224f115b5dfb60ab4"
+      }
+    },
+    {
+      "case": "ride-observation",
+      "jobId": 145811332984,
+      "artifactId": 15951985116,
+      "sizeBytes": 2313346,
+      "archiveDigest": "sha256:171ea54b436d03876d967dd85bf0da8a46d4c47dc1cbfdeb609a653a66a7954d",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/ride-observation/ride-observation-suite-status.json",
+        "sha256": "a5619273b6aba465d080eff12e3b0b0f6a2d2a78074a5e67d60e7643af61dba7"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/ride-observation/disposable-device-restore.json",
+        "sha256": "48e718fb8002e332fb45aa96cb5026090b548b7b145b628ae20648be32adbc14"
+      }
+    },
+    {
+      "case": "session-disconnect",
+      "jobId": 145811332917,
+      "artifactId": 15951480911,
+      "sizeBytes": 665745,
+      "archiveDigest": "sha256:8c0f6fc6f0150b028878059a310cfeca4c42730522240b6f3915536879523561",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/session-disconnect/session-disconnect-suite-status.json",
+        "sha256": "8573f3f1846d7532397c999da43d422f44fd4c89454fd4a146a4166fa56de967"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/session-disconnect/disposable-device-restore.json",
+        "sha256": "8332df4c8cad8e9749946d91b0519f73a20f10b5be6ab9c46f9d542be45a59bf"
+      }
+    },
+    {
+      "case": "session-restoration",
+      "jobId": 145811332978,
+      "artifactId": 15950888536,
+      "sizeBytes": 1131612,
+      "archiveDigest": "sha256:413fe107625da21a75efd193361ccfb4de3f73a2bb6fafedededf0af700d2155",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/session-restoration/session-restoration-suite-status.json",
+        "sha256": "66c1bcb4a4945c635073aa81ea248d0616e9159090a5f3c0aec35841e31156d2"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/session-restoration/disposable-device-restore.json",
+        "sha256": "ce0609a9e5f2dd24722dfa5fa8dd49ff54d61e6e3344a50ab8e7a7804195f48f"
+      }
+    },
+    {
+      "case": "team-access",
+      "jobId": 145811332924,
+      "artifactId": 15950794543,
+      "sizeBytes": 846753,
+      "archiveDigest": "sha256:9cdded8acfbd577a150bf4f047b8f2dc5f921cbeeca9cabf04027479b2b6eefe",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-access/team-access-suite-status.json",
+        "sha256": "7af041587e45a347462900121f2d76b3b1018586e146342d1701c08405abed71"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-access/disposable-device-restore.json",
+        "sha256": "22c5d2534d0a24da2d326fe6d280708caa18fedb2c025f741c393391edf7b94f"
+      }
+    },
+    {
+      "case": "team-conversation",
+      "jobId": 145811332983,
+      "artifactId": 15951089983,
+      "sizeBytes": 962658,
+      "archiveDigest": "sha256:23d9e0456c57964f591ac938486d5a16f5d14a8bd1c3ff3becc490bf5560340e",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-conversation/team-conversation-suite-status.json",
+        "sha256": "dc0aa6494c89f15665ff66aa0b0170e7eaeca1ff8d19d617d98f86454da05a52"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-conversation/disposable-device-restore.json",
+        "sha256": "1002f8ec8cf4fddfbf1c64448c085a18491cf6012bf1abf4ce94dd4cdb5c69c2"
+      }
+    },
+    {
+      "case": "team-draft",
+      "jobId": 145811332975,
+      "artifactId": 15951805180,
+      "sizeBytes": 933324,
+      "archiveDigest": "sha256:25729a36825cea46bfd14bcc6f0fa3af4df8ee646c737fe1e7b2542d70e7c851",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-draft/team-draft-suite-status.json",
+        "sha256": "2a2d9698f3671f61e63f26d0adf3079fe8d13b5c2cd8c971b635a7b0e34ca577"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-draft/disposable-device-restore.json",
+        "sha256": "2fff0d3ae02ad48ec1ed5ee87a3109945ce75f3532689b4a51aa652fec7a2907"
+      }
+    },
+    {
+      "case": "team-read-components",
+      "jobId": 145811332705,
+      "artifactId": 15951319265,
+      "sizeBytes": 2447935,
+      "archiveDigest": "sha256:7ebc5793b60a6081c5d09558d1aa353df43c78eb64bde2e4700f5d6b46bc848c",
+      "suiteExit": 0,
+      "deviceRestorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-read-components/team-read-components-suite-status.json",
+        "sha256": "451777604b9d601756ae432c55b1146129e85915b48c214c19a5647a741434a7"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-read-components/disposable-device-restore.json",
+        "sha256": "d86d9b2fe8c3a97a7e74b437fb2d1f03c0a2060201e9ca0ba46ed773936e1651"
+      }
+    }
+  ]
+}
