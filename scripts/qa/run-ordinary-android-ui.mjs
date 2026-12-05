@@ -22,7 +22,7 @@ const result = spawnSync(adb, ['-s', device.serial, 'shell', 'am', 'instrument',
   '-e', 'timeout_msec', '240000', '-e', 'sgmBlockInstallations', 'true',
   ...primaryCaptureDiagnosticArguments(process.env.SGM_PRIMARY_CAPTURE_DIAGNOSTICS),
   `be.sportgreenmoove.app.test/${disposableTestRunner}`],
-{ encoding: 'utf8', timeout: 12 * 60_000, maxBuffer: 16 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
+{ encoding: 'utf8', timeout: 18 * 60_000, maxBuffer: 16 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] });
 const elapsedMs = Math.round(performance.now() - startedAt);
 const redact = input => {
   let value = String(input ?? '');

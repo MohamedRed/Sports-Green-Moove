@@ -13,11 +13,14 @@ const bytes = file => readFileSync(new URL(file, root));
 const json = file => JSON.parse(bytes(folder + file));
 const sha = value => createHash('sha256').update(value).digest('hex');
 
-test('the diagnostic candidate only adds one listener and one existing-query log tag', () => {
+test('the ordinary runner only adds a listener and changes the measured host budget against the archive', () => {
   const runner = bytes('scripts/qa/run-ordinary-android-ui.mjs').toString();
   const addition = "  '-e', 'listener', 'be.sportgreenmoove.app.ui.OrdinaryCaseTimingListener',\n";
   assert.equal(runner.split(addition).length, 2);
-  assert.equal(sha(runner.replace(addition, '')), '2a05d95df6a9ce9c88602ca2d3e85a93d480a765d55ab3895c83db5132faefce');
+  const currentBudget = 'timeout: 18 * 60_000';
+  assert.equal(runner.split(currentBudget).length, 2);
+  const restored = runner.replace(addition, '').replace(currentBudget, 'timeout: 12 * 60_000');
+  assert.equal(sha(restored), '2a05d95df6a9ce9c88602ca2d3e85a93d480a765d55ab3895c83db5132faefce');
   const collector = bytes('scripts/qa/native-process-failure-evidence.mjs').toString();
   assert.equal(collector.split("'SGMOrdinaryTiming:I', ").length, 2);
   assert.equal(sha(collector.replace("'SGMOrdinaryTiming:I', ", '')), 'b29447a5c181eb6b6e026839da473268dc8f8f2851e733112c409ece0fe8d7a7');

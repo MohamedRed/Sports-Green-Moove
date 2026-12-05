@@ -145,19 +145,64 @@ test('cancellation stops the owned original command and reader groups', {timeout
 test('workflow coverage and original instrumentation contract stay intact', () => {
   const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
   const original = read('scripts/qa/run-ordinary-android-ui.mjs');
-  assert(original.includes('timeout: 12 * 60_000, maxBuffer: 16 * 1024 * 1024'));
+  assert(original.includes('timeout: 18 * 60_000, maxBuffer: 16 * 1024 * 1024'));
   assert(original.includes("'-e', 'timeout_msec', '240000'"));
   assert(original.includes('report.passed > 0 && report.failed === 0'));
   const shell = read('scripts/run-android-ui-tests-and-collect-screenshots.sh');
   assert.equal(shell.match(/node "\$repo_root\/scripts\/qa\/observe-and-run-ordinary-android-ui.mjs"/g).length, 1);
   for (const file of ['native-ci.yml', 'web-integration-smoke.yml']) {
     const workflow = parseDocument(read('.github/workflows/' + file)).toJSON();
+    if (file === 'native-ci.yml') assert.equal(workflow.jobs['android-native-ui']['timeout-minutes'], 50);
     for (const event of ['push', 'pull_request'])
       assert(workflow.on[event].paths.includes('tests/ordinary-clock-stream.test.mjs'));
     assert(Object.values(workflow.jobs).some(job => (job.steps ?? []).some(step =>
       step.run?.includes('node --test tests/android-junit-transcript.test.mjs') &&
       step.run?.includes('tests/ordinary-clock-stream.test.mjs'))));
   }
+});
+
+test('the retained hosted timeout accounts for elapsed time with consecutive matched callbacks', () => {
+  const root = new URL('../docs/release/evidence/android-ordinary-budget-2026-12-05/', import.meta.url);
+  const read = file => readFileSync(new URL(file, root));
+  const selected = JSON.parse(read('selected-members.json'));
+  assert.equal(selected.artifactId, 15904275108);
+  for (const row of selected.members) {
+    const retained = read(row.file);
+    const original = row.encoding === 'gzip' ? gunzipSync(retained) : retained;
+    assert.equal(original.length, row.originalBytes);
+    assert.equal(createHash('sha256').update(retained).digest('hex'), row.retainedSha256);
+    assert.equal(createHash('sha256').update(original).digest('hex'), row.originalSha256);
+  }
+  const callbacks = gunzipSync(read('ordinary-clock-stream.log.gz')).toString()
+    .split('\n').filter(Boolean).map(parseOrdinaryClockLine);
+  const summary = summarizeOrdinaryClocks(callbacks);
+  const receipt = JSON.parse(read('ordinary-clock-stream.json'));
+  assert.equal(receipt.status, 'collected');
+  assert.deepEqual(summary, receipt.clocks);
+  assert.equal(summary.prefixConsistent, true);
+  assert.equal(summary.recordCount, 697);
+  assert.equal(summary.completedClocks, 348);
+  let caseMs = 0, gapMs = 0;
+  for (let i = 0; i < callbacks.length - 1; i += 2) {
+    const [start, finish, next] = callbacks.slice(i, i + 3).map(row => row.record);
+    caseMs += finish.elapsedMs - start.elapsedMs;
+    gapMs += next.elapsedMs - finish.elapsedMs;
+  }
+  assert.equal(caseMs, 708135);
+  assert.equal(gapMs, 2168);
+  const transcript = gunzipSync(read('ordinary-instrumentation.txt.gz')).toString();
+  const ordinary = observeIncompleteOrdinaryTranscript(transcript);
+  assert.equal(ordinary.announcedCases, 354);
+  assert.equal(ordinary.endedCases, summary.completedClocks);
+  assert.deepEqual(JSON.parse(read('ordinary-process.json')), {
+    scope: 'single-ordinary-instrumentation-command-not-flow-proof',
+    status: null, signal: 'SIGTERM', errorCode: 'ETIMEDOUT', elapsedMs: 720005, stderr: '',
+  });
+  assert.equal(ordinary.completeRunnerResultObserved, false);
+  assert.deepEqual(JSON.parse(read('native-suite-status.json')), {
+    scope: 'native-suite-exit-status-not-flow-verification',
+    ordinaryTests: 1, componentEvidence: 0, localReplay: 0,
+  });
 });
 
 test('original source-bound timeout remains incomplete despite the separate successful replay', () => {

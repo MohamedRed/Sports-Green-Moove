@@ -104,10 +104,10 @@ test('a complete passing or failing transcript does not invoke the pre-report fa
   }
 });
 
-test('the runner keeps every test, deadline, buffer, assertion, redaction and original receipt write boundary', () => {
+test('the runner keeps every test, the per-case deadline, buffer, assertions, redaction and original receipt boundaries', () => {
   const source = readFileSync(new URL('../scripts/qa/run-ordinary-android-ui.mjs', import.meta.url), 'utf8');
   assert(source.includes('ordinaryProcessObservation(result, {elapsedMs, stderr})'));
-  assert(source.includes('timeout: 12 * 60_000, maxBuffer: 16 * 1024 * 1024'));
+  assert(source.includes('timeout: 18 * 60_000, maxBuffer: 16 * 1024 * 1024'));
   assert(source.includes("'-e', 'timeout_msec', '240000'"));
   assert(source.includes('const transcript = redact(result.stdout), stderr = redact(result.stderr)'));
   assert(source.indexOf('ordinaryProcessObservation(result, {elapsedMs, stderr})') < source.indexOf('requireOrdinaryInstrumentation(result, transcript'));

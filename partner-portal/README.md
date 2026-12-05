@@ -2,6 +2,13 @@
 
 ## Current Publication Policy
 
+The 171fa7f7 full Android run ends at its host deadline after 348 of 354 cases.
+The captured time is concentrated within the cases. The ordinary CI budget
+now allows eighteen minutes, with the same cases and individual limits.
+Publish the observed result and the pending rerun. Preserve previous results,
+flows, dates, media, tours, blockers and public access. See
+`android-ordinary-budget-2026-12-05`.
+
 The 6dcc Android ordinary command reaches its unchanged twelve-minute host limit
 after 291 starts and 290 ends out of 354 cases. The separate replay and eleven
 focused jobs pass; they do not repair the incomplete ordinary gate. An independent
