@@ -49,6 +49,11 @@ Power saving in its native Settings. The Pixel 10 on Android 16 showed a
 disabled Battery Saver switch in the tested session. The [device check](evidence/android-power-saving-app-live-2026-12-05/README.md)
 records the conditions for both devices.
 
+A separate [Galaxy S24 session](evidence/android-screen-lock-app-live-2026-12-05/README.md)
+showed that the double-tap lock gesture was off and the App Live toolbar
+offered no visible lock or wake control. Verify an actual lock and wake
+cycle on the selected device before using it for `locked_screen_tracking`.
+
 BrowserStack App Automate remains the preferred repeatable automated cloud path
 only when an App Automate subscription is available. Use the inert workflow
 template at `docs/ci/browserstack-real-device.yml.template` after a maintainer
