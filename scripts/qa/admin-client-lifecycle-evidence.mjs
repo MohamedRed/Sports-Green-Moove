@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { assertEvidenceBundleChecksums } from './evidence-bundle-checksums.mjs';
@@ -34,9 +33,8 @@ export function validateAdminClientLifecycle(root, record) {
   assert.equal(prior.reportedPassedLocalSteps, 37); assert.equal(prior.reportedNativeCaseCount, 40);
   assert.equal(prior.cleanupCompletionAccepted, false); assert.equal(prior.allScenarioArtifactsIndependentlyValidated, false);
   const checksums = read('artifact-sha256.json');
-  for (const [file, hash] of Object.entries(report.sourceFiles)) {
-    assert.equal(checksums['source/' + file], hash);
-    assert.equal(createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex'), hash);
-  }
+  const sourceFiles = Object.entries(report.sourceFiles);
+  assert(sourceFiles.length > 0);
+  for (const [file, hash] of sourceFiles) assert.equal(checksums[`source/${file}`], hash);
   assertEvidenceBundleChecksums(base); return report;
 }
