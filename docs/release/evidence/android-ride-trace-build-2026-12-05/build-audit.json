@@ -1,0 +1,48 @@
+{
+  "scope": "local-apk-audit-and-focused-emulator",
+  "priorAppLiveUpload": {
+    "packageName": "be.sportgreenmoove.app.local",
+    "byteCount": 35258942,
+    "sha256": "29ae56b521ee11e6e3d47af7a58b4a15ce46d2580c4c954db8f76358c7c9f186",
+    "firebaseHost": "127.0.0.1",
+    "configuration": {
+      "DEBUG": true,
+      "SGM_LIVE_BACKEND_UI_TEST": false,
+      "SGM_LOCAL_REAL_MAPS_UI": false,
+      "SGM_LOCAL_RIDE_TRACE": false,
+      "SGM_LOCAL_SUPPORT_TRACE": false,
+      "SGM_USE_FIREBASE_EMULATOR": true
+    },
+    "traceTag": "SGM.RideObservation",
+    "apkSignatureVerified": true
+  },
+  "diagnosticApk": {
+    "filename": "sgm-ride-trace-a63ea587.apk",
+    "sourceSha": "a63ea58729b167eb39fd376aa71c0e7178fab8b4",
+    "packageName": "be.sportgreenmoove.app.local",
+    "byteCount": 35258942,
+    "sha256": "796fde8bcf40164dca2e95cedd439f18e5de23079f494ee4f6ee2d6d20715040",
+    "firebaseHost": "127.0.0.1",
+    "configuration": {
+      "DEBUG": true,
+      "SGM_LIVE_BACKEND_UI_TEST": false,
+      "SGM_LOCAL_REAL_MAPS_UI": false,
+      "SGM_LOCAL_RIDE_TRACE": true,
+      "SGM_LOCAL_SUPPORT_TRACE": false,
+      "SGM_USE_FIREBASE_EMULATOR": true
+    },
+    "traceTag": "SGM.RideObservation",
+    "apkSignatureVerified": true,
+    "firebaseMessagingAutoInit": false
+  },
+  "focusedEmulator": {
+    "runId": 47544248845,
+    "jobId": 145749176995,
+    "artifactId": 15943326514,
+    "sourceSha": "a63ea58729b167eb39fd376aa71c0e7178fab8b4",
+    "nativeCases": 1,
+    "staleWaitElapsedMs": 90571,
+    "verifiedSourceFileCount": 38,
+    "restored": true
+  }
+}

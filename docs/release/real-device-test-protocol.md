@@ -95,6 +95,12 @@ started an isolated ride and recorded both simulated points in the backend.
 The ride screen still displayed an old-position warning after the second
 point arrived. Live display remains an open prerequisite on this route.
 
+To diagnose that prerequisite on a disposable Android phone, use an
+isolated debug build compiled with `SGM_LOCAL_RIDE_TRACE=true` and the
+same approved loopback host. The [build audit](evidence/android-ride-trace-build-2026-12-05/README.md)
+verified the flag and package for the locally built diagnostic APK.
+The 17 November upload had the flag disabled.
+
 If this preflight fails, keep the trial incomplete and stop the tracking replay.
 Do not replace the SDK, add polling, widen tunnel access, use production records,
 or count a manual screen refresh as live recovery. An alternative test route
