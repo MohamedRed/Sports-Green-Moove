@@ -47,10 +47,13 @@ class LocalNativeTrackingStartupTest {
         suspend fun fetchRide(): Map<*, *> =
             FirebaseFunctions.getInstance().getHttpsCallable("getActiveRide").call(mapOf("rideSessionId" to rideId)).await().data as Map<*, *>
         fun serverReference() = runBlocking { fetchRide() }
-        suspend fun fetchRidePoint(): Map<*, *> {
+        suspend fun fetchRidePoint(): LocalDriverRidePoint {
             val ride = fetchRide()["ride"] as Map<*, *>
             assertEquals(rideId, ride["rideSessionId"])
-            return ride["vehiclePoint"] as Map<*, *>
+            val point = ride["vehiclePoint"] as Map<*, *>
+            val observation = ride["observation"] as Map<*, *>
+            return LocalDriverRidePoint((point["capturedAt"] as Number).toLong(), (point["lat"] as Number).toDouble(),
+                (point["lng"] as Number).toDouble(), (observation["vehicleAgeMs"] as Number).toLong())
         }
         fun vehicle(): Map<*, *> = runBlocking {
             withTimeout(30_000) {
@@ -80,6 +83,7 @@ class LocalNativeTrackingStartupTest {
         }
         var capturedAt = 0L
         lateinit var liveDisplay: JSONObject
+        lateinit var liveConnection: JSONObject
         try {
             LocalMockLocation(context).use { mock ->
                 fun step(time: Long, fixedElapsed: Long? = null, action: () -> Unit) = mock.withCaptureFeed(time, fixedElapsed, action)
@@ -148,6 +152,11 @@ class LocalNativeTrackingStartupTest {
                     val observedDisplay = verifyDriverLivePosition(compose, mock, ::fetchRidePoint)
                     capture("live-update", SgmTestTags.ActiveRideVehicleUpdate)
                     liveDisplay = observedDisplay.put("movedPoint", JSONObject(vehicle()))
+                    liveConnection = verifyDriverLiveConnection(compose, mock, liveDisplay.getLong("movedCapturedAt"), ::fetchRidePoint) {
+                        capture("live-disconnected", SgmTestTags.ActiveRideStaleWarning)
+                    }
+                    capture("live-reconnected", SgmTestTags.ActiveRideVehicleUpdate)
+                    liveConnection.put("recoveredPoint", JSONObject(vehicle()))
                     compose.onNodeWithTag(SgmTestTags.BottomNavProfileAction).performClick()
                     compose.onNodeWithText("SE DÉCONNECTER").performScrollTo().performClick(); waitFor(SgmTestTags.AuthEmailAction)
                     waitRunning(context, false); assertNull(FirebaseAuth.getInstance().currentUser)
@@ -166,7 +175,7 @@ class LocalNativeTrackingStartupTest {
             .put("scope", "local-monotonic-clock-startup-not-physical-gps").put("clockProtocolVersion", 2).put("projectId", "demo-sgm-local-qa")
             .put("runId", session.getString("runId")).put("rideSessionId", rideId).put("capturedAt", capturedAt)
             .put("driverUid", "sgm-qa-driver").put("receipts", receipts).put("points", points).put("screenshots", captures)
-            .put("liveDisplay", liveDisplay)
+            .put("liveDisplay", liveDisplay).put("liveConnection", liveConnection)
             .put("captureMethod", "render-enabled-decor-window-pixel-copy")
             .put("retainedStarted", true).put("futureUploadRejected", true).put("wallAheadStarted", true).put("wallBehindResumed", true)
             .put("serviceStoppedOnSignOut", true).put("mockModeRestored", true).put("driverSignedOut", true)

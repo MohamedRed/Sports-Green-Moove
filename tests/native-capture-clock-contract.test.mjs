@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {assertNativeDriverLiveDisplay, nativeClockStartupScope, validateNativeClockStartupReport} from '../scripts/qa/native-clock-startup-evidence.mjs';
+import { assertNativeDriverLiveConnection, assertNativeDriverLiveDisplay, nativeClockStartupScope,
+  validateNativeClockStartupReport } from '../scripts/qa/native-clock-startup-evidence.mjs';
 import {validateNativeStartupReport} from '../scripts/qa/native-startup-retained-evidence.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
@@ -73,9 +74,7 @@ test('the new clock protocol has an explicit scope and cannot inherit historical
   validateNativeStartupReport(legacy);
   assert.throws(() => validateNativeClockStartupReport(legacy));
 });
-test('driver display evidence requires a second stored point and a fresher age on the open screen', () => {
-  const report = versionTwo();
-  assert.throws(() => assertNativeDriverLiveDisplay(report));
+function withDriverLiveDisplay(report) {
   const previous = report.points.wallBehind;
   report.liveDisplay = {
     ageBeforeSeconds: 30,
@@ -87,6 +86,13 @@ test('driver display evidence requires a second stored point and a fresher age o
     rideScreenStayedOpen: true,
   };
   report.screenshots['local-native-startup-live-update.png'] = report.screenshots['local-native-startup-resumed.png'];
+  return report;
+}
+
+test('driver display evidence requires a second stored point and a fresher age on the open screen', () => {
+  assert.throws(() => assertNativeDriverLiveDisplay(versionTwo()));
+  const report = withDriverLiveDisplay(versionTwo());
+  const previous = report.points.wallBehind;
   validateNativeClockStartupReport(report);
   for (const mutate of [
     live => { live.ageBeforeSeconds = 10; },
@@ -98,6 +104,37 @@ test('driver display evidence requires a second stored point and a fresher age o
   ]) {
     const changed = structuredClone(report);
     mutate(changed.liveDisplay);
+    assert.throws(() => validateNativeClockStartupReport(changed));
+  }
+});
+
+test('a client disconnection requires a fresh upload during the warning and recovery after the client reconnects', () => {
+  const report = withDriverLiveDisplay(versionTwo());
+  assert.throws(() => assertNativeDriverLiveConnection(report));
+  const moved = report.liveDisplay.movedPoint;
+  const capture = moved.capturedAt + 60_000;
+  report.liveConnection = {
+    connectionStates: [true, false, true],
+    warningWhileDisconnected: true,
+    uploadedWhileDisconnectedAt: capture,
+    backendAgeAtWarningMs: 30_000,
+    recoveredDisplayAgeSeconds: 31,
+    rideScreenStayedOpen: true,
+    recoveredPoint: {...moved, lat: 50.7187, lng: 4.6187, capturedAt: capture,
+      deviceCapturedAt: capture, uploadedAt: capture + 1_000},
+  };
+  for (const state of ['disconnected', 'reconnected'])
+    report.screenshots[`local-native-startup-live-${state}.png`] = report.screenshots['local-native-startup-resumed.png'];
+  validateNativeClockStartupReport(report);
+  for (const mutate of [
+    live => { live.connectionStates = [true, true, true]; },
+    live => { live.warningWhileDisconnected = false; },
+    live => { live.backendAgeAtWarningMs = 90_000; },
+    live => { live.recoveredDisplayAgeSeconds = 90; },
+    live => { live.recoveredPoint.capturedAt = moved.capturedAt; },
+  ]) {
+    const changed = structuredClone(report);
+    mutate(changed.liveConnection);
     assert.throws(() => validateNativeClockStartupReport(changed));
   }
 });
