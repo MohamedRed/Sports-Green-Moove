@@ -28,6 +28,22 @@ the manual scenario checklist below, then attach the App Live session artifacts
 and sanitized backend exports to the release manifest. App Live does not run the
 Espresso/Compose automation suite.
 
+For tracking scenarios where the parent observes live driver and child
+updates, verify that the test setup can keep all three sessions active on the
+same ride. App Live documents up to four concurrent devices in Chrome on
+Team Pro and above. Its single-tab mode does not support Local Testing. Check
+the entitlement in the signed-in account before selecting a session layout.
+[Multi-device testing](https://www.browserstack.com/docs/app-live/multi-device-testing/single-tab).
+
+On the selected Android device, verify the controls needed for the intended
+scenarios before starting the ride. Check the App Live toolbar for Home,
+force-stop, location, and network controls, and confirm that the device can
+enter a locked state and enable Battery Saver. BrowserStack documents Offline
+mode on Android 11 and later through Throttle Network, which depends on plan
+entitlement. Record unavailable controls against the affected scenarios.
+[App Live toolbar](https://www.browserstack.com/docs/app-live/get-started/toolbar) ·
+[Network simulation](https://www.browserstack.com/docs/app-live/advanced-features/network-simulation).
+
 BrowserStack App Automate remains the preferred repeatable automated cloud path
 only when an App Automate subscription is available. Use the inert workflow
 template at `docs/ci/browserstack-real-device.yml.template` after a maintainer
