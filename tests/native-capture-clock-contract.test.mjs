@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
-import {nativeClockStartupScope, validateNativeClockStartupReport} from '../scripts/qa/native-clock-startup-evidence.mjs';
+import {assertNativeDriverLiveDisplay, nativeClockStartupScope, validateNativeClockStartupReport} from '../scripts/qa/native-clock-startup-evidence.mjs';
 import {validateNativeStartupReport} from '../scripts/qa/native-startup-retained-evidence.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
@@ -72,6 +72,34 @@ test('the new clock protocol has an explicit scope and cannot inherit historical
   const legacy = JSON.parse(read('docs/release/evidence/native-startup-pass-2026-10-19/native-startup-results.json'));
   validateNativeStartupReport(legacy);
   assert.throws(() => validateNativeClockStartupReport(legacy));
+});
+test('driver display evidence requires a second stored point and a fresher age on the open screen', () => {
+  const report = versionTwo();
+  assert.throws(() => assertNativeDriverLiveDisplay(report));
+  const previous = report.points.wallBehind;
+  report.liveDisplay = {
+    ageBeforeSeconds: 30,
+    ageAfterSeconds: 6,
+    previousCapturedAt: previous.capturedAt,
+    movedCapturedAt: previous.capturedAt + 30_000,
+    movedPoint: {...previous, lat: 50.7177, lng: 4.6177, capturedAt: previous.capturedAt + 30_000,
+      deviceCapturedAt: previous.capturedAt + 30_000, uploadedAt: previous.capturedAt + 31_000},
+    rideScreenStayedOpen: true,
+  };
+  report.screenshots['local-native-startup-live-update.png'] = report.screenshots['local-native-startup-resumed.png'];
+  validateNativeClockStartupReport(report);
+  for (const mutate of [
+    live => { live.ageBeforeSeconds = 10; },
+    live => { live.ageAfterSeconds = 31; },
+    live => { live.rideScreenStayedOpen = false; },
+    live => { live.movedPoint.capturedAt = live.previousCapturedAt; },
+    live => { live.movedPoint.rideSessionId = 'another-ride'; },
+    live => { live.movedPoint.lat = previous.lat; },
+  ]) {
+    const changed = structuredClone(report);
+    mutate(changed.liveDisplay);
+    assert.throws(() => validateNativeClockStartupReport(changed));
+  }
 });
 for (const mutate of [
   row => { row.clockProtocolVersion = 1; },

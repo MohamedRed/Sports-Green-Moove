@@ -5,7 +5,13 @@ import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicReference
 
 internal fun LocalMockLocation.withCaptureFeed(capturedAt: Long, captureElapsedNanos: Long? = null, action: () -> Unit) {
-    fun update() { if (captureElapsedNanos == null) emit(capturedAt) else emit(capturedAt, captureElapsedNanos) }
+    withMockLocationFeed(
+        update = { if (captureElapsedNanos == null) emit(capturedAt) else emit(capturedAt, captureElapsedNanos) },
+        action = action,
+    )
+}
+
+internal fun withMockLocationFeed(update: () -> Unit, action: () -> Unit) {
     update()
     val sensorError = AtomicReference<Throwable?>()
     val scheduler = Executors.newSingleThreadScheduledExecutor()

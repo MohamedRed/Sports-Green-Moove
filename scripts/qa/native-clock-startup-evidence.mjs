@@ -2,6 +2,28 @@ import assert from 'node:assert/strict';
 
 export const nativeClockStartupScope = 'local-monotonic-clock-startup-not-physical-gps';
 export const nativeClockStartupCaptures = ['started', 'ahead', 'resumed', 'signed-out'].map(id => `local-native-startup-${id}.png`);
+const liveDisplayCapture = 'local-native-startup-live-update.png';
+
+export function assertNativeDriverLiveDisplay(marker) {
+  const { ageBeforeSeconds, ageAfterSeconds, previousCapturedAt, movedCapturedAt, movedPoint, rideScreenStayedOpen } = marker.liveDisplay;
+  assert.equal(rideScreenStayedOpen, true);
+  assert(Number.isInteger(ageBeforeSeconds) && ageBeforeSeconds >= 30);
+  assert(Number.isInteger(ageAfterSeconds) && ageAfterSeconds >= 0 && ageAfterSeconds <= 20);
+  assert(Number.isSafeInteger(previousCapturedAt) && previousCapturedAt >= marker.points.wallBehind.capturedAt);
+  assert(Number.isSafeInteger(movedCapturedAt) && movedCapturedAt > previousCapturedAt);
+  assert.equal(movedPoint.capturedAt, movedCapturedAt);
+  assert(Number.isSafeInteger(movedPoint.uploadedAt) && movedPoint.uploadedAt >= movedPoint.capturedAt);
+  assert(Number.isSafeInteger(movedPoint.deviceCapturedAt) && movedPoint.deviceCapturedAt > 0);
+  assert.equal(movedPoint.rideSessionId, marker.rideSessionId);
+  assert.equal(movedPoint.userId, marker.driverUid);
+  assert.equal(movedPoint.role, 'driver');
+  assert.equal(movedPoint.source, 'nativeFallback');
+  assert.equal(movedPoint.captureClock, 'serverElapsedRealtime');
+  assert(Number.isFinite(movedPoint.lat) && Math.abs(movedPoint.lat - 50.7177) < 0.0001);
+  assert(Number.isFinite(movedPoint.lng) && Math.abs(movedPoint.lng - 4.6177) < 0.0001);
+  assert.match(marker.screenshots[liveDisplayCapture], /^[a-f0-9]{64}$/);
+}
+
 export function assertNativeClockStartupMarker(marker) {
   assert.equal(marker.scope, nativeClockStartupScope); assert.equal(marker.clockProtocolVersion, 2);
   assert.equal(marker.projectId, 'demo-sgm-local-qa'); assert.match(marker.runId, /^[a-f0-9]{32}$/);
@@ -10,7 +32,10 @@ export function assertNativeClockStartupMarker(marker) {
     'serviceStoppedOnSignOut', 'mockModeRestored', 'driverSignedOut', 'firestoreClientTerminated']) assert.equal(marker[key], true, key);
   for (const key of ['physicalDevice', 'providerTrackingVerified', 'mapMovementVerified']) assert.equal(marker[key], false, key);
   assert.equal(marker.captureMethod, 'render-enabled-decor-window-pixel-copy');
-  assert.deepEqual(Object.keys(marker.screenshots).sort(), [...nativeClockStartupCaptures].sort());
+  const screenshots = Object.hasOwn(marker, 'liveDisplay')
+    ? [...nativeClockStartupCaptures, liveDisplayCapture]
+    : [...nativeClockStartupCaptures];
+  assert.deepEqual(Object.keys(marker.screenshots).sort(), screenshots.sort());
   assert.deepEqual(Object.keys(marker.points).sort(), ['retainedStart', 'wallAhead', 'wallBehind']);
   const {retainedStart: first, wallAhead: ahead, wallBehind: behind} = marker.points;
   for (const point of [first, ahead, behind]) {
@@ -43,6 +68,7 @@ export function assertNativeClockStartupMarker(marker) {
 
 export function validateNativeClockStartupReport(report) {
   assertNativeClockStartupMarker(report);
+  if (Object.hasOwn(report, 'liveDisplay')) assertNativeDriverLiveDisplay(report);
   assert.equal(report.testCount, 1); assert.equal(report.nativeCaseCount, 1);
   assert.deepEqual(report.steps, [{id: 'native-tracking-startup', status: 'passed'}]);
   assert.equal(report.primaryEvidencePhase, 'native-startup');

@@ -20,10 +20,15 @@ internal class LocalMockLocation(context: Context) : AutoCloseable {
         Tasks.await(client.setMockMode(true), 15, TimeUnit.SECONDS)
     }
 
-    fun emit(capturedAt: Long = System.currentTimeMillis(), captureElapsedNanos: Long = SystemClock.elapsedRealtimeNanos()): Location {
+    fun emit(
+        capturedAt: Long = System.currentTimeMillis(),
+        captureElapsedNanos: Long = SystemClock.elapsedRealtimeNanos(),
+        latitudeDegrees: Double = 50.7167,
+        longitudeDegrees: Double = 4.6167,
+    ): Location {
         val location = Location("fused").apply {
-            latitude = 50.7167
-            longitude = 4.6167
+            latitude = latitudeDegrees
+            longitude = longitudeDegrees
             accuracy = 5f
             time = capturedAt
             elapsedRealtimeNanos = captureElapsedNanos
