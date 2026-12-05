@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'booking', title: 'Les essais sur téléphone attendent la mise à jour du service',
+    text: 'Le contrôle du service en ligne confirme que les essais de réservation, de contact d’urgence, de messagerie et de notifications restent en attente. Ils reprendront après le déploiement de la mise à jour.',
+    source: 'docs/release/evidence/production-routing-recheck-2026-12-05/authenticated-inventory.json' },
   { date: '2026-12-05', flow: 'booking', title: 'Des fonctions restent indisponibles en ligne',
     text: 'Les adresses de démarrage et de consultation d’un trajet répondent au contrôle de disponibilité. Sept fonctions contrôlées restent indisponibles, dont les réservations, les contacts d’urgence et la messagerie. Les essais sur téléphone attendent encore la mise à jour.',
     source: 'docs/release/evidence/production-routing-recheck-2026-12-05/README.md' },
