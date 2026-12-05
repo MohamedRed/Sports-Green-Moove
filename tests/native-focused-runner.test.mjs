@@ -84,6 +84,11 @@ test('all dedicated jobs and cleanup remain mandatory under the existing release
   assert.equal(native.jobs['android-focused-safety-ui'].uses, './.github/workflows/native-focused-ui.yml');
   assert(Object.values(native.jobs).some((job) => job.steps?.some((step) => JSON.stringify(step).includes('run-android-ui-tests-and-collect-screenshots.sh'))));
   const job = focused.jobs['focused-case'], gate = focused.jobs['focused-safety-ui'];
+  const setupJava = job.steps.find((step) => step.uses === 'actions/setup-java@v5');
+  assert.equal(setupJava.with.cache, 'gradle');
+  assert.deepEqual(setupJava.with['cache-dependency-path'].trim().split('\n'), [
+    'android/**/*.gradle.kts', 'android/**/gradle.properties', 'android/**/gradle-wrapper.properties',
+  ]);
   assert.equal(job.strategy['fail-fast'], false); assert.deepEqual(job.strategy.matrix.case, focusedCases);
   assert(job.steps.some((step) => step.with?.script === 'bash scripts/run-focused-android-ui.sh ${{ matrix.case }}'));
   assert(job.steps.some((step) => step.if === '${{ always() }}' && step.with?.name === 'android-focused-safety-ui-${{ matrix.case }}'));
