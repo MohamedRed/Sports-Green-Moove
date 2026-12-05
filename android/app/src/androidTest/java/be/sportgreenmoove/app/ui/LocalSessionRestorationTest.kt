@@ -5,6 +5,8 @@ import android.provider.Settings
 import androidx.compose.ui.test.*
 import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
+import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
+import androidx.test.runner.lifecycle.Stage
 import androidx.test.uiautomator.UiDevice
 import be.sportgreenmoove.app.BuildConfig
 import be.sportgreenmoove.app.MainActivity
@@ -77,12 +79,11 @@ class LocalSessionRestorationTest {
                 device.setOrientationLeft()
                 phase = "rotated-error"
                 orientation(context, device, Configuration.ORIENTATION_LANDSCAPE)
-                compose.waitUntil(60_000) {
-                    control(port, session, "state").getInt("restorationAttempts") == 2 &&
-                        compose.onAllNodesWithTag("session.restore.error").fetchSemanticsNodes().isNotEmpty()
-                }
+                waitForRecreatedScreen(checkNotNull(initialActivity), "session.restore.error")
                 activity.onActivity { assertNotSame(initialActivity, it) }
-                failedScreen(); transport.checkpoint("rotated-error"); capture("rotated-error", true)
+                failedScreen()
+                assertEquals(2, control(port, session, "state").getInt("restorationAttempts"))
+                transport.checkpoint("rotated-error"); capture("rotated-error", true)
                 assertEquals("recover", control(port, session, "recover").getString("phase"))
                 phase = "retry"
                 compose.onNodeWithTag("session.restore.retry").performScrollTo().performClick()
@@ -94,10 +95,7 @@ class LocalSessionRestorationTest {
                 device.setOrientationNatural()
                 phase = "restored"
                 orientation(context, device, Configuration.ORIENTATION_PORTRAIT)
-                compose.waitUntil(60_000) {
-                    control(port, session, "state").getInt("restorationAttempts") == 4 &&
-                        compose.onAllNodesWithTag(SgmTestTags.HomeScreen).fetchSemanticsNodes().isNotEmpty()
-                }
+                waitForRecreatedScreen(checkNotNull(landscapeActivity), SgmTestTags.HomeScreen)
                 readyScreen()
                 transport.checkpoint("restored")
                 activity.onActivity { assertNotSame(landscapeActivity, it) }
@@ -166,6 +164,15 @@ class LocalSessionRestorationTest {
         assertEquals("sgm-qa-parent", FirebaseAuth.getInstance().currentUser?.uid)
     }
     private fun waitFor(tag: String) = compose.waitForComposeNode(hasTestTag(tag), 60_000)
+    private fun waitForRecreatedScreen(previous: MainActivity, tag: String) {
+        compose.waitUntil(60_000) {
+            val recreated = compose.runOnUiThread {
+                ActivityLifecycleMonitorRegistry.getInstance().getActivitiesInStage(Stage.RESUMED)
+                    .any { it is MainActivity && it !== previous }
+            }
+            recreated && compose.onAllNodesWithTag(tag).fetchSemanticsNodes().isNotEmpty()
+        }
+    }
     private fun orientation(context: android.content.Context, device: UiDevice, expected: Int) {
         compose.waitUntil(15_000) { context.resources.configuration.orientation == expected &&
             (device.displayWidth > device.displayHeight) == (expected == Configuration.ORIENTATION_LANDSCAPE) }

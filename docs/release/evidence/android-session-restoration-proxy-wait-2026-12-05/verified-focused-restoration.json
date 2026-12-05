@@ -1,0 +1,56 @@
+{
+  "sourceCommit": "d077356c837c4c1dc26b06537b5e325b81a9a7a3",
+  "runId": 47568607940,
+  "jobId": 145826032568,
+  "artifact": {
+    "id": 15953178182,
+    "digest": "sha256:1e2d9f99e255e24cd53ddd325ea020ad12d28f2b66e17a7638008f3cb6dc8986",
+    "size_in_bytes": 433543
+  },
+  "failure": {
+    "phase": "restored",
+    "error": "SocketTimeoutException",
+    "operation": "test proxy state read during rotation wait",
+    "uiNodeCounts": {
+      "loading": 1,
+      "error": 0,
+      "home": 0,
+      "signIn": 0
+    },
+    "sameParentStillAuthenticated": true,
+    "restorationHttpStatuses": [
+      503,
+      503,
+      200,
+      200
+    ],
+    "controlledProxyTcpConnectedDuringFailureObservation": true
+  },
+  "devicePolicyRestorationVerified": true,
+  "members": {
+    "LocalSessionRestorationTest-instrumentation.txt": {
+      "path": "local-ui-evidence/f6c80d0a8c16800131a0a63a55c26cb0/LocalSessionRestorationTest-instrumentation.txt",
+      "sha256": "2ff43b7243c6d09afa8a2204a366d8d9631b30f2745ccc8d2e112d00c7092b02"
+    },
+    "session-failure-before-close.json": {
+      "path": "local-ui-evidence/f6c80d0a8c16800131a0a63a55c26cb0/session-failure-before-close.json",
+      "sha256": "cd0713c67940c3b012e6a50ea8e7d1698c7ee04cba8f99e0f6d7dead82f461e6"
+    },
+    "session-restoration-proxy-failed.json": {
+      "path": "local-ui-evidence/f6c80d0a8c16800131a0a63a55c26cb0/session-restoration-proxy-failed.json",
+      "sha256": "3ba9ae197064b486d76efc9abbf51f3992709af7f0f2500cd4c1c78bfe05cae2"
+    },
+    "session-transport-observations.json": {
+      "path": "local-ui-evidence/f6c80d0a8c16800131a0a63a55c26cb0/session-transport-observations.json",
+      "sha256": "ef48ab3cf44bf3b65ca2159c281489bc2c37b8b368d72ec395ed540e75875fcf"
+    },
+    "session-restoration-suite-status.json": {
+      "path": "focused-safety-ui/session-restoration/session-restoration-suite-status.json",
+      "sha256": "772f9daa85de1a52edb0c86946dfb4c71e763aed65b14cc8030edf9fc8775fac"
+    },
+    "disposable-device-restore.json": {
+      "path": "focused-safety-ui/session-restoration/disposable-device-restore.json",
+      "sha256": "ce0609a9e5f2dd24722dfa5fa8dd49ff54d61e6e3344a50ab8e7a7804195f48f"
+    }
+  }
+}

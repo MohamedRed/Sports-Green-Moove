@@ -67,6 +67,12 @@ test('native diagnostics only observe local sockets and do not weaken original U
   assert(native.indexOf('transport.checkpoint("failure")') < native.indexOf('finally {'));
   assert(native.includes('error.addSuppressed(diagnostic)')); assert(native.includes('failure?.let { throw it }'));
   assert(native.includes('compose.waitForComposeNode(hasTestTag(tag), 60_000)')); assert(native.includes('assertEquals(4, control('));
+  assert.equal((native.match(/control\(port, session, "state"\)/g) ?? []).length, 4);
+  assert(native.indexOf('waitForRecreatedScreen(checkNotNull(initialActivity)') < native.indexOf('assertEquals(2, control('));
+  assert(native.indexOf('waitForRecreatedScreen(checkNotNull(landscapeActivity)') < native.indexOf('assertEquals(4, control('));
+  const screenWait = native.slice(native.indexOf('private fun waitForRecreatedScreen'), native.indexOf('private fun orientation'));
+  assert(screenWait.includes('getActivitiesInStage(Stage.RESUMED)') && screenWait.includes('it !== previous'));
+  assert(!screenWait.includes('control('));
   const host = read('scripts/qa/local-session-restoration-ui.mjs');
   assert(host.includes('session.runId, { complete: true }')); assert(host.includes('verifySessionRestorationRecords(baseline,'));
   assert(host.includes('assertInstrumentationPassed(transcript, 1)')); assert(host.includes('if (failure) throw failure;'));
