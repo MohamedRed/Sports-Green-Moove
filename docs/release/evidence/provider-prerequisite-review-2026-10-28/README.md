@@ -43,3 +43,18 @@ refreshing the CLI login would not by itself prove billing-link permissions.
 
 These are prerequisite observations, not accepted tracking, payment or release
 requirements. No infrastructure changed, so no Terraform apply was performed.
+
+## App Live account recheck, 5 December 2026
+
+At 09:14 UTC the signed-in App Live dashboard listed a Pixel 10 on Android 16 and
+displayed **Please restart your plan to continue testing** beneath the device
+list. Device availability in the catalogue does not prove that a session can be
+started. The subscription page showed plan offers and did not establish an
+active entitlement for the selected account. No subscription change, phone
+session, app upload or Local tunnel was started.
+
+BrowserStack's [current multi-device guide](https://www.browserstack.com/docs/app-live/multi-device-testing/single-tab)
+requires Team Pro or above to run concurrent devices in one Chrome tab. A
+single-device session would cover only scenarios that do not require a driver,
+child and parent session to remain active together. The production backend
+prerequisites are tracked in the [authenticated inventory](../production-routing-recheck-2026-12-05/README.md).
