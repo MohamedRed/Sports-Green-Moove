@@ -8,6 +8,7 @@ import { parseDocument } from 'yaml';
 import { gunzipSync } from 'node:zlib';
 import { createHash } from 'node:crypto';
 import { observeIncompleteOrdinaryTranscript } from '../scripts/qa/ordinary-cutoff-observation.mjs';
+import { androidJUnitXml, parseAndroidJUnitTranscript } from '../scripts/qa/android-junit-transcript.mjs';
 import { parseOrdinaryClockLine, summarizeOrdinaryClocks, clockScope, clockLimits } from '../scripts/qa/ordinary-clock-records.mjs';
 import { observeOrdinaryCommand } from '../scripts/qa/ordinary-clock-observer.mjs';
 
@@ -203,6 +204,38 @@ test('the retained hosted timeout accounts for elapsed time with consecutive mat
     scope: 'native-suite-exit-status-not-flow-verification',
     ordinaryTests: 1, componentEvidence: 0, localReplay: 0,
   });
+});
+
+test('the retained full pass completes the ordinary inventory and independent replay within the corrected budget', () => {
+  const base = new URL('../docs/release/evidence/android-full-gate-c589695d-2026-12-05/', import.meta.url);
+  const read = file => readFileSync(new URL(file, base));
+  const json = file => JSON.parse(read(file));
+  for (const item of json('selected-members.json').retained) {
+    const retained = read(item.file);
+    const original = item.encoding === 'gzip' ? gunzipSync(retained) : retained;
+    assert.equal(original.length, item.originalBytes);
+    assert.equal(createHash('sha256').update(original).digest('hex'), item.originalSha256);
+    assert.equal(createHash('sha256').update(retained).digest('hex'), item.retainedSha256);
+  }
+  const ordinary = parseAndroidJUnitTranscript(gunzipSync(read('ordinary-instrumentation.txt.gz')).toString());
+  assert.deepEqual([ordinary.caseCount, ordinary.passed, ordinary.skipped, ordinary.failed], [354, 299, 55, 0]);
+  assert.equal(gunzipSync(read('TEST-guarded-components.xml.gz')).toString(), androidJUnitXml(ordinary));
+  const process = json('ordinary-process.json');
+  assert.deepEqual([process.status, process.signal, process.errorCode], [0, null, null]);
+  assert(process.elapsedMs > 720_000 && process.elapsedMs < 1_080_000);
+  const suite = json('native-suite-status.json');
+  assert.deepEqual([suite.ordinaryTests, suite.componentEvidence, suite.localReplay], [0, 0, 0]);
+  const report = json('summary.json'), run = json('native-run.json'), artifact = json('artifact-source.json');
+  assert.equal(run.conclusion, 'success');
+  assert.equal(run.jobs.find(job => job.databaseId === report.jobId).conclusion, 'success');
+  assert.equal(report.sourceCommit, artifact.workflow_run.head_sha);
+  assert.equal(run.headSha, report.sourceCommit);
+  assert.equal(report.runId, run.databaseId);
+  assert.equal(report.artifactId, artifact.id);
+  assert.deepEqual([report.replayGroups, report.replayCases, report.verifiedCopies, report.focusedPassed], [37, 40, 17, 11]);
+  assert.equal(json('disposable-store-restore.json').verified, true);
+  assert.equal(json('complete.json').targetExitObserved, true);
+  for (const key of ['physicalTrackingAccepted', 'safetyAuditAccepted', 'releaseAccepted']) assert.equal(report[key], false);
 });
 
 test('original source-bound timeout remains incomplete despite the separate successful replay', () => {

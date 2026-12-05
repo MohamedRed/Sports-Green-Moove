@@ -2,6 +2,13 @@
 
 ## Current Publication Policy
 
+The c589 Android workflow passes 354 ordinary cases with 55 explicit skips,
+37 replay groups and 40 native replay cases. The reviewed chat reply-loss
+scenario preserves one message across three attempts. The synthetic suite
+restores device policy and its emulator exits. Publish the new simulation
+result with the interrupted attempts in history. Physical tracking and release
+evidence remain open. See `android-full-gate-c589695d-2026-12-05`.
+
 The 171fa7f7 full Android run ends at its host deadline after 348 of 354 cases.
 The captured time is concentrated within the cases. The ordinary CI budget
 now allows eighteen minutes, with the same cases and individual limits.

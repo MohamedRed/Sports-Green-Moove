@@ -225,8 +225,10 @@
       {
         "id": "native_ui_flow_ci",
         "status": "passed",
-        "description": "Native UI flow coverage passed on the validated app-source commit.",
+        "description": "Native UI flow coverage and all eleven focused Android cases passed at c589695d. This entry covers automated CI.",
         "evidenceRefs": [
+          "evidence/android-full-gate-c589695d-2026-12-05/README.md",
+          "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769735",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/27694823687/job/81915079380",
           "evidence/pr-user-flow-checks-2026-06-18.json"
         ]
@@ -234,8 +236,12 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Android connected Compose UI tests passed on the validated app-source commit, with latest manual Native CI verification on release-candidate commit 6a784e3.",
+        "description": "Full Android CI passed at c589695d with 354 ordinary cases (299 passed, 55 skipped), 40 independent replay cases, 17 verified copies and device cleanup. This entry covers automated emulator verification.",
         "evidenceRefs": [
+          "evidence/android-full-gate-c589695d-2026-12-05/README.md",
+          "evidence/android-full-gate-c589695d-2026-12-05/summary.json",
+          "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769735/job/145461920871",
+          "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769735/artifacts/15905681812",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/27694823687/job/81915079553",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/27694823687/artifacts/7697882254",
           "evidence/pr-user-flow-checks-2026-06-18.json",

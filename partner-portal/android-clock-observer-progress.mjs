@@ -16,4 +16,14 @@ export const androidBudgetProgress = {
   source: 'docs/release/evidence/android-ordinary-budget-2026-12-05/README.md',
 };
 
-export const androidCutoffProgressHistory = [androidBudgetProgress, androidClockObserverProgress, androidCutoffProgress];
+export const androidFullGateProgress = {
+  date: '2026-12-05',
+  flow: 'messages',
+  title: 'Le contrôle complet passe en simulation',
+  text: 'Sur 354 cas, 299 passent et 55 sont ignorés comme prévu. Le scénario de réponse perdue confirme un seul message enregistré après la relance. Les essais de suivi sur téléphone restent à faire.',
+  source: 'docs/release/evidence/android-full-gate-c589695d-2026-12-05/README.md',
+};
+
+export const androidCutoffProgressHistory = [
+  androidFullGateProgress, androidBudgetProgress, androidClockObserverProgress, androidCutoffProgress,
+];
