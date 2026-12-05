@@ -55,6 +55,11 @@ Power saving in its native Settings. The Pixel 10 on Android 16 showed a
 disabled Battery Saver switch in the tested session. The [device check](evidence/android-power-saving-app-live-2026-12-05/README.md)
 records the conditions for both devices.
 
+A fresh Galaxy S24 session also showed the isolated app set to **Optimized**
+in **App info → Battery**, with Location and Notifications listed under
+**Not allowed** before sign-in. Record these settings again after the ride
+permission flow, since the initial values apply only to the signed-out app.
+
 A separate [Galaxy S24 session](evidence/android-screen-lock-app-live-2026-12-05/README.md)
 showed that the double-tap lock gesture was off and the App Live toolbar
 offered no visible lock or wake control. A read-only follow-up recorded that

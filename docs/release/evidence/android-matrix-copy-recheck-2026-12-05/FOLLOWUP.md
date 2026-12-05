@@ -26,3 +26,15 @@ All 11 focused Android cases at `e7889460` passed. The independent artifact
 review verified their archive checksums, suite exit status and restored device
 policy. The full replay and the physical Android tracking requirements remain
 open. [Verified archive and comparison records](verified-repeated-transfer.json)
+
+## Full workflow pass with the guest sampler present
+
+The Native CI workflow at `aa1a2935` passed. The original main archive
+verified 299 ordinary passes, 55 skips, zero failures, 40 connected replay
+passes, all 17 primary captures, restored device policy and emulator exit.
+GitHub records all 11 focused jobs as passed. This run did not emit a
+failed-transfer guest sample. The later interruption at the same
+confirmation checkpoint has its own [guest observation](guest-recovery-observation.md).
+[Workflow](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47569799182) ·
+[Main archive](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47569799182/artifacts/15955751289) ·
+[Verification receipt](verified-aa1a-matrix.json)

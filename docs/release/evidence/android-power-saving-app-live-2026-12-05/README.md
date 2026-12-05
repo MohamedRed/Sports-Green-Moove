@@ -25,3 +25,16 @@ The Galaxy observation verifies the required device control and signed-out
 navigation under Power saving. The release `battery_saver` scenario still
 requires an active ride, its tracking behavior and the required artifacts.
 Neither upload bytes nor production-provider behavior was checked here.
+
+## App battery and permission baseline on Galaxy S24
+
+A fresh Android 16 App Live session installed the same listed v0.1.0
+upload. In **App info → Battery**, **Optimized** was selected. The phone
+also offered **Unrestricted** and **Restricted**. **App permissions**
+listed both Location and Notifications under **Not allowed** while the
+app was still signed out.
+
+Both settings were inspected in their initial state. **Open** returned
+to the blank sign-in form, and **Stop Session** returned to the App Live
+dashboard. This signed-out check used the device’s default connectivity.
+The active-ride battery and location scenarios remain open.
