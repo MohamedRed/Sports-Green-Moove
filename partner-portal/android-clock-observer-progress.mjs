@@ -25,6 +25,9 @@ export const androidFullGateProgress = {
 };
 
 export const androidCutoffProgressHistory = [
+  { date: '2026-12-05', flow: 'messages', title: 'Le parent retrouve sa conversation après reconnexion',
+    text: 'Sur un même téléphone de test, le parent et le conducteur se connectent à tour de rôle et échangent deux messages. Le parent retrouve le fil à son retour et la lecture de la réponse est enregistrée.',
+    source: 'docs/release/evidence/android-chat-account-return-app-live-2026-12-05/record-checkpoints.json' },
   { date: '2026-12-05', flow: 'messages', title: 'L’essai de messagerie s’arrête à la reconnexion du parent',
     text: 'La première série se termine avec 299 réussites et 55 cas ignorés comme prévu. Après une réponse du conducteur, l’écran d’accueil du parent n’apparaît pas dans le délai de l’essai.',
     source: 'docs/release/evidence/android-chat-replay-terminal-d437a5cf-2026-12-05/verified-summary.json' },
