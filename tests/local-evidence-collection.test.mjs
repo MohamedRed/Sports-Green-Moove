@@ -7,6 +7,7 @@ import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectLocalUiEvidence, EvidenceCollectionError } from '../scripts/qa/collect-local-ui-evidence.mjs';
+import { createReplayTransferGuestObserver } from '../scripts/qa/replay-transfer-guest-evidence.mjs';
 
 const password = 'synthetic-credential-for-redaction';
 const fixture = fileURLToPath(new URL('./fixtures/adb-evidence-process.mjs', import.meta.url));
@@ -178,6 +179,12 @@ test('all replay copy boundaries use named diagnostics and stay behind complete 
   assert(!runner.includes("run(adb, ['-s', serial, 'pull'"), 'Uncaptured duplicate copy implementation must be removed');
   assert(runner.indexOf("collectEvidence('network-recovery')") < runner.indexOf('verifyChatNetworkUi(networkFixture'));
   assert(runner.includes("assert(result, 'A complete verified replay is required before recording success')"));
+  assert(runner.indexOf("transferGuest.beforeInstrumentation('confirmed-restart')") <
+    runner.indexOf("instrument(['LocalChatProcessRestartTest#prepareConfirmedConversation']"));
+  assert(runner.indexOf("transferGuest.beforeInstrumentation('trip-change-parent-confirmation')") <
+    runner.indexOf("instrument(['LocalTripChangeFlowTest']"));
+  assert(runner.indexOf("const cleanup = collectEvidence('failure-cleanup')") <
+    runner.indexOf('transferGuest.afterCleanup(failure, cleanup)'));
   for (const workflow of ['native-ci.yml', 'web-integration-smoke.yml']) {
     const value = read('.github/workflows/' + workflow);
     assert.equal(value.split('"tests/local-evidence-collection.test.mjs"').length - 1, 2);
@@ -185,6 +192,65 @@ test('all replay copy boundaries use named diagnostics and stay behind complete 
   }
   const pkg = JSON.parse(read('package.json'));
   assert(pkg.scripts['test:local-flow-isolation'].includes('tests/local-evidence-collection.test.mjs'));
+});
+
+const hostedOptions = {
+  platform: 'linux',
+  env: { GITHUB_ACTIONS: 'true', SGM_LOCAL_DISPOSABLE_EMULATOR: 'true' },
+};
+
+test('compares the tracked guest with the recovered guest and preserves the failed primary receipt', t => {
+  const mock = setup(t, 'failed-summary');
+  const phase = 'confirmed-restart';
+  const bootIdSha256 = 'a'.repeat(64);
+  const samples = ['101', '201'].map(startedTicks => ({
+    completed: true,
+    identity: { bootIdSha256, pid: 110, startedTicks },
+  }));
+  let observations = 0;
+  const observer = createReplayTransferGuestObserver({ ...mock.input, preinstalledMatrix: true }, {
+    ...hostedOptions,
+    observeGuest: () => samples[observations++],
+  });
+  observer.beforeInstrumentation('network-recovery');
+  observer.beforeInstrumentation(phase);
+  assert.equal(observations, 1);
+  let failure;
+  assert.throws(() => mock.collect({ phase }), error => {
+    failure = error;
+    return error instanceof EvidenceCollectionError && error.phase === phase;
+  });
+  const cleanup = collectLocalUiEvidence({ ...mock.input, phase: 'failure-cleanup' }, mock.execute, setup(t).spawn);
+  observer.afterCleanup(failure, { ...cleanup, runId: 'b'.repeat(32) });
+  observer.afterCleanup(failure, { ...cleanup, completed: false });
+  assert.equal(observations, 1);
+  observer.afterCleanup(failure, cleanup);
+  observer.afterCleanup(failure, cleanup);
+  assert.equal(observations, 2);
+  const report = JSON.parse(readFileSync(resolve(mock.dir, `adb-guest-recovery-${phase}.json`), 'utf8'));
+  assert.equal(report.runId, runId);
+  assert.equal(report.primaryCopyStatus, 1);
+  assert.equal(report.cleanupCopyStatus, 0);
+  assert.equal(report.comparison.sameBootObserved, true);
+  assert.equal(report.comparison.sameAdbdBirthObserved, false);
+  assert.equal(report.comparison.rootCauseConfirmed, false);
+  assert.equal(mock.read(phase).completed, false);
+});
+
+test('guest observations are limited to the hosted preinstalled disposable matrix', t => {
+  const mock = setup(t);
+  const config = { ...mock.input, preinstalledMatrix: true };
+  for (const [input, options] of [
+    [{ ...config, preinstalledMatrix: false }, hostedOptions],
+    [{ ...config, serial: 'personal-phone' }, hostedOptions],
+    [config, { ...hostedOptions, env: { SGM_LOCAL_DISPOSABLE_EMULATOR: 'true' } }],
+    [config, { ...hostedOptions, platform: 'darwin' }],
+  ]) {
+    const observeGuest = t.mock.fn();
+    const observer = createReplayTransferGuestObserver(input, { ...options, observeGuest });
+    observer.beforeInstrumentation('trip-change-parent-confirmation');
+    assert.equal(observeGuest.mock.callCount(), 0);
+  }
 });
 
 test('a real failed primary copy stays failed when diagnostic cleanup later recovers its files', () => {

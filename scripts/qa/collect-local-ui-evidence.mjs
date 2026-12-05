@@ -18,6 +18,7 @@ export class EvidenceCollectionError extends Error {
   constructor(phase, status, signal, receiptPath) {
     super(`Local evidence collection failed during ${phase}; status=${status}, signal=${signal}. See ${receiptPath}`);
     this.name = 'EvidenceCollectionError';
+    this.phase = phase;
     this.status = status;
     this.signal = signal;
     this.receiptPath = receiptPath;

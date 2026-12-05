@@ -460,6 +460,14 @@ use the existing 30-second in-app cellular preparation deadline, not a longer wa
 forced subscription choice or substitute connection. No physical network-loss,
 GPS or release readiness is established by a simulated device.
 
+The hosted, preinstalled Android matrix samples the guest boot digest and
+`adbd` process identity before the trip-change confirmation and confirmed
+chat restart tests. When the required copy fails and the existing cleanup copy
+returns, `adb-guest-recovery-<phase>.json` records a second read-only sample.
+The report can show a changed boot or process identity between the samples.
+An unavailable sample leaves the comparison unknown. The failed copy remains
+the replay result, and the other cleanup steps still run.
+
 The 30 October macOS read-only Android 35 observation exhausted that passive
 180-second budget with 59 unready samples; no app was installed or flow run.
 This older Google APIs AVD is not equivalent to the fresh Linux CI device.

@@ -18,6 +18,7 @@ import { seedChatRestartUiFixture, checkpointChatRestart, verifyChatRestartUi } 
 import { stopDisposableChatProcess } from './local-chat-process-stop.mjs';
 import { replayChatLossUi } from './local-chat-loss-ui.mjs';
 import { collectLocalUiEvidence } from './collect-local-ui-evidence.mjs';
+import { createReplayTransferGuestObserver } from './replay-transfer-guest-evidence.mjs';
 import { seedTripCancellationUi, verifyTripCancellationUi } from './local-trip-cancellation-ui.mjs';
 import { replayNativeBookingLoss } from './local-native-booking-loss.mjs';
 import { replayBookingUiLoss } from './local-booking-ui-loss.mjs';
@@ -78,6 +79,8 @@ const { result, evidenceDir } = await withLocalAdminCleanup(async () => {
   mkdirSync(evidenceDir, { recursive: true });
   const collectEvidence = (phase) => collectLocalUiEvidence({ adb, serial, evidenceDir, phase,
     runId: session.runId, password: session.password });
+  const transferGuest = createReplayTransferGuestObserver({ adb, serial, evidenceDir,
+    runId: session.runId, preinstalledMatrix: matrixPreparation !== null });
   let capturesCollected = false;
   let failure;
   let result;
@@ -122,6 +125,7 @@ const { result, evidenceDir } = await withLocalAdminCleanup(async () => {
     const tripCancellation = await verifyTripCancellationUi(cancellationFixture);
     const tripChangeFixture = await seedTripChangeUi();
     const { confirmed, declined, withdrawn } = tripChangeFixture.fixtures;
+    transferGuest.beforeInstrumentation('trip-change-parent-confirmation');
     instrument(['LocalTripChangeFlowTest'], 1, [
       '-e', 'tripChangeConfirmedId', confirmed.tripId, '-e', 'tripChangeDeclinedId', declined.tripId,
       '-e', 'tripChangeWithdrawnId', withdrawn.tripId, '-e', 'tripChangeFirstBooking', confirmed.bookingIds[0],
@@ -159,6 +163,7 @@ const { result, evidenceDir } = await withLocalAdminCleanup(async () => {
     instrument(['LocalMembershipFlowTest'], 1);
     const membershipRefresh = await verifyNativeMembershipUi();
     const restartFixture = await seedChatRestartUiFixture();
+    transferGuest.beforeInstrumentation('confirmed-restart');
     instrument(['LocalChatProcessRestartTest#prepareConfirmedConversation'], 1);
     const restartCheckpoint = await checkpointChatRestart(restartFixture, evidenceDir);
     stopDisposableChatProcess(adb, serial, session.runId, evidenceDir);
@@ -195,7 +200,8 @@ const { result, evidenceDir } = await withLocalAdminCleanup(async () => {
     finishDisposableCleanup(failure, [
       () => {
         if (capturesCollected) return;
-        collectEvidence('failure-cleanup');
+        const cleanup = collectEvidence('failure-cleanup');
+        transferGuest.afterCleanup(failure, cleanup);
       },
       () => {
         waitForDisposableDevice(adb, serial);
