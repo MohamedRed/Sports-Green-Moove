@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync} from 'node:fs';
 import test from 'node:test';
-import {parseRideObservationTrace, verifyDisconnectedRideTrace} from '../scripts/qa/ride-observation-trace-evidence.mjs';
+import {parseRideObservationTrace, summarizeRideObservationTrace, verifyDisconnectedRideTrace} from '../scripts/qa/ride-observation-trace-evidence.mjs';
 import {validateTrackingDiagnosticScope, validateTrackingObservationDiagnostics} from '../scripts/qa/tracking-observation-diagnostics.mjs';
 import {content} from '../partner-portal/content.mjs';
 import {validateNativeStatus} from '../partner-portal/native-status-validation.mjs';
@@ -22,6 +22,27 @@ test('visible log fragments cannot prove absence of later events', () => {
 test('overlapping views cannot disagree or accept payload strings', () => {
   assert.throws(() => parseRideObservationTrace([...views, views[0].replace('event=Opened', 'event=Opened token=secret')]));
   assert.throws(() => parseRideObservationTrace([...views, views[0].replace('connected=false', 'connected=true')]));
+});
+test('the reusable trace summary preserves the archived disconnected phone observations', () => {
+  const {observers} = summarizeRideObservationTrace(rows);
+  assert.deepEqual(observers.map(({connectionSamples}) => connectionSamples), [[false], [false]]);
+  assert.deepEqual(observers.map(({completedRefreshes}) => completedRefreshes), [3, 1]);
+  assert(observers.every(row => row.locationInvalidationsWhileConnected === 0));
+});
+test('a connected location callback is reported independently of callable refreshes and connection errors', () => {
+  const events = ['Opened', 'Connected connected=false', 'FetchStarted', 'FetchCompleted',
+    'LocationChanged', 'Connected connected=true', 'LocationChanged', 'ConnectionFailed', 'LocationChanged',
+    'Closed', 'FetchCancelled'];
+  const view = events.map((event, index) =>
+    `row 12-05 12:00:00.001 I/SGM.RideObservation(300): observer=7 sequence=${index + 1} elapsedMs=${index} event=${event}`);
+  const complete = parseRideObservationTrace([view.slice(0, 7).join('\n'), view.slice(5).join('\n')]);
+  assert.deepEqual(summarizeRideObservationTrace(complete), {scope: 'android-ride-observation-trace', observers: [{
+    observer: 7, lifetimeMs: 9, connectionSamples: [false, true], connectionErrors: 1,
+    locationInvalidations: 3, locationInvalidationsWhileConnected: 1, completedRefreshes: 1,
+  }]});
+  assert.throws(() => summarizeRideObservationTrace(complete.filter(row => row.event !== 'Closed')), /through closure/);
+  assert.throws(() => summarizeRideObservationTrace(complete.filter(row => row.sequence !== 6)), /sequence has a gap/);
+  assert.throws(() => summarizeRideObservationTrace(complete.map(row => ({...row, pid: row.sequence < 3 ? 400 : row.pid}))), /one app process/);
 });
 for (const mutation of ['connected', 'location', 'unfinished', 'slow']) test('contradictory trace is rejected: ' + mutation, () => {
   const changed = structuredClone(rows);

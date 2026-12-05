@@ -137,6 +137,16 @@ trace captured a disconnected listener using the same observation source and
 loopback configuration. Use a trace from the December phone session to
 classify its connection state directly.
 
+In App Live Logcat, retain only the `SGM.RideObservation` rows from one app
+process, from `Opened` through `Closed` for each reviewed listener. Leave the
+ride screen after the last observed checkpoint to capture closure. Run
+`node scripts/qa/ride-observation-trace-evidence.mjs <selected-log-rows.txt>`,
+passing additional overlapping views as separate text files if needed. The
+summary reports connection samples and location callbacks during each
+listener's lifetime. Match the trace to the still-open ride display and the
+independent backend update to verify a fresh position. An initial location
+snapshot can also produce a location callback.
+
 If this preflight fails, keep the trial incomplete and stop the tracking replay.
 Do not replace the SDK, add polling, widen tunnel access, use production records,
 or count a manual screen refresh as live recovery. An alternative test route
