@@ -101,6 +101,11 @@ This isolated preflight does not replace any production-provider release scenari
 | iOS | precise location allowed, always/background location allowed, notifications allowed |
 | Android | precise location allowed, background location allowed, notifications allowed, battery optimization state recorded |
 
+The [foreground-only Android check](evidence/android-ride-permission-app-live-2026-12-05/README.md)
+confirmed that the disclosure appears before the Android prompt and that
+returning without background access leaves the booked trip inactive. Confirm
+all expected Android permissions before beginning the live-position preflight.
+
 ## Required Scenarios
 
 Run every scenario for iOS and Android. Each scenario must finish with a
