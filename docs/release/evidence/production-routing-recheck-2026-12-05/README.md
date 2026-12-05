@@ -41,3 +41,22 @@ results. The [release review](../production-release-preflight-2026-11-22/RELEASE
 tracks the publishing membership rule, verified email sender and protected
 Terraform state backend decisions. Production Android App Live testing still
 requires a reviewed backend rollout.
+
+## Rollback inputs checked on 5 December
+
+At 09:20 UTC, all 31 deployed function source archives were retrieved by
+object generation and verified against the stored checksum and ZIP member
+checksums on the laptop. All contained a root package manifest and its runtime
+module. None contained a root `package-lock.json`. The audit retained digests
+and metadata without extracting, executing or keeping the archives.
+
+Cloud Run reported one ready revision at full traffic for each service, with
+an image digest for each. For `getInbox`, `listDriverBookingRequests` and
+`listTrips`, the serving revision differed from the Cloud Functions revision
+field, and the Functions API did not report resolved build-source provenance.
+The archive checks for those three used each configured source generation.
+Use the serving revision as the traffic baseline for rollback review.
+
+The [archive and serving image audit](deployed-archive-audit.json) records these
+results. Runtime configuration review and a controlled restore rehearsal remain
+open. This check made no production writes or traffic changes.
