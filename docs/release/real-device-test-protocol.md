@@ -205,7 +205,9 @@ Capture screenshots and policy documents for every store review evidence item in
 
 Before testing the emergency action, confirm that the device can open its system
 Phone interface. The [Pixel 9 Pro prerequisite check](evidence/emergency-dialer-pixel-2026-11-17/README.md)
-returned to Home. Keep the capture pending on a device where the dialer cannot open.
+returned to Home. The [Galaxy S24 Android 16 check](evidence/emergency-dialer-galaxy-android16-2026-12-05/README.md)
+briefly showed the keypad and then returned to Home. Require the dialer to stay
+open before attempting the in-app handoff.
 
 ## Audit Exports
 
