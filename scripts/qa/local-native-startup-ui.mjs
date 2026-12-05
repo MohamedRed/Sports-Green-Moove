@@ -15,6 +15,7 @@ import { collectLocalUiEvidence } from './collect-local-ui-evidence.mjs';
 import { collectNativeProcessFailure } from './native-process-failure-evidence.mjs';
 import { assertInstrumentationPassed } from './android-instrumentation-result.mjs';
 import { readLocalMockPermission, setLocalMockPermission } from './local-mock-location-permission.mjs';
+import { bindDatabaseReconnectPort } from './android-database-reconnect-port.mjs';
 import { assertNativeClockStartupMarker, assertNativeDriverLiveDisplay, assertNativeDriverLiveConnection }
   from './native-clock-startup-evidence.mjs';
 
@@ -25,7 +26,7 @@ const execute = promisify(execFile), directory = process.env.SGM_LOCAL_UI_OUTPUT
 const run = (cmd, args) => execFileSync(cmd, args, { cwd: root, env: process.env, stdio: 'inherit', timeout: 120_000 });
 const shell = (...args) => execFileSync(adb, ['-s', serial, 'shell', ...args], { encoding: 'utf8', timeout: 30_000 });
 mkdirSync(directory, { recursive: true });
-let session, fixture, marker, transcript, failure, originalMockMode, isolation, apkPreparation;
+let session, fixture, marker, transcript, failure, originalMockMode, isolation, apkPreparation, removeDatabaseReconnectPort;
 try {
   session = await seedLocalUiFixtures(); fixture = await seedRideObservationFixture();
   if (!usePreinstalledTestApks()) {
@@ -38,6 +39,7 @@ try {
   for (const permission of ['ACCESS_COARSE_LOCATION', 'ACCESS_FINE_LOCATION', 'ACCESS_BACKGROUND_LOCATION', 'POST_NOTIFICATIONS'])
     shell('pm', 'grant', 'be.sportgreenmoove.app.local', `android.permission.${permission}`);
   originalMockMode = readLocalMockPermission(shell); setLocalMockPermission(shell, 'allow');
+  removeDatabaseReconnectPort = bindDatabaseReconnectPort(adb, serial);
   ({ stdout: transcript } = await execute(adb, ['-s', serial, 'shell', 'am', 'instrument', '-w', '-e', 'timeout_msec', '240000',
     ...installationGuardArguments(), '-e', 'class', 'be.sportgreenmoove.app.ui.LocalNativeTrackingStartupTest', '-e', 'liveRideId', fixture.rideSessionId,
     `be.sportgreenmoove.app.local.test/${disposableTestRunner}`], { env: process.env, encoding: 'utf8', timeout: 8 * 60_000, maxBuffer: 4 * 1024 * 1024 }));
@@ -70,6 +72,8 @@ try {
     }
   }
 }
+try { removeDatabaseReconnectPort?.(); }
+catch (error) { failure = failure ? new AggregateError([failure, error], 'Trial and database reconnect binding cleanup failed') : error; }
 try { if (originalMockMode !== undefined) setLocalMockPermission(shell, originalMockMode); }
 catch (error) { failure = failure ? new AggregateError([failure, error], 'Trial and mock permission restoration failed') : error; }
 try { await deleteApp(getApp()); }
@@ -78,6 +82,7 @@ try { resetDisposableLocalApps(adb, serial); }
 catch (error) { failure = failure ? new AggregateError([failure, error], 'Trial and local package cleanup failed') : error; }
 if (failure) throw failure;
 const paths = [...disposableApkSourceFiles, 'scripts/qa/local-native-startup-ui.mjs', 'scripts/qa/run-local-native-startup-ui.mjs', 'scripts/qa/run-isolated-ride-ui.mjs',
+  'scripts/qa/android-database-reconnect-port.mjs',
   'scripts/qa/local-emulator-lifecycle.mjs', 'scripts/qa/isolated-ride-records.mjs',
   'scripts/qa/local-ride-observation-fixture.mjs', 'scripts/qa/local-mock-location-permission.mjs', 'functions/src/lib/liveTrips.ts',
   'functions/src/domain/liveLocationOrder.ts', 'functions/src/domain/locationBatch.ts', 'functions/src/callables/locations.ts', 'functions/src/callables/rides.ts',
@@ -93,6 +98,7 @@ writeFileSync(resolve(directory, 'native-startup-app-results.json'), JSON.string
   testCount: 1, nativeCaseCount: 1, steps: [{ id: 'native-tracking-startup', status: 'passed' }], nativeUiExecuted: true, apkPreparation,
   primaryEvidencePhase: 'native-startup', transcriptSha256: createHash('sha256').update(transcript).digest('hex'),
   cleanupMode: 'destroy-owned-local-environment',
+  databaseReconnectPortRemoved: true,
   mockPermissionRestored: true, adminClientClosed: true, localPackagesRemoved: true,
   fixtureIsolation: isolation,
   productionWrites: false, safetyAuditAccepted: false, storeReviewAccepted: false, realNetworkLossVerified: false,

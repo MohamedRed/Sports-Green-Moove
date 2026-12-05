@@ -89,7 +89,10 @@ export function assertNativeClockStartupMarker(marker) {
 export function validateNativeClockStartupReport(report) {
   assertNativeClockStartupMarker(report);
   if (Object.hasOwn(report, 'liveDisplay')) assertNativeDriverLiveDisplay(report);
-  if (Object.hasOwn(report, 'liveConnection')) assertNativeDriverLiveConnection(report);
+  if (Object.hasOwn(report, 'liveConnection')) {
+    assertNativeDriverLiveConnection(report);
+    assert.equal(report.databaseReconnectPortRemoved, true);
+  }
   assert.equal(report.testCount, 1); assert.equal(report.nativeCaseCount, 1);
   assert.deepEqual(report.steps, [{id: 'native-tracking-startup', status: 'passed'}]);
   assert.equal(report.primaryEvidencePhase, 'native-startup');

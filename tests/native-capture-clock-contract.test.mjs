@@ -123,9 +123,11 @@ test('a client disconnection requires a fresh upload during the warning and reco
     recoveredPoint: {...moved, lat: 50.7187, lng: 4.6187, capturedAt: capture,
       deviceCapturedAt: capture, uploadedAt: capture + 1_000},
   };
+  report.databaseReconnectPortRemoved = true;
   for (const state of ['disconnected', 'reconnected'])
     report.screenshots[`local-native-startup-live-${state}.png`] = report.screenshots['local-native-startup-resumed.png'];
   validateNativeClockStartupReport(report);
+  assert.throws(() => validateNativeClockStartupReport({...report, databaseReconnectPortRemoved: false}));
   for (const mutate of [
     live => { live.connectionStates = [true, true, true]; },
     live => { live.warningWhileDisconnected = false; },

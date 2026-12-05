@@ -1,9 +1,38 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { bindDatabaseReconnectPort } from '../scripts/qa/android-database-reconnect-port.mjs';
 
 const text = (file) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const service = (name) => text(`android/app/src/main/java/be/sportgreenmoove/app/services/${name}.kt`);
+test('database reconnect wiring owns just the loopback port advertised to a disposable Android emulator', () => {
+  const env = {GCLOUD_PROJECT: 'demo-sgm-local-qa', FIREBASE_DATABASE_EMULATOR_HOST: '127.0.0.1:9000',
+    SGM_LOCAL_DISPOSABLE_EMULATOR: 'true'};
+  const routes = new Map([['tcp:5001', 'tcp:5001']]);
+  const calls = [];
+  function adb(binary, args) {
+    assert.equal(binary, '/test/adb');
+    assert.deepEqual(args.slice(0, 2), ['-s', 'emulator-5554']);
+    const [command, option, remote, local] = args.slice(2);
+    if (command === 'get-state') return 'device\n';
+    if (command === 'shell') return '1\n';
+    if (command !== 'reverse') return '';
+    if (option === '--list') return [...routes].map(([a, b]) => `host ${a} ${b}`).join('\n');
+    calls.push(args.slice(2));
+    if (option === '--no-rebind') routes.set(remote, local);
+    if (option === '--remove') routes.delete(remote);
+    return '';
+  }
+  assert.throws(() => bindDatabaseReconnectPort('/test/adb', 'physical-device', adb, env));
+  assert.throws(() => bindDatabaseReconnectPort('/test/adb', 'emulator-5554', adb,
+    {...env, FIREBASE_DATABASE_EMULATOR_HOST: 'example.test:9000'}));
+  const cleanup = bindDatabaseReconnectPort('/test/adb', 'emulator-5554', adb, env);
+  assert.throws(() => bindDatabaseReconnectPort('/test/adb', 'emulator-5554', adb, env), /already in use/);
+  cleanup();
+  assert.deepEqual([...routes], [['tcp:5001', 'tcp:5001']]);
+  assert.deepEqual(calls, [['reverse', '--no-rebind', 'tcp:9000', 'tcp:9000'], ['reverse', '--remove', 'tcp:9000']]);
+});
+
 test('a native start requires one matching acknowledgement, not a positive write count or any ignored point', () => {
   const startup = service('FirebaseAndroidNativeLocationStartup');
   assert(startup.indexOf('requireNativeLocationAcknowledgement(result.data, update)') < startup.indexOf('startForegroundService'));
