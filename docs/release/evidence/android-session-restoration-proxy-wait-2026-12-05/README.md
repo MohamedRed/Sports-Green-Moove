@@ -22,3 +22,20 @@ Compose screen before reading the proxy once at each checkpoint. The
 independent host verifier still requires the exact four responses, the
 same parent and the original captures. AndroidX lifecycle queries use the
 UI thread. [AndroidX lifecycle monitor API](https://developer.android.com/reference/androidx/test/runner/lifecycle/ActivityLifecycleMonitor#getActivitiesInStage(androidx.test.runner.lifecycle.Stage))
+
+## Hosted retest on 5 December
+
+The corrected test passed at `f3f6a5fc3ab669974c11b42c76e4eda4da4aa9c0`.
+The simulated error survived the first rotation. The explicit retry
+recovered the same parent account, and the subsequent portrait rotation
+restored Home. The proxy retained the four expected restoration statuses.
+Verification matched the archive digest, 31 source hashes and five screen
+captures, and confirmed device policy restoration and emulator shutdown.
+[Focused CI job](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47573156664/job/145840388776) ·
+[Original CI artifact](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47573156664/artifacts/15955650154) ·
+[Verification receipt](verified-retest.json)
+
+The separate main job at `03af5f91` repeated the 299 ordinary passes, 55
+skips, 40 connected replay passes and 17 verified capture transfers.
+The full workflow on that older revision had a separate coverage check
+failure. [Main job](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47569271317/job/145828099466)

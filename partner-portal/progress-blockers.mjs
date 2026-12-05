@@ -28,6 +28,8 @@ export const blockers = [
     source: 'docs/release/evidence/native-socket-probe-2026-10-25/README.md'},
   { id: 'native-evidence-copy', title: 'Fiabiliser la récupération des captures',
     text: 'La récupération des captures reste irrégulière. Le nouvel essai web passe, mais la série de l’app reste incomplète.',
+    transferRecheck: { checkedAt: '2026-12-05',
+      source: 'docs/release/evidence/android-matrix-copy-recheck-2026-12-05/guest-recovery-observation.md' },
     latestResult: webFinalization,
     sourceBoundPass: c84Checks,
     latestCheck: currentNativeFailure,

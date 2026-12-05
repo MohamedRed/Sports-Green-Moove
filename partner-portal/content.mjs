@@ -37,7 +37,7 @@ import { createEmergencyFlow } from './emergency-flow.mjs';
 import { createChildEmergencyFlow } from './child-emergency-flow.mjs';
 import { createEmergencyProfileFlow } from './emergency-profile-flow.mjs';
 import { createAppearanceFlow } from './appearance-flow.mjs';
-import { createSessionRestorationFlow } from './session-restoration-flow.mjs';
+import { createSessionRestorationFlow, sessionRestorationProgress } from './session-restoration-flow.mjs';
 import { createSessionDisconnectFlow } from './session-disconnect-flow.mjs';
 import { createNotificationSettingsFlow } from './notification-settings-flow.mjs';
 import { createProfileCityFlow } from './profile-city-flow.mjs';
@@ -131,6 +131,7 @@ export const content = {
   nativeVerification,
   releaseNote: 'Tests en cours.',
   updates: [
+    sessionRestorationProgress,
     ...recentProgress,
     { date: '2026-10-16', title: 'L’échange après relancement passe en local',
       text: 'Les trois messages et la réponse du conducteur sont retrouvés. Le nouvel essai de coupure n’a pas pu démarrer.', flow: 'messages' },
