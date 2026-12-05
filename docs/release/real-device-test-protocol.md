@@ -90,6 +90,11 @@ the separate 25 October loopback probe reaches the private HTTP marker but its
 direct native socket is refused. See
 `docs/release/evidence/native-socket-probe-2026-10-25/README.md`.
 
+The [5 December Pixel 10 trial](evidence/android-live-display-app-live-2026-12-05/README.md)
+started an isolated ride and recorded both simulated points in the backend.
+The ride screen still displayed an old-position warning after the second
+point arrived. Live display remains an open prerequisite on this route.
+
 If this preflight fails, keep the trial incomplete and stop the tracking replay.
 Do not replace the SDK, add polling, widen tunnel access, use production records,
 or count a manual screen refresh as live recovery. An alternative test route
