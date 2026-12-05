@@ -25,6 +25,9 @@ export const androidFullGateProgress = {
 };
 
 export const androidCutoffProgressHistory = [
+  { date: '2026-12-05', flow: 'messages', title: 'L’essai de messagerie s’arrête à la reconnexion du parent',
+    text: 'La première série se termine avec 299 réussites et 55 cas ignorés comme prévu. Après une réponse du conducteur, l’écran d’accueil du parent n’apparaît pas dans le délai de l’essai.',
+    source: 'docs/release/evidence/android-chat-replay-terminal-d437a5cf-2026-12-05/verified-summary.json' },
   { date: '2026-12-05', flow: 'messages', title: 'Le contrôle complet repasse en simulation',
     text: 'Sur 354 cas, 299 passent et 55 sont ignorés comme prévu. Les 40 essais complémentaires passent et leurs preuves sont récupérées. Les essais de suivi sur téléphone restent à faire.',
     source: 'docs/release/evidence/android-full-gate-896060f3-2026-12-05/README.md' },
