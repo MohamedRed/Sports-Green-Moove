@@ -32,6 +32,10 @@ export function runTransferProbe({ adb, serial, output, runId, emulatorIdentity 
     encoding: 'utf8', timeout: 30_000, maxBuffer: 8 * 1024 * 1024,
     stdio: ['ignore', 'pipe', 'pipe'],
   });
+  const sampleGuest = () => {
+    try { return observeGuest(adb, serial, run); }
+    catch { return { completed: false, identity: null, observationError: 'unavailable', rawLogsRetained: false }; }
+  };
   const check = (stage, args) => {
     report.stage = stage;
     const result = command(args);
@@ -94,8 +98,7 @@ export function runTransferProbe({ adb, serial, output, runId, emulatorIdentity 
     if (report.emulatorBefore) report.emulatorAfter = observeEmulator(emulatorIdentity);
     if (report.guestBefore) {
       // Observation cannot replace a failed primary command or skip owned cleanup.
-      try { report.guestAfter = observeGuest(adb, serial, run); }
-      catch { report.guestAfter = {completed:false, identity:null, observationError:'unavailable', rawLogsRetained:false}; }
+      report.guestAfter = sampleGuest();
       report.guestComparison = compareTransferGuests(report.guestBefore, report.guestAfter);
     }
     report.cleanup = { remoteCreatedOrPartiallyCreated: remoteOwned, removed: false, absenceVerified: false };
@@ -104,6 +107,11 @@ export function runTransferProbe({ adb, serial, output, runId, emulatorIdentity 
       report.cleanup.removed = completed(removal);
       report.cleanup.absenceVerified = report.cleanup.removed &&
         completed(commandOutcome(command(['shell', 'test', '!', '-e', remote])));
+    }
+    const transferFailed = report.trials.at(-1)?.commandCompleted === false;
+    if (transferFailed && report.guestBefore?.identity && !report.guestAfter?.identity && report.cleanup.absenceVerified) {
+      report.guestAfterCleanup = sampleGuest();
+      report.guestRecoveryComparison = compareTransferGuests(report.guestBefore, report.guestAfterCleanup);
     }
     rmSync(source, { recursive: true, force: true });
     report.finishedAt = new Date().toISOString();

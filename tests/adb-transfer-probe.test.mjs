@@ -12,7 +12,7 @@ import { resolve } from 'node:path';
 import { parseDocument } from 'yaml';
 
 function fixture(t, { failAt = -1, corruptAt = -1, remoteExists = false, cleanupFails = false,
-  pathCheckOffline = false, guestThrowsAfter = false } = {}) {
+  pathCheckOffline = false, guestThrowsAfter = false, recoveredGuestStartedTicks } = {}) {
   const directory = mkdtempSync(join(tmpdir(), 'sgm-generated-transfer-'));
   t.after(() => rmSync(directory, { recursive: true, force: true }));
   const output = join(directory, 'result'), calls = [], hostObservations = [], emulatorObservations = [];
@@ -48,6 +48,11 @@ function fixture(t, { failAt = -1, corruptAt = -1, remoteExists = false, cleanup
   const execute = () => runTransferProbe(options, { run,
     observeGuest: () => {
       if (++guestSamples === 2 && guestThrowsAfter) throw new Error('PRIVATE-SECRET');
+      if (recoveredGuestStartedTicks && guestSamples !== 2) {
+        if (guestSamples === 3) assert.deepEqual(calls.at(-1).slice(0, 4), ['shell', 'test', '!', '-e']);
+        return { completed: true, identity: { bootIdSha256: 'a'.repeat(64), pid: 42,
+          startedTicks: guestSamples === 1 ? '100' : recoveredGuestStartedTicks } };
+      }
       return {completed:false, identity:null, rawLogsRetained:false};
     },
     observeEmulator: identity => {
@@ -111,6 +116,21 @@ test('a guest-observation failure cannot replace the failed primary transfer or 
   assert.equal(result.cleanup.absenceVerified,true); assert.equal(result.guestAfter.observationError,'unavailable');
   assert.equal(result.guestComparison.sameAdbdBirthObserved,null); assert.equal(result.guestComparison.rootCauseConfirmed,false);
   assert.doesNotMatch(JSON.stringify(result),/PRIVATE-SECRET/);
+});
+
+test('a recovered guest is sampled only after verified cleanup while the primary stays failed', t => {
+  const options = { failAt: 2, recoveredGuestStartedTicks: '200' };
+  const failed = fixture(t, { ...options, cleanupFails: true }).execute();
+  assert.equal(failed.guestAfterCleanup, undefined);
+  const f = fixture(t, options);
+  const result = f.execute();
+  assert.equal(result.success, false);
+  assert.equal(result.trials[2].status, 1);
+  assert.equal(f.calls.filter(args => args[0] === 'pull').length, 3);
+  assert.equal(result.guestComparison.sameAdbdBirthObserved, null);
+  assert.equal(result.guestRecoveryComparison.sameBootObserved, true);
+  assert.equal(result.guestRecoveryComparison.sameAdbdBirthObserved, false);
+  assert.equal(result.guestRecoveryComparison.rootCauseConfirmed, false);
 });
 
 test('unclassified failure remains explicit even when no existing error category matches', () => {

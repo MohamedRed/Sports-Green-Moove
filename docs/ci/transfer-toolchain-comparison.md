@@ -28,6 +28,11 @@ The receipt is included in the environment artifact; no user data or credentials
 are collected. Failed original copies and the 32-transfer/no-retry/integrity/cleanup
 requirements remain unchanged. No application test gate uses this selection.
 
+If the probe records guest identity before a failed transfer and cannot read
+it afterward, it samples again once its cleanup verifies the generated files
+are gone. The original post-transfer observation and the failed transfer
+receipt remain the record of that attempt.
+
 The pre-launch phase is documented by the action's
 [implementation](https://github.com/ReactiveCircus/android-emulator-runner/blob/main/src/main.ts),
 which installs SDK tools before invoking it. The

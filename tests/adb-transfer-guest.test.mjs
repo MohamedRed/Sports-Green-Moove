@@ -92,7 +92,8 @@ test('guest sampling stays after app-absence checks, before original transfers a
   const source=readFileSync(new URL('../scripts/diagnostics/adb-transfer-probe.mjs',import.meta.url),'utf8');
   assert(source.indexOf("'product-app-absence'") < source.indexOf('report.guestBefore = observeGuest('));
   assert(source.indexOf('report.guestBefore = observeGuest(') < source.indexOf('for (let index = 0; index < transferTrialCount; index++)'));
-  assert(source.indexOf('report.guestAfter = observeGuest(') < source.indexOf('report.cleanup ='));
+  assert(source.indexOf('report.guestAfter = sampleGuest()') < source.indexOf('report.cleanup ='));
+  assert(source.indexOf('report.cleanup.absenceVerified =') < source.indexOf('report.guestAfterCleanup = sampleGuest()'));
   const guest=readFileSync(new URL('../scripts/diagnostics/adb-transfer-guest.mjs',import.meta.url),'utf8');
   assert.doesNotMatch(guest,/wait-for-device|reconnect|kill-server|settings put|requestNetwork|writeFile|cmdline|environ['"]|getIdToken|Bearer/);
 });

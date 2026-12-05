@@ -235,8 +235,9 @@
       {
         "id": "native_ui_flow_ci",
         "status": "passed",
-        "description": "Native UI flow coverage and all eleven focused Android cases passed at 896060f3. This entry covers automated CI.",
+        "description": "Native UI flow coverage and all eleven focused Android cases passed at 1d50ee24. This entry covers automated CI.",
         "evidenceRefs": [
+          "evidence/android-full-gate-1d50ee24-2026-12-05/README.md",
           "evidence/android-full-gate-896060f3-2026-12-05/README.md",
           "evidence/android-full-gate-896060f3-2026-12-05/summary.json",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962",
@@ -249,8 +250,10 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at 896060f3 with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies and restored device policy. The host observer reached an unreaped emulator entry. Four subsequent runs stopped during required evidence transfers after the preceding native cases passed.",
+        "description": "Full Android CI passed at 1d50ee24 with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies and restored device policy. The host observer recorded the emulator exit. Earlier app replays and a separate generated-file diagnostic recorded intermittent transfer failures.",
         "evidenceRefs": [
+          "evidence/android-full-gate-1d50ee24-2026-12-05/verified-matrix.json",
+          "evidence/android-full-gate-1d50ee24-2026-12-05/verified-generated-transfer.json",
           "evidence/android-full-gate-896060f3-2026-12-05/README.md",
           "evidence/android-matrix-copy-recheck-2026-12-05/FOLLOWUP.md",
           "evidence/android-full-gate-896060f3-2026-12-05/summary.json",
