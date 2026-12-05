@@ -35,6 +35,18 @@
     "apkSignatureVerified": true,
     "firebaseMessagingAutoInit": false
   },
+  "payloadComparison": {
+    "method": "uncompressed-zip-entry-bytes-and-dex-disassembly",
+    "matchingEntryInventory": true,
+    "entryCount": 1555,
+    "changedEntries": ["classes3.dex"],
+    "dexIntegrityHeadersVerified": true,
+    "changedClassFingerprints": ["Lbe/sportgreenmoove/app/BuildConfig;"],
+    "changedRuntimeSetting": "SGM_LOCAL_RIDE_TRACE",
+    "priorValue": false,
+    "diagnosticValue": true,
+    "installedDeviceBytesCompared": false
+  },
   "focusedEmulator": {
     "runId": 47544248845,
     "jobId": 145749176995,

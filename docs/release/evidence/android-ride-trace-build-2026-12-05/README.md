@@ -38,3 +38,12 @@ verified its signature, isolated package name, loopback Firebase emulator
 host, and trace flag from the compiled APK. Firebase Messaging auto-init
 was off in the manifest. The APK remains local, awaiting the upload and
 device run. [Compiled APK and CI audit](build-audit.json)
+
+Both local files matched the recorded SHA-256 checksums and passed
+`apksigner verify`. Comparing the uncompressed payloads found the same
+1,555 entries in both APKs. Only `classes3.dex` differed. The disassembly
+and embedded class fingerprints agree that only the generated
+`BuildConfig` initializer changed, setting `SGM_LOCAL_RIDE_TRACE` to true.
+The remaining DEX differences were checksums, debug line mappings and the
+fingerprint for that generated class. This comparison used the retained
+APK files on the laptop.
