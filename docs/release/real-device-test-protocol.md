@@ -108,6 +108,12 @@ verified that the driver's displayed age reset after a second confirmed
 point while the ride stayed open. The BrowserStack connection trace remains
 the open physical-device diagnostic.
 
+The [controlled Android interruption](evidence/android-driver-connection-interruption-2026-12-05/README.md)
+reproduced the warning while the backend still had a fresh position. The
+emulator advertised its host loopback on reconnect, so the hosted fixture
+now routes that single port to its disposable database. The phone preflight
+still requires its own connection observation.
+
 To diagnose that prerequisite on a disposable Android phone, use an
 isolated debug build compiled with `SGM_LOCAL_RIDE_TRACE=true` and the
 same approved loopback host. The [build audit](evidence/android-ride-trace-build-2026-12-05/README.md)
