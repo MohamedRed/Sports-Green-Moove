@@ -44,6 +44,11 @@ entitlement. Record unavailable controls against the affected scenarios.
 [App Live toolbar](https://www.browserstack.com/docs/app-live/get-started/toolbar) ·
 [Network simulation](https://www.browserstack.com/docs/app-live/advanced-features/network-simulation).
 
+On 5 December 2026, the Galaxy S24 on Android 16 could enable and restore
+Power saving in its native Settings. The Pixel 10 on Android 16 showed a
+disabled Battery Saver switch in the tested session. The [device check](evidence/android-power-saving-app-live-2026-12-05/README.md)
+records the conditions for both devices.
+
 BrowserStack App Automate remains the preferred repeatable automated cloud path
 only when an App Automate subscription is available. Use the inert workflow
 template at `docs/ci/browserstack-real-device.yml.template` after a maintainer
