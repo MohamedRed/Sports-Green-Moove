@@ -59,7 +59,9 @@ assert.deepEqual(report.providerReadiness.missing, [],
   "The later successful live provider job restores configuration readiness only, not physical or payment acceptance.");
 const stripe = report.manifest.data.providerProductionReadiness.stripeConnect;
 assert.equal(stripe.status, "production-configured");
-assert.equal(stripe.checkedAt, "2026-10-22T23:03:36.276Z");
+assert.equal(stripe.checkedAt, "2026-12-05T01:05:14Z");
+assert(stripe.evidenceRefs.includes("evidence/stripe-production-recheck-2026-12-05.md"));
+assert(stripe.evidenceRefs.includes("https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47458948739/job/145479402512"));
 assert(stripe.evidenceRefs.includes("evidence/stripe-callback-outage-2026-10-22/health.json"));
 assert(stripe.evidenceRefs.includes("evidence/stripe-callback-recovery-2026-10-22/health.json"));
 assert.deepEqual(

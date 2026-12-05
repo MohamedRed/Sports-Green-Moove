@@ -2,7 +2,7 @@
   "manifestVersion": "1.0",
   "manifestStatus": "in-progress",
   "releaseCandidate": "codex/implement-plan",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-05",
   "owner": "Codex",
   "providerProductionReadiness": {
     "firebase": {
@@ -47,9 +47,11 @@
     "stripeConnect": {
       "environment": "production",
       "status": "production-configured",
-      "checkedAt": "2026-10-22T23:03:36.276Z",
+      "checkedAt": "2026-12-05T01:05:14Z",
       "checkedBy": "Codex",
       "evidenceRefs": [
+        "evidence/stripe-production-recheck-2026-12-05.md",
+        "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47458948739/job/145479402512",
         "evidence/stripe-callback-recovery-2026-10-22/README.md",
         "evidence/stripe-callback-recovery-2026-10-22/health.json",
         "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/39868782103/job/120137652126",
@@ -91,8 +93,12 @@
       {
         "id": "ios_sdk_build_ci",
         "status": "passed",
-        "description": "SDK-linked app and all fixture bundles compile successfully at b1429e0. Exact current build inputs and unchanged workflow jobs match the successful source. Simulator-only automated acceptance; no physical or real-service acceptance.",
+        "description": "SDK-linked app and all fixture bundles compile successfully at c589695. Exact current build inputs and unchanged workflow jobs match the successful source. Simulator-only automated acceptance; no physical or real-service acceptance.",
         "evidenceRefs": [
+          "evidence/ios-fixture-gate-c589695-2026-12-05/summary.json",
+          "evidence/ios-fixture-gate-c589695-2026-12-05/source-sha256.json",
+          "evidence/ios-fixture-gate-c589695-2026-12-05/build-input-sha256.json",
+          "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769687/job/145469625511",
           "evidence/ios-fixture-gate-b1429e0-2026-11-17/summary.json",
           "evidence/ios-fixture-gate-b1429e0-2026-11-17/source-sha256.json",
           "evidence/ios-fixture-gate-b1429e0-2026-11-17/build-input-sha256.json",
@@ -144,11 +150,11 @@
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/42030107261/job/127268225474"
         ],
         "fixtureGateProof": {
-          "source": "docs/release/evidence/ios-fixture-gate-b1429e0-2026-11-17/summary.json",
-          "sha256": "8a9c1e2babd3c2168ea174bf2b177ff74494cc36d5012dd90cbaac30879d26d9"
+          "source": "docs/release/evidence/ios-fixture-gate-c589695-2026-12-05/summary.json",
+          "sha256": "b098bdb3ba2f35890566e3d7550efa9363df398af865e7bf9d5e7ec9cd469bba"
         },
-        "appSourceCommit": "b1429e0f444ea46a08eb3da12367e770990a4584",
-        "verifiedAt": "2026-11-17",
+        "appSourceCommit": "c589695d853c9a32f181d13fe5c9c8c305bcc78a",
+        "verifiedAt": "2026-12-05",
         "fixtureGateRecheck": {
           "source": "docs/release/evidence/ios-fixture-recheck-14f1fa2-2026-11-17/summary.json",
           "sha256": "178f71706d95b54b3eb4df2a753ccf4fdac217500b707db27c81e395b2e128e6"
@@ -158,8 +164,12 @@
       {
         "id": "ios_fixture_ui_ci",
         "status": "passed",
-        "description": "All eleven original fixture screen cases and disposal pass at b1429e0, with no artifacts. Exact source, resources, case inventory and terminal transcript are retained. This does not accept physical, operational, emergency phone handoff or complete release flows.",
+        "description": "All eleven original fixture screen cases and disposal pass at c589695, with no artifacts. Exact source, resources, case inventory and terminal transcript are retained. This does not accept physical, operational, emergency phone handoff or complete release flows.",
         "evidenceRefs": [
+          "evidence/ios-fixture-gate-c589695-2026-12-05/summary.json",
+          "evidence/ios-fixture-gate-c589695-2026-12-05/source-sha256.json",
+          "evidence/ios-fixture-gate-c589695-2026-12-05/build-input-sha256.json",
+          "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769687/job/145469625511",
           "evidence/ios-fixture-gate-b1429e0-2026-11-17/summary.json",
           "evidence/ios-fixture-gate-b1429e0-2026-11-17/source-sha256.json",
           "evidence/ios-fixture-gate-b1429e0-2026-11-17/build-input-sha256.json",
@@ -211,11 +221,11 @@
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/42030107261/job/127268225474"
         ],
         "fixtureGateProof": {
-          "source": "docs/release/evidence/ios-fixture-gate-b1429e0-2026-11-17/summary.json",
-          "sha256": "8a9c1e2babd3c2168ea174bf2b177ff74494cc36d5012dd90cbaac30879d26d9"
+          "source": "docs/release/evidence/ios-fixture-gate-c589695-2026-12-05/summary.json",
+          "sha256": "b098bdb3ba2f35890566e3d7550efa9363df398af865e7bf9d5e7ec9cd469bba"
         },
-        "appSourceCommit": "b1429e0f444ea46a08eb3da12367e770990a4584",
-        "verifiedAt": "2026-11-17",
+        "appSourceCommit": "c589695d853c9a32f181d13fe5c9c8c305bcc78a",
+        "verifiedAt": "2026-12-05",
         "fixtureGateRecheck": {
           "source": "docs/release/evidence/ios-fixture-recheck-14f1fa2-2026-11-17/summary.json",
           "sha256": "178f71706d95b54b3eb4df2a753ccf4fdac217500b707db27c81e395b2e128e6"
