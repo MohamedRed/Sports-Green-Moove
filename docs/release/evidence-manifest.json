@@ -246,10 +246,12 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at c589695d with 354 ordinary cases (299 passed, 55 skipped), 40 independent replay cases, 17 verified copies and device cleanup. This entry covers automated emulator verification.",
+        "description": "Full Android CI passed at c589695d with 354 ordinary cases (299 passed, 55 skipped), 40 independent replay cases, 17 verified copies and device cleanup. The later 6af62e3d attempt completed the ordinary suite; its booking replay stopped during an ADB transfer interruption. Repeatability remains open.",
         "evidenceRefs": [
           "evidence/android-full-gate-c589695d-2026-12-05/README.md",
           "evidence/android-full-gate-c589695d-2026-12-05/summary.json",
+          "evidence/android-repeat-copy-6af62e3d-2026-12-05/README.md",
+          "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47458948872/job/145479403793",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769735/job/145461920871",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47453769735/artifacts/15905681812",
           "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/27694823687/job/81915079553",

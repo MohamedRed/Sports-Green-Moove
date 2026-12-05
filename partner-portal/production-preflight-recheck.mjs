@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'booking', title: 'Des fonctions restent indisponibles en ligne',
+    text: 'Les adresses de démarrage et de consultation d’un trajet répondent au contrôle de disponibilité. Sept fonctions contrôlées restent indisponibles, dont les réservations, les contacts d’urgence et la messagerie. Les essais sur téléphone attendent encore la mise à jour.',
+    source: 'docs/release/evidence/production-routing-recheck-2026-12-05/README.md' },
   productionPreflightRecheckProgress,
   productionPreflightProgress,
   releaseGateProgress,

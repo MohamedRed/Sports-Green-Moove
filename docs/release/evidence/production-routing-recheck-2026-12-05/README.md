@@ -1,0 +1,26 @@
+# Production callable routing recheck
+
+At 01:27 UTC on December 5, 2026, unauthenticated HTTP OPTIONS requests reached
+the production Cloud Functions hostname. The requests used the production web
+origin and requested permission for a POST with authorization and content-type
+headers. They carried no authorization header, body or application data.
+
+`startRide` and `getActiveRide` returned HTTP 204 and allowed the tested origin.
+Seven other callable URLs returned HTTP 404, grouped below.
+
+| Area | Endpoints |
+| --- | --- |
+| Emergency contacts | `getEmergencyContact`, `getCurrentChildRideEmergencyContact` |
+| Reservations | `listReservations` |
+| Push registration | `registerTeamPushDevice` |
+| Chat | `getChatConversation` |
+| Support | `submitSupportReport` |
+| Payments | `getRidePaymentStatus` |
+
+The seven URLs were among the missing functions in the
+[November 22 inventory](../production-release-preflight-2026-11-22/README.md).
+This sample verifies routing as observed on December 5. The full deployment
+inventory, authorization, live ride behavior and release evidence remain open.
+The active Google Cloud CLI sign-in is still waiting for account verification.
+The Android App Live workflow requires deployment and verification of the
+backend before production APK distribution.
