@@ -33,3 +33,15 @@ The [four-field observation](power-observation.json) records only the values
 relevant to this preflight. The full device output is omitted. This session
 stayed signed out, made no settings changes, and used no Local tunnel. Stop
 Session returned to the dashboard. The lock and wake cycle remains open.
+
+## Native power menu check
+
+A later signed-out Galaxy S24 session on Android 16 used the same listed
+upload. An empty-area double tap on Samsung Home left the launcher visible.
+Opening the power menu from the expanded Quick Settings panel showed
+Power off, Restart, Emergency call, Medical info and Side button settings.
+BrowserStack limits ADB actions to its published command list.
+[BrowserStack supported ADB commands](https://www.browserstack.com/docs/app-live/adb-commands)
+
+The session used no Local tunnel. Stop Session returned to the dashboard
+after the menu was dismissed. The lock and wake cycle remains open.
