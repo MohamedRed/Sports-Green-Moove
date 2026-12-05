@@ -121,7 +121,10 @@ To diagnose that prerequisite on a disposable Android phone, use an
 isolated debug build compiled with `SGM_LOCAL_RIDE_TRACE=true` and the
 same approved loopback host. The [build audit](evidence/android-ride-trace-build-2026-12-05/README.md)
 verified the flag and package for the locally built diagnostic APK.
-The 17 November upload had the flag disabled.
+The 17 November upload had the flag disabled. The archived October phone
+trace captured a disconnected listener using the same observation source and
+loopback configuration. Use a trace from the December phone session to
+classify its connection state directly.
 
 If this preflight fails, keep the trial incomplete and stop the tracking replay.
 Do not replace the SDK, add polling, widen tunnel access, use production records,

@@ -47,3 +47,24 @@ and embedded class fingerprints agree that only the generated
 The remaining DEX differences were checksums, debug line mappings and the
 fingerprint for that generated class. This comparison used the retained
 APK files on the laptop.
+
+## Comparison with the October phone trace
+
+The [25 October Pixel 9 Pro trace](../tracking-observation-diagnostics-2026-10-25/README.md)
+recorded two complete listeners. Both stayed disconnected and received no
+position invalidations while all four callable refreshes finished. A separate
+[phone transport probe](../native-socket-probe-2026-10-25/README.md) reached the
+loopback marker over HTTP and received a refusal on its direct socket attempt.
+
+The current diagnostic build uses the same ride observation gateway, trace
+factory, trace schema and Firebase emulator configuration as the archived
+October source. Its compiled plain WebSocket branch constructs a direct
+`java.net.Socket` from the URL's host and port. These matches make the October
+observations relevant to diagnosing the stale displays on the December phones.
+Those December sessions did not establish their own listener state.
+[Verified comparison and APK checksum](archived-transport-comparison.json) ·
+[BrowserStack TCP guidance](https://www.browserstack.com/support/faq/local-testing/local-exceptions/why-are-my-tcp-connections-failing-during-local-testing)
+
+The App Live upload list returned zero matches for the archived and current
+trace builds. The current build remains available locally for an approved
+upload. No phone session was started during this inventory check.
