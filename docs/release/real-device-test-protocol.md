@@ -54,6 +54,11 @@ showed that the double-tap lock gesture was off and the App Live toolbar
 offered no visible lock or wake control. Verify an actual lock and wake
 cycle on the selected device before using it for `locked_screen_tracking`.
 
+In a [Pixel 10 GPS check](evidence/android-gps-app-live-2026-12-05/README.md),
+App Live resolved the requested location on its map but did not confirm
+that it reached the device. Verify the reported device position before
+starting a scenario that depends on simulated GPS.
+
 BrowserStack App Automate remains the preferred repeatable automated cloud path
 only when an App Automate subscription is available. Use the inert workflow
 template at `docs/ci/browserstack-real-device.yml.template` after a maintainer
