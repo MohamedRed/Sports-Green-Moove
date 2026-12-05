@@ -260,3 +260,33 @@ test('original source-bound timeout remains incomplete despite the separate succ
   for (const key of ['fullMatrixPassed', 'rootCauseConfirmed', 'physicalDeviceAccepted', 'releaseAccepted'])
     assert.equal(summary[key], false);
 });
+
+test('the second complete Android run retains the cache receipt and the actual shutdown observation', () => {
+  const root = new URL('../docs/release/evidence/android-full-gate-896060f3-2026-12-05/', import.meta.url);
+  const read = file => readFileSync(new URL(file, root));
+  const json = file => JSON.parse(read(file));
+  const report = json('summary.json');
+  const run = json('native-run.json');
+  const archive = json('artifact-source.json');
+  assert.equal(report.sourceCommit, run.headSha);
+  assert.equal(report.sourceCommit, archive.workflow_run.head_sha);
+  assert.equal(report.runId, run.databaseId);
+  assert.equal(report.artifactId, archive.id);
+  assert.equal(run.conclusion, 'success');
+  assert.equal(run.jobs.find(job => job.databaseId === report.jobId).conclusion, 'success');
+  for (const item of json('selected-members.json').retained) {
+    const bytes = read(item.file);
+    const original = item.encoding === 'gzip' ? gunzipSync(bytes) : bytes;
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), item.retainedSha256);
+    assert.equal(createHash('sha256').update(original).digest('hex'), item.originalSha256);
+  }
+  const ordinary = parseAndroidJUnitTranscript(gunzipSync(read('ordinary-instrumentation.txt.gz')).toString());
+  assert.deepEqual([ordinary.caseCount, ordinary.passed, ordinary.skipped, ordinary.failed], [354, 299, 55, 0]);
+  assert.equal(gunzipSync(read('TEST-guarded-components.xml.gz')).toString(), androidJUnitXml(ordinary));
+  assert.match(read('build-excerpts.txt').toString(), /Cache restored from key: setup-java-Linux-x64-gradle-/);
+  assert.match(read('build-excerpts.txt').toString(), /Cache saving is skipped because cache-read-only is enabled/);
+  assert.deepEqual([report.replayGroups, report.replayCases, report.verifiedPrimaryTransfers, report.focusedPassed], [37, 40, 17, 11]);
+  assert.equal(json('disposable-store-restore.json').verified, true);
+  assert.deepEqual([json('complete.json').finalState, json('complete.json').targetExitObserved], ['zombie', false]);
+  assert.equal(report.releaseAccepted, false);
+});

@@ -1,0 +1,10 @@
+{
+  "digest": "sha256:8c5b808519c8102e4f9bccd4e08510700ad1716c02aa2e9a7eb4f8bf492f7580",
+  "id": 15910468501,
+  "name": "android-connected-ui-test-results",
+  "size_in_bytes": 33852499,
+  "workflow_run": {
+    "head_sha": "896060f360c021827ffdcfe9a3cccc5a7c180373",
+    "id": 47466197962
+  }
+}

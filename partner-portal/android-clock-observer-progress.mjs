@@ -25,6 +25,9 @@ export const androidFullGateProgress = {
 };
 
 export const androidCutoffProgressHistory = [
+  { date: '2026-12-05', flow: 'messages', title: 'Le contrôle complet repasse en simulation',
+    text: 'Sur 354 cas, 299 passent et 55 sont ignorés comme prévu. Les 40 essais complémentaires passent et leurs preuves sont récupérées. Les essais de suivi sur téléphone restent à faire.',
+    source: 'docs/release/evidence/android-full-gate-896060f3-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'messages', title: 'La copie s’interrompt de nouveau en simulation',
     text: 'Les 354 cas de la première série se terminent, puis la copie des preuves s’interrompt. Dans un essai de messagerie séparé, la connexion mobile du simulateur reste indisponible.',
     source: 'docs/release/evidence/android-repeat-copy-e1f114ec-2026-12-05/README.md' },
