@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'tracking', title: 'Un deuxième téléphone reproduit le retard du suivi',
+    text: 'Le conducteur ouvre le trajet réservé et le service enregistre les deux positions. L’écran reste ouvert et affiche encore une position ancienne après le second envoi.',
+    source: 'docs/release/evidence/android-pixel8-live-display-app-live-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'booking', title: 'Le formulaire de connexion fonctionne en mode paysage',
     text: 'Sur le téléphone de test, le bouton reste accessible en faisant défiler le formulaire. Une adresse e-mail manquante est signalée. Le formulaire d’inscription s’ouvre après le retour en mode portrait.',
     source: 'docs/release/evidence/android-pixel8-signed-out-app-live-2026-12-05/README.md' },

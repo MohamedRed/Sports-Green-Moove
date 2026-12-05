@@ -95,6 +95,10 @@ started an isolated ride and recorded both simulated points in the backend.
 The ride screen still displayed an old-position warning after the second
 point arrived. Live display remains an open prerequisite on this route.
 
+The [5 December Pixel 8 trial](evidence/android-pixel8-live-display-app-live-2026-12-05/README.md)
+reproduced the warning on Android 14 after two uploads for the exact prepared
+trip and approved booking. The ride screen stayed open between the two points.
+
 The [authenticated readback check](evidence/android-driver-position-readback-2026-12-05/README.md)
 returned the fresh point to the driver and parent in the isolated backend.
 The device preflight still requires a live update with the ride screen open.
