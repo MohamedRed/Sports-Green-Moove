@@ -51,8 +51,10 @@ records the conditions for both devices.
 
 A separate [Galaxy S24 session](evidence/android-screen-lock-app-live-2026-12-05/README.md)
 showed that the double-tap lock gesture was off and the App Live toolbar
-offered no visible lock or wake control. Verify an actual lock and wake
-cycle on the selected device before using it for `locked_screen_tracking`.
+offered no visible lock or wake control. A read-only follow-up recorded that
+the device was set to stay awake while powered, with a 24-hour screen timeout.
+Verify an actual lock and wake cycle on the selected device before using it
+for `locked_screen_tracking`.
 
 Before starting a scenario that depends on simulated GPS, enter a synthetic
 coordinate in **Change Location → Device GPS** and leave **Set as default**

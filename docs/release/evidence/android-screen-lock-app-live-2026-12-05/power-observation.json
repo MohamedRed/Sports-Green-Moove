@@ -1,0 +1,16 @@
+{
+  "observedOn": "2026-12-05",
+  "service": "BrowserStack App Live",
+  "device": "Samsung Galaxy S24",
+  "androidVersion": "16.0",
+  "scope": "signed-out-screen-lock-preflight",
+  "command": "dumpsys power",
+  "power": {
+    "mWakefulness": "Awake",
+    "mIsPowered": true,
+    "mStayOn": true,
+    "mScreenOffTimeoutSetting": 86400000
+  },
+  "lockAndWakeObserved": false,
+  "sessionEnded": true
+}

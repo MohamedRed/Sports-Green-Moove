@@ -18,3 +18,18 @@ dashboard. Screen lock and wake remain unverified in this setup. The
 `locked_screen_tracking` scenario still requires an active ride, locked
 driver and child devices, and a parent device observing tracking updates
 or a stale-location warning over the required intervals.
+
+## Read-only power check in a second session
+
+A second Galaxy S24 on Android 16 launched the same listed isolated upload.
+App Live's documented `dumpsys power` command reported `mWakefulness=Awake`,
+`mIsPowered=true`, `mStayOn=true` and `mScreenOffTimeoutSetting=86400000`
+(24 hours). The plugged-in stay-awake state rules out relying on the normal
+idle timeout during this session. The App Live device menu showed passcode,
+orientation and time-zone controls, with no lock or wake action.
+[BrowserStack ADB command reference](https://www.browserstack.com/docs/app-live/adb-commands#get-diagnostic-output-for-system-services-using-dumpsys-commands)
+
+The [four-field observation](power-observation.json) records only the values
+relevant to this preflight. The full device output is omitted. This session
+stayed signed out, made no settings changes, and used no Local tunnel. Stop
+Session returned to the dashboard. The lock and wake cycle remains open.
