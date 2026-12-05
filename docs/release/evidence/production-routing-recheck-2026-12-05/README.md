@@ -24,3 +24,8 @@ inventory, authorization, live ride behavior and release evidence remain open.
 The active Google Cloud CLI sign-in is still waiting for account verification.
 The Android App Live workflow requires deployment and verification of the
 backend before production APK distribution.
+
+At 09:00 UTC on December 5, the same nine preflights returned the same status
+codes and origin handling. The authenticated project lookup still required
+Google Cloud SDK reauthentication. The production Android device pass remains
+open.

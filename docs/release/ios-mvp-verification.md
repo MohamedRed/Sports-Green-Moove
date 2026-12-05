@@ -28,6 +28,12 @@ The release manifest separately requires `ios_sdk_build_ci` and
 
 ## Current Proof And Historical Results
 
+On 5 December, [run 47466197878, job 145505249997](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197878/job/145505249997)
+builds the SDK-linked app and all fixture test bundles at `896060f3`. The job
+log reports eleven simulator tests and zero failures. Simulator disposal
+succeeds and the run retains zero artifacts. The earlier manifest proof remains
+the retained acceptance record for the automated checks.
+
 On 17 November, [run 44000633560, job 133763493621](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/44000633560/job/133763493621)
 builds the SDK-linked app and passes all eleven simulator cases at `b1429e0f`.
 The parent case removes the saved contact, opens the child account from the
