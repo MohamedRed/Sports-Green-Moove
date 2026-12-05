@@ -9,8 +9,11 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-05', flow: 'tracking', title: 'Le suivi se réactualise après reconnexion en simulation',
+    text: 'L’écran du conducteur retrouve la position récente sans quitter le trajet dès que la connexion revient. Le retard observé sur les deux téléphones reste à expliquer.',
+    source: 'docs/release/evidence/android-driver-connection-interruption-2026-12-05/verified-recovery.json' },
   { date: '2026-12-05', flow: 'tracking', title: 'La coupure du suivi reproduit l’alerte en simulation',
-    text: 'Le service reçoit la nouvelle position, tandis que l’écran du conducteur signale une position ancienne. La reconnexion reste à vérifier et le retard observé sur les deux téléphones reste à expliquer.',
+    text: 'Le service reçoit la nouvelle position, tandis que l’écran du conducteur signale une position ancienne. Lors du premier essai, la connexion ne revient pas dans le délai prévu.',
     source: 'docs/release/evidence/android-driver-connection-interruption-2026-12-05/README.md' },
   { date: '2026-12-05', flow: 'tracking', title: 'Le suivi s’actualise sur le téléphone simulé',
     text: 'Sur l’écran du conducteur, la position passe de 30 secondes à « à l’instant » sans quitter le trajet. Le retard observé sur les deux téléphones de test reste à expliquer.',

@@ -18,7 +18,7 @@ header. The server advertised `127.0.0.1:9000` in its initial and reconnect
 greetings. The Firebase Android SDK retains the advertised host for subsequent
 connections. The fixture now binds that single device port to the owned
 loopback database before the test starts and verifies that the binding is
-removed during cleanup. A fresh hosted run is verifying the change.
+removed during cleanup.
 [Firebase Android connection code](https://github.com/firebase/firebase-android-sdk/blob/main/firebase-database/src/main/java/com/google/firebase/database/connection/PersistentConnectionImpl.java)
 
 The retained BrowserStack APK's bytecode uses OkHttp for callable requests
@@ -29,3 +29,19 @@ connection trace. [BrowserStack Local TCP documentation](https://www.browserstac
 
 [Focused CI job](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47551482271/job/145771957786) ·
 [Original CI evidence](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47551482271/artifacts/15947026837)
+
+## Passing replay with the corrected fixture
+
+The focused rerun observed the Realtime Database client online, offline and
+online again. The backend point was 30,878 ms old when the warning appeared.
+When the client reconnected, the warning cleared and the driver screen
+displayed the newly received point at 31 seconds. The ride stayed open
+throughout the test.
+
+One Android instrumentation case passed. All 43 source-file hashes and seven
+capture hashes matched. The test removed the temporary database binding,
+restored the emulator and closed all four local service endpoints.
+[Verified recovery](verified-recovery.json)
+
+[Passing focused CI job](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47554286133/job/145780841757) ·
+[Recovery CI evidence](https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47554286133/artifacts/15946789507)
