@@ -252,8 +252,9 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at f3f6a5fc with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies and restored device policy. The host observer verified emulator exit on the earlier 1d50ee24 run. Earlier app replays and a separate generated-file diagnostic recorded intermittent transfer failures.",
+        "description": "Full Android CI passed at f3f6a5fc with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies and restored device policy. At 8f0605ec, 299 ordinary tests and eleven focused jobs passed. The full replay stopped at the primary capture copy after the passing schedule-change test. Device restoration and emulator exit were verified. The transport interruption remains unresolved.",
         "evidenceRefs": [
+          "evidence/android-full-copy-interruption-8f0605ec-2026-12-09/verified.json",
           "evidence/android-full-gate-f3f6a5fc-2026-12-05/verified-matrix.json",
           "evidence/android-full-gate-1d50ee24-2026-12-05/verified-matrix.json",
           "evidence/android-full-gate-1d50ee24-2026-12-05/verified-generated-transfer.json",
