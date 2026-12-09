@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-09', flow: 'tracking', title: 'L’écran du trajet conserve une ancienne position',
+    text: 'Le service de test enregistre deux positions simulées. L’écran du conducteur garde la première et affiche un avertissement. Le journal de l’essai confirme que la connexion qui actualise l’écran reste coupée.',
+    source: 'docs/release/evidence/android-app-live-trace-2026-12-09/README.md' },
   { date: '2026-12-05', flow: 'tracking', title: 'Le suivi se réactualise après reconnexion en simulation',
     text: 'L’écran du conducteur retrouve la position récente sans quitter le trajet dès que la connexion revient. Le retard observé sur les deux téléphones reste à expliquer.',
     source: 'docs/release/evidence/android-driver-connection-interruption-2026-12-05/verified-recovery.json' },
