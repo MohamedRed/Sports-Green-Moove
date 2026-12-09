@@ -17,6 +17,8 @@ const {withLocalAdminCleanup} = await import('./local-admin-lifecycle.mjs');
 const {snapshotSessionRestorationRecords} = await import('./session-restoration-records.mjs');
 mkdirSync(output, {mode: 0o700});
 const input = createInterface({input: process.stdin, terminal: false}), checkpoints = [];
+// Subscribe before fixture setup so readline buffers commands entered during seeding.
+const commands = input[Symbol.asyncIterator]();
 const stop = () => input.close(); process.once('SIGINT', stop); process.once('SIGTERM', stop);
 const save = (name, value) => writeFileSync(resolve(output, name), JSON.stringify(value, null, 2) + '\n', {mode: 0o600, flag: 'wx'});
 let completed = false, failure, fixture, previous, signedOutAt, adminClientClosed = false, firestoreClientTerminated = false;
@@ -33,7 +35,7 @@ try {
     const baseline = await snapshot(); save('baseline.json', {projectId: session.projectId, runId: session.runId, fixture, baseline});
     console.log('One free booked trip prepared. Only the phone may start and upload positions. Observer phases: ' + trackingPhonePhases.join(', ') + ', finish.');
     console.log('Simulated positions: ' + JSON.stringify(trackingPhonePoints));
-    for await (const command of input) {
+    for await (const command of commands) {
       const phase = command.trim(); if (phase === 'stop') break;
       if (phase === 'finish') {assert.equal(checkpoints.length, trackingPhonePhases.length); completed = true; break;}
       assert.equal(phase, trackingPhonePhases[checkpoints.length]);

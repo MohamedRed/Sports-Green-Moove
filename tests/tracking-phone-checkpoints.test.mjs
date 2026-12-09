@@ -46,8 +46,15 @@ mutate('a missing upload time', value => {delete value.liveTrips.ride.vehicle.up
 mutate('a changed live state after sign-out', value => {value.liveTrips.ride.vehicle.capturedAt = 1500;}, 'signed-out-stable');
 test('the observer never starts a ride, writes coordinates or changes accounts after seeding', () => {
   const code = readFileSync(new URL('../scripts/qa/manual-tracking-phone-session.mjs', import.meta.url), 'utf8');
-  const after = code.slice(code.indexOf('for await (const command of input)'), code.indexOf('}, {firestore:'));
+  const loop = code.indexOf('for await (const command of commands)');
+  assert(loop >= 0);
+  const after = code.slice(loop, code.indexOf('}, {firestore:', loop));
   assert.doesNotMatch(after, /call\(|\.set\(|\.update\(|signIn\(/);
   assert.match(after, /50_000/); assert.match(after, /verifyTrackingPhoneCheckpoint/);
   assert.match(code, /withLocalAdminCleanup/); assert.match(code, /await db\.terminate\(\)/);
+});
+
+test('the tracking observer subscribes to commands before awaiting fixture setup', () => {
+  const code = readFileSync(new URL('../scripts/qa/manual-tracking-phone-session.mjs', import.meta.url), 'utf8');
+  assert.match(code, /const input = createInterface[^\n]+;\s*(?:\/\/[^\n]+\n\s*)?const commands = input\[Symbol\.asyncIterator\]\(\);/);
 });

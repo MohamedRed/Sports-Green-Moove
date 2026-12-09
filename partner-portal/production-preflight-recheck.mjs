@@ -9,6 +9,9 @@ import {productionPreflightProgress, releaseGateProgress} from './production-rel
 
 
 export const productionReleaseProgress = [
+  { date: '2026-12-09', flow: 'tracking', title: 'Le réseau de test limite le suivi en direct',
+    text: 'Les positions arrivent au service de test. Sur le téléphone, la connexion qui actualise l’écran reste coupée. En simulation, l’écran se réactualise après reconnexion. Le suivi en direct reste à valider sur téléphone.',
+    source: 'docs/release/evidence/android-tracking-test-route-2026-12-09/README.md' },
   { date: '2026-12-09', flow: 'tracking', title: 'L’écran du trajet conserve une ancienne position',
     text: 'Le service de test enregistre deux positions simulées. L’écran du conducteur garde la première et affiche un avertissement. Le journal de l’essai confirme que la connexion qui actualise l’écran reste coupée.',
     source: 'docs/release/evidence/android-app-live-trace-2026-12-09/README.md' },
