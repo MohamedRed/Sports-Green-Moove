@@ -253,8 +253,9 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at 6e93bd69 with 299 passes, 55 explicit skips, 40 replay cases, 17 verified primary copies, restored device policy and verified emulator shutdown. Later runs at 8f0605ec, cea2b8f8 and 8e262ec0 passed 299 ordinary tests before primary capture transfers stopped their full replays. Guest identity samples matched across the two chat-restart interruptions. At 8e262ec0 the separate chat network case stopped during cellular preparation. At 54804806 the full replay completed the chat-restart capture and stopped during cellular preparation. The focused job at that revision completed the disconnect and recovery, retained the draft, and verified one send on retry. The transport and subscription interruptions remain unresolved.",
+        "description": "Full Android CI passed at 6e93bd69. The main UI jobs at b17a2591 and 97bbf6b1 each verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary capture transfers, device restoration and emulator exit. Their separate focused chat jobs stopped at Wi-Fi readiness and cellular preparation, respectively. Their unit jobs stopped during dependency resolution with Maven Central HTTP 429. At abead444 the unit job restored the dependency cache and passed. Earlier interrupted replays and the independent focused chat pass at 54804806 remain recorded. The transport and subscription interruptions remain unresolved.",
         "evidenceRefs": [
+          "evidence/android-replays-and-unit-cache-2026-12-09/verified.json",
           "evidence/android-full-gate-6e93bd69-2026-12-05/verified.json",
           "evidence/android-chat-same-revision-comparison-54804806-2026-12-09/verified.json",
           "evidence/android-replay-prerequisites-8e262ec0-2026-12-09/verified.json",
