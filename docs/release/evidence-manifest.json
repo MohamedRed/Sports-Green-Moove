@@ -254,10 +254,11 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at 6e93bd69 and e1f19a7c. The December 9 pass at e1f19a7c verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary capture transfers, all eleven focused jobs, the unit job, device restoration and emulator exit. The main UI jobs at b17a2591 and 97bbf6b1 also completed their replays, with separate focused chat and unit failures. At abead444 the unit job restored the dependency cache and passed. At 1dce3ba6 one ordinary search case stopped on a stale time-picker node. The test helper correction compiled locally, with hosted instrumentation pending. Earlier interrupted replays and the independent focused chat pass at 54804806 remain recorded. The transport and subscription interruptions remain unresolved.",
+        "description": "Full Android CI passed at 6e93bd69 and e1f19a7c. The December 9 pass at e1f19a7c verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary capture transfers, all eleven focused jobs, the unit job, device restoration and emulator exit. The main UI jobs at b17a2591 and 97bbf6b1 also completed their replays, with separate focused chat and unit failures. At abead444 the unit job restored the dependency cache and passed. An ordinary search case at 1dce3ba6 and the trip-schedule replay at 3cae4b51 stopped on the same stale time-picker node. The corrected helper compiled locally, with hosted instrumentation pending. Earlier interrupted replays and the independent focused chat pass at 54804806 remain recorded. The transport and subscription interruptions remain unresolved.",
         "evidenceRefs": [
           "evidence/android-full-gate-e1f19a7c-2026-12-09/verified.json",
           "evidence/android-search-time-picker-1dce3ba6-2026-12-09/verified.json",
+          "evidence/android-search-time-picker-1dce3ba6-2026-12-09/schedule-followup.json",
           "evidence/android-replays-and-unit-cache-2026-12-09/verified.json",
           "evidence/android-full-gate-6e93bd69-2026-12-05/verified.json",
           "evidence/android-chat-same-revision-comparison-54804806-2026-12-09/verified.json",
