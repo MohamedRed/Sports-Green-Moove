@@ -1,0 +1,94 @@
+{
+  "runId": 48205509909,
+  "sourceCommit": "1dce3ba67b0af3cb8fe572fa28c3dac7f6e2eb7f",
+  "checkoutCommit": "225e626a07ef20fa68c8c54d92af878f72f857db",
+  "workflowConclusion": "failure",
+  "ordinary": {
+    "cases": 354,
+    "passed": 298,
+    "skipped": 55,
+    "failed": 1,
+    "clockRows": 708,
+    "failedCase": {
+      "className": "be.sportgreenmoove.app.ui.SearchCriteriaFlowTest",
+      "name": "eachOptionChangeRemovesResultsAndRejectsThePreviousBookingAction",
+      "status": "failed",
+      "reason": "test-failure"
+    },
+    "exception": "androidx.test.uiautomator.StaleObjectException",
+    "operation": "minute.text",
+    "sourceFile": "android/app/src/androidTest/java/be/sportgreenmoove/app/ui/NativeTimePickerInput.kt",
+    "sourceLine": 21,
+    "originalSourceSha256": "eb7dd01491dd2d52ae063e0e8b74a3c765206593974152ca91d4217a3342e095"
+  },
+  "main": {
+    "jobId": 147968287214,
+    "archive": {
+      "artifactId": 16241556215,
+      "archiveSha256": "d044dc323c6b922164718b3f7cdd401bb523e8118b60a07de9ab71281f18d456",
+      "memberHashes": {
+        "outputs/store-review-screenshots/native-suite-status.json": "2c4c2c3756e1e92db3b9a4234b5c17a24c859ccb8af65681f2157788c17cf0eb",
+        "outputs/store-review-screenshots/ordinary-results.json": "d743081540ba85551b53e28efa96de81c5eec005cb2d1d1dd567c3038c4b4fd1",
+        "outputs/store-review-screenshots/ordinary-instrumentation.txt": "ea520d41fb010dd3e1ed7edf48a826f8214e8dbed66b3ede5b5360243640280d",
+        "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml": "44e1003877ba1afe22b50f8e03adf4be6e06297fcffc3efd746d4297d7c68321",
+        "outputs/store-review-screenshots/ordinary-clock-stream.json": "0d0de16487ca16f20219f6e8da105db0a621d6c5cad071fe8173d299ec9bf17a",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/results.json": "38048cc3a726bfe4f1cd1bf08b1d6e89c1ea6bfe6ad80c07b51730882bb7af0c",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-booking-response-loss.json": "e0af7caca56c0a835c7e4e4dbff05d5cb9905d992e14e5d0e9ae68077da1fc44",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-booking-ui-response-loss.json": "0a66e2d7d7510bb89c34bbd427b0b59129b7e1fc2ba5fe07ed0d8dea2c6bde10",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-confirmed-restart.json": "3b970d1adc586b8325bb36dac47bcd0ad794dc282a69fcb2f01307ed79ba07ca",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-emergency-contact.json": "e105ad66d97ba13d247746e5ae7b0090852d175d7ccad1a1a07e9f536e1edaa8",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-guardian-parent-verification.json": "d379112a000da7ad2cf2380e115ca5780b817cb0320bc848534ba6dbe8813dfc",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-network-recovery.json": "e7bf8ed88f2ead17da01746e9e60521502786190aa8650eb67663514c537e3ed",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-notification-read-restart.json": "48db385754bec4127b547401adc89cf1101448feafd524edad757fb949721a62",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-response-loss.json": "d07897333b47426fc787c4840b14aba72d5c4cd73772d4ed935264d8332b9ab0",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-ride-emergency.json": "ed070d5f9143bce912cc33dc32680b31d6872c829dd6ddbdedd7da020fdb858c",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-team-enrollment.json": "8af60317cd57787be6c80e7d7fbd2c94016eebd1c9509e06059db923118c340c",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-change-inputs.json": "d81363b4977229f6ed4b03d08202e9239a3eeab3d643cb87bb5715e409865b64",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-change-parent-confirmation.json": "a500457ea286c1b71eda84b8f8c29a4870944cb56275f68efae183da7d5777cf",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-change-schedule.json": "855639915d25b4f21ca1d6e699ba3bb303845ebcef95be05cca88412d876767e",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-consent-recovery.json": "73f83fa2becb4221db30b5d38c1fad0f7720d38d9bfe69d8da30b03fc2c83650",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-consent-restart.json": "6d6815d25b1615af8e8dc229cec2393e9fe2cf73add81c08a2d58108880d9363",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-draft-restart.json": "beae683b4f83432dfd88ac682ac9deee0d4fdf393a33a27610562359555965d3",
+        "outputs/local-ui-evidence/74fa43239bee8abe1db13f188a8ae299/adb-pull-trip-schedule-draft-restart.json": "12e05bdacfc99fdfe6ba7049cd3a14f23fda803910c6f33c9c55f6b3f8a69ca5",
+        "outputs/store-review-screenshots/disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+        "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json": "d19ebcfd6a5257631978d4fde049219c7277abd453d260d74806d4ff4f3b40c1"
+      }
+    },
+    "connectedGroupsPassed": 37,
+    "connectedCasesPassed": 40,
+    "primaryCopiesVerified": 17,
+    "deviceRestorationVerified": true,
+    "shutdownObservation": "zombie",
+    "targetExitObserved": false
+  },
+  "focusedChat": {
+    "jobId": 147968288159,
+    "archive": {
+      "artifactId": 16238112578,
+      "archiveSha256": "76979d75cf3d8ffaa678bf9fd977d0841244f529fdef258e67ff2f629e8c0f10",
+      "memberHashes": {
+        "local-ui-evidence/fc376bdc49a88490ae9accfabe4de017/local-chat-network-ui.json": "b35de450437cd1231e7cc2fe7beee92998b8cf4ef2d8312a8bf0af552dfc6579",
+        "local-ui-evidence/fc376bdc49a88490ae9accfabe4de017/LocalChatNetworkFlowTest-instrumentation.txt": "89112b37907ac671f2c1a488dde8e58a85682cc003eb0a61671cf07d830265c5"
+      }
+    },
+    "passed": true,
+    "phases": [
+      "before",
+      "cellular-ready",
+      "offline",
+      "restored"
+    ]
+  },
+  "unitJob": {
+    "jobId": 147968287499,
+    "passed": true
+  },
+  "candidate": {
+    "sourceFile": "android/app/src/androidTest/java/be/sportgreenmoove/app/ui/NativeTimePickerInput.kt",
+    "candidateSourceSha256": "39a242e9491f5d2ad8b022495bb29aaa803f689f8f9e664910a7a54b8dfdd5d9",
+    "compiledAgainstAndroid36AndUiAutomator23": true,
+    "instrumentationVerified": false
+  },
+  "physicalTrackingAccepted": false,
+  "releaseAccepted": false
+}
