@@ -254,8 +254,9 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at 6e93bd69 and e1f19a7c. The December 9 pass at e1f19a7c verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary capture transfers, all eleven focused jobs, the unit job, device restoration and emulator exit. The main UI jobs at b17a2591 and 97bbf6b1 also completed their replays, with separate focused chat and unit failures. At abead444 the unit job restored the dependency cache and passed. An ordinary search case at 1dce3ba6 and the trip-schedule replay at 3cae4b51 stopped on the same stale time-picker node. The corrected helper compiled locally, with hosted instrumentation pending. Earlier interrupted replays and the independent focused chat pass at 54804806 remain recorded. The transport and subscription interruptions remain unresolved.",
+        "description": "Full Android CI passed at 6e93bd69, e1f19a7c, abead444, and baf47d91. At abead444 the unit job restored the dependency cache and passed with the full workflow. Android UI at 9b4a3dbe and baf47d91 verified the corrected time-picker helper in the ordinary search case, connected search group, and trip-schedule case and its primary capture transfer. Each verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary transfers, device restoration, and emulator exit. All eleven focused jobs passed in both runs. The separate overview coverage failure at 9b4a3dbe was corrected at baf47d91. The original stale-node failures at 1dce3ba6, 3cae4b51, and e652f91d remain recorded. The transport and subscription interruptions remain unresolved.",
         "evidenceRefs": [
+          "evidence/android-search-time-picker-1dce3ba6-2026-12-09/correction-verified.json",
           "evidence/android-full-gate-e1f19a7c-2026-12-09/verified.json",
           "evidence/android-search-time-picker-1dce3ba6-2026-12-09/verified.json",
           "evidence/android-search-time-picker-1dce3ba6-2026-12-09/schedule-followup.json",
