@@ -29,6 +29,9 @@ test('the bounded overview shows current work without deleting earlier interrupt
   assert(result.previous.some(row => row.source?.includes('native-copy-ce282274')));
   assert.equal(result.recent.length, 6);
   assert.equal(result.recent.length + result.previous.length, content.updates.length);
+  for (const flow of ['child-emergency', 'native-startup']) {
+    assert(result.recent.some(row => row.flow === flow || row.coversFlows?.includes(flow)), flow);
+  }
 });
 test('covered flows must exist and historical evidence must remain inside the evidence folder', () => {
   const ids = new Set(content.flows.map(flow => flow.id));
