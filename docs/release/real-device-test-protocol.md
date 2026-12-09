@@ -244,6 +244,11 @@ briefly showed the keypad and then returned to Home. The [OnePlus 13R Android
 also returned to Home from both system launchers. Require the dialer to stay
 open before attempting the in-app handoff.
 
+The [9 December SIM availability check](evidence/android-sim-device-availability-2026-12-09/README.md)
+reached a Team Pro trial offer on selecting the SIM-enabled Pixel 8. The
+check ended before device launch. Keep the dialer capture open until the
+in-app action visibly opens the Phone interface on a physical device.
+
 ## Audit Exports
 
 Export the matching Firestore/Realtime Database evidence after the run:
