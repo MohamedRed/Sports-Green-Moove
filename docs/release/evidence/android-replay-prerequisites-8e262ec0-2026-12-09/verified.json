@@ -1,0 +1,88 @@
+{
+  "scope": "android-emulator-repeat-copy-interruption-and-independent-cellular-precondition",
+  "github": {
+    "runId": 48201904639,
+    "sourceSha": "8e262ec0f80a55cfcf816a63237e9296c7530b61",
+    "conclusion": "failure",
+    "main": {
+      "jobId": 147956071112,
+      "artifactId": 16239775784,
+      "archiveSha256": "1b1204c9d2c017291ed6828d3f47feb456f8bf9ac63c15cd8265552e49efcfb3"
+    },
+    "focusedChat": {
+      "jobId": 147956071898,
+      "artifactId": 16236148706,
+      "archiveSha256": "0163e31f5062fa29308a6c51e9d9dda92f31ee059a19316774a9f45cfe1f7b92"
+    }
+  },
+  "ordinary": {
+    "passed": 299,
+    "skipped": 55,
+    "failed": 0
+  },
+  "focusedJobs": {
+    "passed": 10,
+    "failed": 1
+  },
+  "fullReplay": {
+    "schedulePrimaryAndBackendVerificationPassed": true,
+    "chatRestartInstrumentationCasesPassed": 2,
+    "completed": false,
+    "primaryCopyPhase": "confirmed-restart",
+    "primaryCopyExitCode": 1,
+    "offlineChecks": [
+      "directory-stat",
+      "shell-listing",
+      "sync-listing"
+    ],
+    "cleanupFilesCopied": 131,
+    "sameHostDaemonAndListener": true,
+    "hostPeerReplaced": true,
+    "sameGuestBootObserved": true,
+    "sameGuestAdbdBirthObserved": true,
+    "guestEvent": "transport-write-failed",
+    "guestMillisecondsToReplacementReadThread": 522,
+    "rootCauseConfirmed": false,
+    "deviceRestorationVerified": true,
+    "emulatorExitObserved": true
+  },
+  "focusedChat": {
+    "failedPhase": "network-preparation",
+    "timedOutAtMs": 30000,
+    "backendReachableOnValidatedWifi": true,
+    "cellularAvailableCallbacks": 0,
+    "defaultDataSubscriptionPresentBeforeAppInstall": false,
+    "simLoadedBeforeAppInstall": true,
+    "carrierConfigBundleObservedBeforeAppInstall": false,
+    "networkRequestsReleased": true,
+    "flowCompleted": false,
+    "deviceRestorationVerified": true,
+    "emulatorExitObserved": true
+  },
+  "membersSha256": {
+    "main": {
+      "ordinary-results.json": "b4af263647bfe18b8fd33217f297507377c0ae62955ea0c74d1b4067fa0c76df",
+      "native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+      "adb-pull-trip-change-schedule.json": "d84e9108b4aeb88723847d93b20b2fbfc975bc7541687e9fb6a9f3396c746e5b",
+      "trip-change-schedule-ui-stage.json": "b22d11f25ae7909eaef1f63e3cd6cea67096e4ad177880693072e7c12b2974c0",
+      "adb-pull-confirmed-restart.json": "0238d45e7ca0a253ef29c4e79317bbcb09cae423767ff6c040c0442436267045",
+      "adb-pull-failure-cleanup.json": "c4db54b208a0b669dbf90c5b111ac0d1b41be5401ebcc5e5a48aca6718904649",
+      "adb-sync-confirmed-restart-diagnostics.json": "52327fde952fe0448eaa01e8f545b025dc9c4bca4879f17eb4a6f0991c1f2069",
+      "adb-guest-recovery-confirmed-restart.json": "1ec24ceaddc0fa20cdb84cc6f6f676345736977b944bd5b4707afd6780e49103",
+      "disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+      "full-matrix/host-shutdown/complete.json": "c77b244a57b8a976ad4984f4fd7087e158592f323fc815090cf610fdae21240e",
+      "LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt": "4271effc8d6f7d0061617fb6d186101e70d84ebcb12f9927bd0f671da08c4848",
+      "LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt": "a642c9c24df2c86de37c24d58c1630477f79a5534e26cac23780c339fbac6b1b"
+    },
+    "focusedChat": {
+      "network-bootstrap/complete.json": "39a58b6e540cd4916e6b3d948c5d203763e38e32c764f99336e27caed85c0aa9",
+      "network-bootstrap/chat-subscriptions-before.json": "9abba0ff93abb8d042fc16474fc5e4f1c9a5601fac1c3a51b1fdeb8ab572e0fe",
+      "network-bootstrap/chat-carrier-before.json": "ba7f4adf9004d8b1a3d44bb465fdc80c5754a5df406c51464c05d96203365182",
+      "network-readiness/outcome.json": "a1f879d71214217b17ce51c372d25ac696311f87be323e3f41ab5c3d230c5f8a",
+      "local-chat-network-ui.json": "037e419c547ead86fb6949efa819f3eaa2d1d7bcb4a4226a9194bcdc61a481ec",
+      "disposable-device-restore.json": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37",
+      "host-shutdown/complete.json": "0f94172d3b371f713d35776a669f1c2aa78044cd27db96f75aaa3c062bccbee2",
+      "LocalChatNetworkFlowTest-instrumentation.txt": "a08588b8f8176c6b444df5ba0be62b78fe90590c45dc7c982ce51b688e7fabcc"
+    }
+  }
+}
