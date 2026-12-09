@@ -143,6 +143,7 @@ const { result, evidenceDir } = await withLocalAdminCleanup(async () => {
     collectEvidence('trip-change-inputs');
     const tripChangeInputs = await verifyTripChangeInputsUi(tripInputsFixture, evidenceDir, session.runId);
     const scheduleFixture = await seedTripScheduleUi();
+    transferGuest.beforeInstrumentation('trip-change-schedule');
     instrument(['LocalTripChangeScheduleFlowTest'], 1, [
       '-e', 'tripScheduleTripId', scheduleFixture.tripId, '-e', 'tripScheduleBookingId', scheduleFixture.bookingId,
       '-e', 'tripScheduleOriginalDeparture', scheduleFixture.originalDepartureAt,

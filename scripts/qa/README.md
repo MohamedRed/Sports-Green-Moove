@@ -461,9 +461,10 @@ forced subscription choice or substitute connection. No physical network-loss,
 GPS or release readiness is established by a simulated device.
 
 The hosted, preinstalled Android matrix samples the guest boot digest and
-`adbd` process identity before the trip-change confirmation and confirmed
-chat restart tests. When the required copy fails and the existing cleanup copy
-returns, `adb-guest-recovery-<phase>.json` records a second read-only sample.
+`adbd` process identity before trip-change confirmation, the schedule-change
+test and confirmed chat restart. When the required copy fails and the existing
+cleanup copy returns, `adb-guest-recovery-<phase>.json` records a second read-only
+sample.
 The report can show a changed boot or process identity between the samples.
 An unavailable sample leaves the comparison unknown. The failed copy remains
 the replay result, and the other cleanup steps still run.

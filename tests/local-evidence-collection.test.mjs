@@ -183,6 +183,7 @@ test('all replay copy boundaries use named diagnostics and stay behind complete 
     runner.indexOf("instrument(['LocalChatProcessRestartTest#prepareConfirmedConversation']"));
   assert(runner.indexOf("transferGuest.beforeInstrumentation('trip-change-parent-confirmation')") <
     runner.indexOf("instrument(['LocalTripChangeFlowTest']"));
+  assert.match(runner, /transferGuest\.beforeInstrumentation\('trip-change-schedule'\);\s*instrument\(\['LocalTripChangeScheduleFlowTest'\]/);
   assert(runner.indexOf("const cleanup = collectEvidence('failure-cleanup')") <
     runner.indexOf('transferGuest.afterCleanup(failure, cleanup)'));
   for (const workflow of ['native-ci.yml', 'web-integration-smoke.yml']) {
@@ -199,9 +200,8 @@ const hostedOptions = {
   env: { GITHUB_ACTIONS: 'true', SGM_LOCAL_DISPOSABLE_EMULATOR: 'true' },
 };
 
-test('compares the tracked guest with the recovered guest and preserves the failed primary receipt', t => {
+function assertGuestComparison(t, phase) {
   const mock = setup(t, 'failed-summary');
-  const phase = 'confirmed-restart';
   const bootIdSha256 = 'a'.repeat(64);
   const samples = ['101', '201'].map(startedTicks => ({
     completed: true,
@@ -235,7 +235,13 @@ test('compares the tracked guest with the recovered guest and preserves the fail
   assert.equal(report.comparison.sameAdbdBirthObserved, false);
   assert.equal(report.comparison.rootCauseConfirmed, false);
   assert.equal(mock.read(phase).completed, false);
-});
+}
+
+for (const phase of ['confirmed-restart', 'trip-change-schedule']) {
+  test(`compares guest identity and preserves the failed primary receipt for ${phase}`, t => {
+    assertGuestComparison(t, phase);
+  });
+}
 
 test('guest observations are limited to the hosted preinstalled disposable matrix', t => {
   const mock = setup(t);

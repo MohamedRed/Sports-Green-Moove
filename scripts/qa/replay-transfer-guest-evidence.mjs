@@ -3,7 +3,7 @@ import { isAbsolute, resolve } from 'node:path';
 import { compareTransferGuests, observeTransferGuest } from '../diagnostics/adb-transfer-guest.mjs';
 import { EvidenceCollectionError } from './collect-local-ui-evidence.mjs';
 
-const observedPhases = new Set(['trip-change-parent-confirmation', 'confirmed-restart']);
+const observedPhases = new Set(['trip-change-parent-confirmation', 'trip-change-schedule', 'confirmed-restart']);
 
 export function createReplayTransferGuestObserver({ adb, serial, runId, evidenceDir, preinstalledMatrix },
   { platform = process.platform, env = process.env, observeGuest = observeTransferGuest } = {}) {
