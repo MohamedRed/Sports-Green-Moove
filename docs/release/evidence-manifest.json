@@ -235,8 +235,9 @@
       {
         "id": "native_ui_flow_ci",
         "status": "passed",
-        "description": "All eleven focused Android jobs passed at 6e93bd69. The later isolated ride-observation recheck at 8f0605ec verified that the parent's open ride screen cleared the stale warning after a fresh position. This entry covers automated CI.",
+        "description": "All eleven focused Android jobs passed at 6e93bd69 and e1f19a7c. The isolated ride-observation recheck at 8f0605ec verified that the parent's open ride screen cleared the stale warning after a fresh position. This entry covers automated CI.",
         "evidenceRefs": [
+          "evidence/android-full-gate-e1f19a7c-2026-12-09/verified.json",
           "evidence/android-full-gate-6e93bd69-2026-12-05/verified.json",
           "evidence/android-ride-observation-8f0605ec-2026-12-09/verified.json",
           "evidence/android-full-gate-f3f6a5fc-2026-12-05/verified-matrix.json",
@@ -253,8 +254,9 @@
       {
         "id": "android_connected_ui_ci",
         "status": "passed",
-        "description": "Full Android CI passed at 6e93bd69. The main UI jobs at b17a2591 and 97bbf6b1 each verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary capture transfers, device restoration and emulator exit. Their separate focused chat jobs stopped at Wi-Fi readiness and cellular preparation, respectively. Their unit jobs stopped during dependency resolution with Maven Central HTTP 429. At abead444 the unit job restored the dependency cache and passed. At 1dce3ba6 the connected replay passed 40 cases and one ordinary search case stopped on a stale time-picker node. The test helper correction compiled locally, with hosted instrumentation pending. Earlier interrupted replays and the independent focused chat pass at 54804806 remain recorded. The transport and subscription interruptions remain unresolved.",
+        "description": "Full Android CI passed at 6e93bd69 and e1f19a7c. The December 9 pass at e1f19a7c verified 299 ordinary passes, 55 explicit skips, 40 connected cases, 17 primary capture transfers, all eleven focused jobs, the unit job, device restoration and emulator exit. The main UI jobs at b17a2591 and 97bbf6b1 also completed their replays, with separate focused chat and unit failures. At abead444 the unit job restored the dependency cache and passed. At 1dce3ba6 one ordinary search case stopped on a stale time-picker node. The test helper correction compiled locally, with hosted instrumentation pending. Earlier interrupted replays and the independent focused chat pass at 54804806 remain recorded. The transport and subscription interruptions remain unresolved.",
         "evidenceRefs": [
+          "evidence/android-full-gate-e1f19a7c-2026-12-09/verified.json",
           "evidence/android-search-time-picker-1dce3ba6-2026-12-09/verified.json",
           "evidence/android-replays-and-unit-cache-2026-12-09/verified.json",
           "evidence/android-full-gate-6e93bd69-2026-12-05/verified.json",
