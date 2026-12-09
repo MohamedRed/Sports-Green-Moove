@@ -118,15 +118,13 @@ The device preflight still requires a live update with the ride screen open.
 
 The [hosted Android emulator](evidence/android-driver-live-display-ci-2026-12-05/README.md)
 verified that the driver's displayed age reset after a second confirmed
-point while the ride stayed open. The BrowserStack connection trace remains
-the open physical-device diagnostic.
+point while the ride stayed open.
 
 The [controlled Android interruption](evidence/android-driver-connection-interruption-2026-12-05/README.md)
 reproduced the warning while the backend still had a fresh position. The
 emulator advertised its host loopback on reconnect, so the hosted fixture
 now routes that single port to its disposable database. With that fixture,
 reconnecting cleared the warning and refreshed the still-open driver screen.
-The phone preflight still requires its own connection observation.
 
 To diagnose that prerequisite on a disposable Android phone, use an
 isolated debug build compiled with `SGM_LOCAL_RIDE_TRACE=true` and the
@@ -134,12 +132,23 @@ same approved loopback host. The [build audit](evidence/android-ride-trace-build
 verified the flag and package for the locally built diagnostic APK.
 The 17 November upload had the flag disabled. The archived October phone
 trace captured a disconnected listener using the same observation source and
-loopback configuration. Use a trace from the December phone session to
-classify its connection state directly.
+loopback configuration.
+
+The [9 December Pixel 8 trace](evidence/android-app-live-trace-2026-12-09/README.md)
+retains one observer from opening through sign-out. Its only connection
+sample was offline. The test backend recorded both mock positions while the
+screen stayed open, and the listener received no location callback. The
+warning remained visible. The live-position preflight failed on that route.
+[Route comparison](evidence/android-tracking-test-route-2026-12-09/README.md)
+documents the earlier direct socket refusal and the successful connected
+emulator control. The next preflight still requires an observed live
+connection and a fresh update on the open phone screen.
 
 In App Live Logcat, retain only the `SGM.RideObservation` rows from one app
-process, from `Opened` through `Closed` for each reviewed listener. Leave the
-ride screen after the last observed checkpoint to capture closure. Run
+process, from `Opened` through `Closed` for each reviewed listener. Check
+for `Closed` after the last observed checkpoint. If the listener stays open
+after leaving the ride screen, sign out of the synthetic account and capture
+closure before stopping App Live. Run
 `node scripts/qa/ride-observation-trace-evidence.mjs <selected-log-rows.txt>`,
 passing additional overlapping views as separate text files if needed. The
 summary reports connection samples and location callbacks during each
