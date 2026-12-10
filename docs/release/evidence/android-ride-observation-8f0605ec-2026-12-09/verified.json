@@ -1,0 +1,23 @@
+{
+  "scope": "local-ride-live-sdk-not-physical-gps",
+  "testedAt": "2026-12-09T01:08:36.824Z",
+  "sourceSha": "8f0605ecf24fe8bd75be8b920aba23c9149b46e8",
+  "github": {
+    "runId": 48201083139,
+    "jobId": 147953264942,
+    "artifactId": 16236876626,
+    "artifactSha256": "15793c4175d6805edb5d0234fba68191613f4f403248c9fab4f415efb224f3a7"
+  },
+  "nativeCasesPassed": 1,
+  "staleWaitElapsedMs": 90232,
+  "sourceFilesVerified": 38,
+  "captures": {
+    "stale": "745b1fef08a8f8917e48cebf3bc26136ec96a415411e794593cebf4419a2acbc",
+    "recovered": "6635fca8915effe1f38bcb78fbe5f8e4fcb1d03ae5a6b8e05c9b5c52d8d37373"
+  },
+  "fixtureCleanupVerified": true,
+  "deviceRestorationVerified": true,
+  "physicalDevice": false,
+  "providerTrackingVerified": false,
+  "productionWrites": false
+}

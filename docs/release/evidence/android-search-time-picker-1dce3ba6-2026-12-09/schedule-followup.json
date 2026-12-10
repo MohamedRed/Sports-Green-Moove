@@ -1,0 +1,48 @@
+{
+  "runId": 48209000995,
+  "jobId": 147980110754,
+  "sourceCommit": "3cae4b51a21d2757bc290d3caf35b87d3e88349a",
+  "checkoutCommit": "0bd764b8c45247d6f1200f9807175026537254af",
+  "artifact": {
+    "id": 16243251131,
+    "archiveSha256": "ec5dc770e790111017560cb1ed66678f432f408c0994e0d3f8a5210a4491b490",
+    "memberHashes": {
+      "outputs/store-review-screenshots/native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+      "outputs/store-review-screenshots/ordinary-results.json": "d23b503426f15820878ae45733cd9f14660671dc5e8a59fcadc7c00d39b013cb",
+      "outputs/store-review-screenshots/ordinary-instrumentation.txt": "64c7df4aae8232a06bf71f29ce266b0eba74b5350b3e501a9f28bb626703cbd5",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/LocalTripChangeScheduleFlowTest-instrumentation.txt": "a83b787e65fc1abdc0200c298e9dfb30699bfa15d6a5655f0b22d2925822a601",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-booking-response-loss.json": "d71eb776392ed455c123b8079bea7a445d0cb0788e38ba98baf508be91a93fab",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-booking-ui-response-loss.json": "1c5fe97dad6377fabae6c9870bfdab233aeb401ddaf86db92ed561e490f72122",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-emergency-contact.json": "06ae6907018b59e5a836bd063be576a8097b21b06ff998e6127a77fd7b914371",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-guardian-parent-verification.json": "04e66a57a8ac171746272794e981e36f19575b407e7931532b86a721a360a0f9",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-notification-read-restart.json": "a3d84aede7e9db822eadbe0dac98f756a8a8869b32aff42ceb3dc8ac9c4c05a3",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-ride-emergency.json": "bec3150efe2c649726ef67557ac5a1d7a060dc284da0f1cd8c13c1f81bf39758",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-team-enrollment.json": "d63ac7f48aa963aabe798d8d1b910a17147208c3eb43174dbd8c0a26a9e5d960",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-trip-change-inputs.json": "05268938310246b20d0e1e367696f0fb5b6288f360b65adeb7e261a845636806",
+      "outputs/local-ui-evidence/cf2a66cd34f1e846766e83de3bb33713/adb-pull-trip-change-parent-confirmation.json": "c33f5365ede4d0f5d899e20918247f9676ecdba04b649df695dab78fdb4eb871",
+      "outputs/store-review-screenshots/disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+      "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json": "2e67d94b8c5e9b22d381da34dc7e2132027bbe418907d7ea7ee15e99f4f7121d"
+    }
+  },
+  "jobConclusion": "failure",
+  "ordinary": {
+    "passed": 299,
+    "skipped": 55,
+    "failed": 0
+  },
+  "connectedReplayCompleted": false,
+  "verifiedPriorPrimaryCopies": 9,
+  "failure": {
+    "className": "be.sportgreenmoove.app.ui.LocalTripChangeScheduleFlowTest",
+    "case": "parentConfirmsNewDateAndArrivalOnlyAfterInvalidScheduleIsCorrected",
+    "exception": "androidx.test.uiautomator.StaleObjectException",
+    "operation": "minute.text",
+    "sourceFile": "android/app/src/androidTest/java/be/sportgreenmoove/app/ui/NativeTimePickerInput.kt",
+    "sourceLine": 21,
+    "sameHelperAsFirstFailure": true,
+    "schedulePrimaryCopyAttempted": false
+  },
+  "deviceRestorationVerified": true,
+  "emulatorExitObserved": true,
+  "correctedInstrumentationVerified": false
+}

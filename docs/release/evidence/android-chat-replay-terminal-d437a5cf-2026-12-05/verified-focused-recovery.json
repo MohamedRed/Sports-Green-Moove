@@ -1,0 +1,44 @@
+{
+  "scope": "focused hosted Android chat network recovery",
+  "sourceCommit": "c8a57912289a1b0bbebc2eae2bf9ffb7a26cd1b7",
+  "workflowRunId": 47559039513,
+  "jobId": 145795780982,
+  "conclusion": "success",
+  "artifact": {
+    "id": 15949627001,
+    "sizeBytes": 597156,
+    "digest": "sha256:cc9c27e60b0182c148e13158ea5f9bd2c60306593445a7523f32e1b51788e016"
+  },
+  "verifiedSourceCount": 31,
+  "nativeCases": 1,
+  "verifiedMemberSha256": {
+    "chat-network-recovery-results.json": "dbfd609021db0c2dc45ffdfa0d108228eed396930fd898f740f4216440f42125",
+    "chat-network-recovery-app-results.json": "76ccfb5c8621ca6cf08fe7acde9fd17569b61522a88efcd6099a25c35f1aa577",
+    "local-chat-network-ui.json": "4f31e0a6f40cf80593925c333597dd0622cb22ef9c30623d4cbb5d36a7c63058",
+    "LocalChatNetworkFlowTest-instrumentation.txt": "d7805c9c51dc5c5576e3695874f81def05355bee8324119402be109f675faaf5",
+    "adb-pull-network-recovery.json": "ccc8232739bcef68b2f831defa59087c66b8077353cf0052a613c40830d545e8",
+    "disposable-device-setup.json": "6aef8bbca941908668b869af8b5a4d5eec5323cbfce93f139614d10e387fe4e5",
+    "disposable-device-restore.json": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37",
+    "chat-network-recovery-suite-status.json": "859609943ea143d1f54cbbe6c899138f4e18787aa0fc93ebe84c6e7ad0b3a958",
+    "job.json": "4bd824765a9734c5fe1e9b5cde905d57c69f4bb82c2a78919063b0397a2e6284",
+    "artifact.json": "c682d55a8cfa40dbce32e921095ddb3dcb99a7fec57813103aba37af6ac0e82c"
+  },
+  "observations": {
+    "offlineDraftRetained": true,
+    "accountDraftCleared": true,
+    "parentDraftRestored": true,
+    "networkRestored": true,
+    "messageCount": 2,
+    "notificationCount": 2,
+    "duplicateMessages": 0,
+    "cellularRequestReleased": true,
+    "wifiRequestReleased": true
+  },
+  "cleanup": {
+    "primaryCopyVerified": true,
+    "deviceRestorationVerified": true,
+    "allFourEmulatorEndpointsClosed": true
+  },
+  "physicalDevice": false,
+  "releaseAccepted": false
+}

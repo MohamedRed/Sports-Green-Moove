@@ -1,0 +1,2418 @@
+{
+  "attempt": 1,
+  "conclusion": "success",
+  "databaseId": 47466197962,
+  "headSha": "896060f360c021827ffdcfe9a3cccc5a7c180373",
+  "jobs": [
+    {
+      "completedAt": "2026-12-05T02:17:09Z",
+      "conclusion": "success",
+      "databaseId": 145503501403,
+      "name": "Android native unit tests",
+      "startedAt": "2026-12-05T02:13:20Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:22Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:28Z",
+          "conclusion": "success",
+          "name": "Checkout",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:28Z",
+          "conclusion": "success",
+          "name": "Set up JDK",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:40Z",
+          "conclusion": "success",
+          "name": "Set up Android SDK",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:41Z",
+          "conclusion": "success",
+          "name": "Install Android SDK packages",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:05Z",
+          "conclusion": "success",
+          "name": "Run Android native unit tests",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:41Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:06Z",
+          "conclusion": "success",
+          "name": "Post Set up JDK",
+          "number": 11,
+          "startedAt": "2026-12-05T02:17:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:06Z",
+          "conclusion": "success",
+          "name": "Post Checkout",
+          "number": 12,
+          "startedAt": "2026-12-05T02:17:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:06Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-12-05T02:17:06Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501403"
+    },
+    {
+      "completedAt": "2026-12-05T02:19:15Z",
+      "conclusion": "success",
+      "databaseId": 145503501703,
+      "name": "Android focused safety UI tests / Isolated remote-ride-stop",
+      "startedAt": "2026-12-05T02:13:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:21Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:27Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:35Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:36Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:49Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:58Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:44Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:13:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:19Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:15:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:19Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:19Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:19Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:11Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:12Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:19:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:13Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:19:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:13Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:19:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:13Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:19:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:14Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:19:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:14Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:19:14Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501703"
+    },
+    {
+      "completedAt": "2026-12-05T02:18:54Z",
+      "conclusion": "success",
+      "databaseId": 145503501742,
+      "name": "Android focused safety UI tests / Isolated native-startup",
+      "startedAt": "2026-12-05T02:13:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:22Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:27Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:37Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:43Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:55Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:04Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:39Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:12Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:12Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:12Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:12Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:49Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:50Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:18:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:51Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:18:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:51Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:18:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:51Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:18:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:51Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:18:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:51Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:18:51Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501742"
+    },
+    {
+      "completedAt": "2026-12-05T02:18:23Z",
+      "conclusion": "success",
+      "databaseId": 145503501749,
+      "name": "Android focused safety UI tests / Isolated session-disconnect",
+      "startedAt": "2026-12-05T02:13:20Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:24Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:31Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:44Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:52Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:00Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:11Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:14:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:39Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:05Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:05Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:05Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:05Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:16Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:17Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:18:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:19Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:18:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:19Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:18:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:19Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:18:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:19Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:18:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:19Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:18:19Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501749"
+    },
+    {
+      "completedAt": "2026-12-05T02:42:11Z",
+      "conclusion": "success",
+      "databaseId": 145503501759,
+      "name": "Android native UI tests",
+      "startedAt": "2026-12-05T02:13:30Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:33Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:37Z",
+          "conclusion": "success",
+          "name": "Checkout",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:45Z",
+          "conclusion": "success",
+          "name": "Set up JDK and restore Android dependencies",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:49Z",
+          "conclusion": "success",
+          "name": "Set up Node for isolated app flows",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:58Z",
+          "conclusion": "success",
+          "name": "Install isolated test dependencies",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:13Z",
+          "conclusion": "success",
+          "name": "Set up Android SDK",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:58Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:00Z",
+          "conclusion": "success",
+          "name": "Compile app and tests before starting the disposable device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:00Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged disposable Android device",
+          "number": 8,
+          "startedAt": "2026-12-05T02:16:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:00Z",
+          "conclusion": "success",
+          "name": "Select one validated full-matrix renderer",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:00Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:00Z",
+          "conclusion": "success",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:07Z",
+          "conclusion": "success",
+          "name": "Run Android Compose UI tests",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:07Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only full-matrix host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:42:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:09Z",
+          "conclusion": "success",
+          "name": "Upload Android instrumentation reports",
+          "number": 14,
+          "startedAt": "2026-12-05T02:42:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:09Z",
+          "conclusion": "success",
+          "name": "Post Set up Node for isolated app flows",
+          "number": 26,
+          "startedAt": "2026-12-05T02:42:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:09Z",
+          "conclusion": "success",
+          "name": "Post Set up JDK and restore Android dependencies",
+          "number": 27,
+          "startedAt": "2026-12-05T02:42:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:09Z",
+          "conclusion": "success",
+          "name": "Post Checkout",
+          "number": 28,
+          "startedAt": "2026-12-05T02:42:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:42:09Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:42:09Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501759"
+    },
+    {
+      "completedAt": "2026-12-05T02:17:54Z",
+      "conclusion": "success",
+      "databaseId": 145503501760,
+      "name": "Android focused safety UI tests / Isolated team-read-components",
+      "startedAt": "2026-12-05T02:13:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:23Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:27Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:36Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:38Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:47Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:51Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:09Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:13:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:39Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:15:09Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:39Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:39Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:39Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:50Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:15:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:50Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:17:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:51Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:17:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:52Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:17:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:52Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:17:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:52Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:17:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:52Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:17:52Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501760"
+    },
+    {
+      "completedAt": "2026-12-05T02:22:41Z",
+      "conclusion": "success",
+      "databaseId": 145503501792,
+      "name": "Android focused safety UI tests / Isolated team-conversation",
+      "startedAt": "2026-12-05T02:15:49Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:15:51Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:15:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:56Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:15:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:05Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:15:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:08Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:16:05Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:24Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:16:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:33Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:16:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:40Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:16:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:08Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:18:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:08Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:19:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:08Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:19:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:08Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:19:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:37Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:19:08Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:38Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:22:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:39Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:22:38Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:22:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:22:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:22:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:22:40Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:22:39Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501792"
+    },
+    {
+      "completedAt": "2026-12-05T02:20:27Z",
+      "conclusion": "success",
+      "databaseId": 145503501829,
+      "name": "Android focused safety UI tests / Isolated team-access",
+      "startedAt": "2026-12-05T02:13:20Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:23Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:29Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:40Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:43Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:57Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:06Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:03Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:48Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:16:03Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:48Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:48Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:48Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:21Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:22Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:20:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:23Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:20:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:24Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:20:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:24Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:20:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:24Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:20:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:24Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:20:24Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501829"
+    },
+    {
+      "completedAt": "2026-12-05T02:20:39Z",
+      "conclusion": "success",
+      "databaseId": 145503501845,
+      "name": "Android focused safety UI tests / Isolated chat-network-recovery",
+      "startedAt": "2026-12-05T02:13:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:23Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:29Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:45Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:02Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:17Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:14:02Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:33Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:14:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:27Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:13Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:16:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:13Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:17:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:13Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:17:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:14Z",
+          "conclusion": "success",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:17:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:33Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:17:14Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:33Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:20:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:36Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:20:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:36Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:20:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:36Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:20:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:37Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:20:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:37Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:20:37Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501845"
+    },
+    {
+      "completedAt": "2026-12-05T02:15:47Z",
+      "conclusion": "success",
+      "databaseId": 145503501865,
+      "name": "Native UI flow coverage",
+      "startedAt": "2026-12-05T02:13:50Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:51Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:51Z",
+          "conclusion": "skipped",
+          "name": "Reject conflicting manual map selections",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:56Z",
+          "conclusion": "success",
+          "name": "Checkout",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:17Z",
+          "conclusion": "success",
+          "name": "Set up native configuration tests",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:56Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:17Z",
+          "conclusion": "success",
+          "name": "Validate team enrollment unit and compiled-screen scope",
+          "number": 5,
+          "startedAt": "2026-12-05T02:14:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:18Z",
+          "conclusion": "success",
+          "name": "Validate bounded node readiness and retained failure scope",
+          "number": 6,
+          "startedAt": "2026-12-05T02:14:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:18Z",
+          "conclusion": "success",
+          "name": "Validate recreated child contact UI proof contract",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:18Z",
+          "conclusion": "success",
+          "name": "Validate owned enrollment history source and dated evidence boundaries",
+          "number": 8,
+          "startedAt": "2026-12-05T02:14:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:19Z",
+          "conclusion": "success",
+          "name": "Test owned local service process supervision",
+          "number": 9,
+          "startedAt": "2026-12-05T02:14:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:20Z",
+          "conclusion": "success",
+          "name": "Validate immutable child emergency contact contracts and evidence",
+          "number": 10,
+          "startedAt": "2026-12-05T02:14:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:21Z",
+          "conclusion": "success",
+          "name": "Validate selected ride observation and independent disposable trials",
+          "number": 11,
+          "startedAt": "2026-12-05T02:14:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:21Z",
+          "conclusion": "success",
+          "name": "Validate vehicle coordinate projection and independent component layout scope",
+          "number": 12,
+          "startedAt": "2026-12-05T02:14:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:22Z",
+          "conclusion": "success",
+          "name": "Validate SDK-connected team replay evidence requirements",
+          "number": 13,
+          "startedAt": "2026-12-05T02:14:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:24Z",
+          "conclusion": "success",
+          "name": "Validate sanitized host transport observations",
+          "number": 14,
+          "startedAt": "2026-12-05T02:14:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:24Z",
+          "conclusion": "success",
+          "name": "Validate passive host DNS observations",
+          "number": 15,
+          "startedAt": "2026-12-05T02:14:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:24Z",
+          "conclusion": "success",
+          "name": "Test hosted Android disk capacity guard",
+          "number": 16,
+          "startedAt": "2026-12-05T02:14:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:29Z",
+          "conclusion": "success",
+          "name": "Validate preinstalled full-matrix APKs and complete raw JUnit inventory",
+          "number": 17,
+          "startedAt": "2026-12-05T02:14:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:30Z",
+          "conclusion": "success",
+          "name": "Validate membership cursor regression and client decoder evidence",
+          "number": 18,
+          "startedAt": "2026-12-05T02:14:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:31Z",
+          "conclusion": "success",
+          "name": "Validate independently retained Android execution and device observations",
+          "number": 19,
+          "startedAt": "2026-12-05T02:14:30Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:32Z",
+          "conclusion": "success",
+          "name": "Test bounded restoration faults and unchanged fixture records",
+          "number": 20,
+          "startedAt": "2026-12-05T02:14:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:33Z",
+          "conclusion": "success",
+          "name": "Validate guarded full-search preparation and accessible trip controls",
+          "number": 21,
+          "startedAt": "2026-12-05T02:14:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:34Z",
+          "conclusion": "success",
+          "name": "Validate retained physical search without provider access",
+          "number": 22,
+          "startedAt": "2026-12-05T02:14:33Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:34Z",
+          "conclusion": "success",
+          "name": "Validate driver account preparation evidence",
+          "number": 23,
+          "startedAt": "2026-12-05T02:14:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:35Z",
+          "conclusion": "success",
+          "name": "Validate dated full native replay recheck",
+          "number": 24,
+          "startedAt": "2026-12-05T02:14:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:50Z",
+          "conclusion": "success",
+          "name": "Validate neutral text contrast and native capture scope",
+          "number": 25,
+          "startedAt": "2026-12-05T02:14:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:04Z",
+          "conclusion": "success",
+          "name": "Test readable status feedback and error colours",
+          "number": 26,
+          "startedAt": "2026-12-05T02:14:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:12Z",
+          "conclusion": "success",
+          "name": "Test complete booking dates in enlarged native layouts",
+          "number": 27,
+          "startedAt": "2026-12-05T02:15:04Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:12Z",
+          "conclusion": "success",
+          "name": "Validate role-specific accent controls and phone evidence",
+          "number": 28,
+          "startedAt": "2026-12-05T02:15:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:13Z",
+          "conclusion": "success",
+          "name": "Test custom TLS certificate verification and retained scope",
+          "number": 29,
+          "startedAt": "2026-12-05T02:15:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:14Z",
+          "conclusion": "success",
+          "name": "Test premature response compression cleanup",
+          "number": 30,
+          "startedAt": "2026-12-05T02:15:13Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:16Z",
+          "conclusion": "success",
+          "name": "Validate native search departure controls and blocked phone evidence",
+          "number": 31,
+          "startedAt": "2026-12-05T02:15:14Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:17Z",
+          "conclusion": "success",
+          "name": "Validate physical calendar retry and latest native copy evidence",
+          "number": 32,
+          "startedAt": "2026-12-05T02:15:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:17Z",
+          "conclusion": "success",
+          "name": "Validate controlled chat phone records and evidence",
+          "number": 33,
+          "startedAt": "2026-12-05T02:15:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:18Z",
+          "conclusion": "success",
+          "name": "Validate chat account-switch checkpoints",
+          "number": 34,
+          "startedAt": "2026-12-05T02:15:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:25Z",
+          "conclusion": "success",
+          "name": "Test bound emulator transfer observations",
+          "number": 35,
+          "startedAt": "2026-12-05T02:15:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:26Z",
+          "conclusion": "success",
+          "name": "Validate complete native pass without release promotion",
+          "number": 36,
+          "startedAt": "2026-12-05T02:15:25Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:27Z",
+          "conclusion": "success",
+          "name": "Validate failed notification capture and unchanged quality gate",
+          "number": 37,
+          "startedAt": "2026-12-05T02:15:26Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:27Z",
+          "conclusion": "success",
+          "name": "Validate disposable Android isolation",
+          "number": 38,
+          "startedAt": "2026-12-05T02:15:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:29Z",
+          "conclusion": "success",
+          "name": "Validate disposable Android policies and native configuration",
+          "number": 39,
+          "startedAt": "2026-12-05T02:15:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:43Z",
+          "conclusion": "success",
+          "name": "Validate dual-transport network prerequisites",
+          "number": 40,
+          "startedAt": "2026-12-05T02:15:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:44Z",
+          "conclusion": "success",
+          "name": "Validate real-map UI isolation without provider calls",
+          "number": 41,
+          "startedAt": "2026-12-05T02:15:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:44Z",
+          "conclusion": "success",
+          "name": "Test private Android network validation history",
+          "number": 42,
+          "startedAt": "2026-12-05T02:15:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:45Z",
+          "conclusion": "success",
+          "name": "Validate initial network observation before test-only transport requests",
+          "number": 43,
+          "startedAt": "2026-12-05T02:15:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:45Z",
+          "conclusion": "success",
+          "name": "Post Set up native configuration tests",
+          "number": 85,
+          "startedAt": "2026-12-05T02:15:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:45Z",
+          "conclusion": "success",
+          "name": "Post Checkout",
+          "number": 86,
+          "startedAt": "2026-12-05T02:15:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:45Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 87,
+          "startedAt": "2026-12-05T02:15:45Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501865"
+    },
+    {
+      "completedAt": "2026-12-05T02:18:58Z",
+      "conclusion": "success",
+      "databaseId": 145503501871,
+      "name": "Android focused safety UI tests / Isolated session-restoration",
+      "startedAt": "2026-12-05T02:13:19Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:22Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:28Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:22Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:40Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:13:28Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:43Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:13:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:13:55Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:13:43Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:01Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:13:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:15:44Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:01Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:15Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:15:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:16Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:15Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:16Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:16Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:51Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:16Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:52Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:18:51Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:54Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:18:52Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:54Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:18:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:54Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:18:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:55Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:18:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:55Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:18:55Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501871"
+    },
+    {
+      "completedAt": "2026-12-05T02:20:43Z",
+      "conclusion": "success",
+      "databaseId": 145503501910,
+      "name": "Android focused safety UI tests / Isolated ride-observation",
+      "startedAt": "2026-12-05T02:13:52Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:13:57Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:13:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:07Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:13:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:20Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:14:07Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:29Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:14:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:39Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:14:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:14:50Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:14:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:20Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:14:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:50Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:16:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:50Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:16:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:50Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:16:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:50Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:16:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:35Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:16:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:36Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:20:35Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:39Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:20:36Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:39Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:39Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:20:39Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501910"
+    },
+    {
+      "completedAt": "2026-12-05T02:23:47Z",
+      "conclusion": "success",
+      "databaseId": 145503501950,
+      "name": "Android focused safety UI tests / Isolated emergency-identity",
+      "startedAt": "2026-12-05T02:17:10Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:17:12Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:17:11Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:18Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:17:12Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:27Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:17:18Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:29Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:17:27Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:44Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:17:29Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:17:54Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:17:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:00Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:17:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:31Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:20:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:31Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:20:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:31Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:20:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:20:31Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:20:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:44Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:20:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:44Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:23:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:45Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:23:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:45Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:23:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:45Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:23:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:46Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:23:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:46Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:23:46Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503501950"
+    },
+    {
+      "completedAt": "2026-12-05T02:23:53Z",
+      "conclusion": "success",
+      "databaseId": 145503502106,
+      "name": "Android focused safety UI tests / Isolated team-draft",
+      "startedAt": "2026-12-05T02:15:56Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:16:00Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:15:57Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:06Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v6",
+          "number": 2,
+          "startedAt": "2026-12-05T02:16:00Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:17Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-java@v5",
+          "number": 3,
+          "startedAt": "2026-12-05T02:16:06Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:24Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-node@v6",
+          "number": 4,
+          "startedAt": "2026-12-05T02:16:17Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:37Z",
+          "conclusion": "success",
+          "name": "Run npm ci",
+          "number": 5,
+          "startedAt": "2026-12-05T02:16:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:16:47Z",
+          "conclusion": "success",
+          "name": "Run android-actions/setup-android@v4",
+          "number": 6,
+          "startedAt": "2026-12-05T02:16:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:18:48Z",
+          "conclusion": "success",
+          "name": "Compile isolated app before starting the device",
+          "number": 7,
+          "startedAt": "2026-12-05T02:16:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:44Z",
+          "conclusion": "success",
+          "name": "Install the selected device image before reserving storage",
+          "number": 8,
+          "startedAt": "2026-12-05T02:18:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:44Z",
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged focused Android device",
+          "number": 9,
+          "startedAt": "2026-12-05T02:19:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:45Z",
+          "conclusion": "success",
+          "name": "Enable KVM group permissions",
+          "number": 10,
+          "startedAt": "2026-12-05T02:19:44Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:19:45Z",
+          "conclusion": "skipped",
+          "name": "Observe host DNS before disposable launch",
+          "number": 11,
+          "startedAt": "2026-12-05T02:19:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:47Z",
+          "conclusion": "success",
+          "name": "Run one isolated safety flow on its own phone",
+          "number": 12,
+          "startedAt": "2026-12-05T02:19:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:48Z",
+          "conclusion": "success",
+          "name": "Finish bounded read-only emulator host observation",
+          "number": 13,
+          "startedAt": "2026-12-05T02:23:47Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:50Z",
+          "conclusion": "success",
+          "name": "Retain focused outcomes and independent cleanup",
+          "number": 14,
+          "startedAt": "2026-12-05T02:23:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:50Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-node@v6",
+          "number": 26,
+          "startedAt": "2026-12-05T02:23:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:50Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-java@v5",
+          "number": 27,
+          "startedAt": "2026-12-05T02:23:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:50Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v6",
+          "number": 28,
+          "startedAt": "2026-12-05T02:23:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:50Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 29,
+          "startedAt": "2026-12-05T02:23:50Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503502106"
+    },
+    {
+      "completedAt": "2026-12-05T02:13:17Z",
+      "conclusion": "skipped",
+      "databaseId": 145503502804,
+      "name": "Android approved vehicle-map UI",
+      "startedAt": "2026-12-05T02:13:18Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503502804"
+    },
+    {
+      "completedAt": "2026-12-05T02:13:17Z",
+      "conclusion": "skipped",
+      "databaseId": 145503502964,
+      "name": "iOS native UI tests",
+      "startedAt": "2026-12-05T02:13:18Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503502964"
+    },
+    {
+      "completedAt": "2026-12-05T02:13:17Z",
+      "conclusion": "skipped",
+      "databaseId": 145503502971,
+      "name": "iOS native checks",
+      "startedAt": "2026-12-05T02:13:18Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503502971"
+    },
+    {
+      "completedAt": "2026-12-05T02:13:17Z",
+      "conclusion": "skipped",
+      "databaseId": 145503503030,
+      "name": "Android approved real-map UI integration",
+      "startedAt": "2026-12-05T02:13:18Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503503030"
+    },
+    {
+      "completedAt": "2026-12-05T02:13:17Z",
+      "conclusion": "skipped",
+      "databaseId": 145503503261,
+      "name": "Android approved parent search and booking",
+      "startedAt": "2026-12-05T02:13:18Z",
+      "status": "completed",
+      "steps": [],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145503503261"
+    },
+    {
+      "completedAt": "2026-12-05T02:23:57Z",
+      "conclusion": "success",
+      "databaseId": 145507085628,
+      "name": "Android focused safety UI tests / Isolated safety flows",
+      "startedAt": "2026-12-05T02:23:55Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-12-05T02:23:55Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-12-05T02:23:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:56Z",
+          "conclusion": "success",
+          "name": "Require every independent case and its cleanup to pass",
+          "number": 2,
+          "startedAt": "2026-12-05T02:23:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-12-05T02:23:56Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3,
+          "startedAt": "2026-12-05T02:23:56Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/MohamedRed/Sports-Green-Moove/actions/runs/47466197962/job/145507085628"
+    }
+  ],
+  "startedAt": "2026-12-05T02:13:17Z",
+  "status": "completed",
+  "updatedAt": "2026-12-05T02:42:12Z"
+}

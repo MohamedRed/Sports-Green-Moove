@@ -1,0 +1,221 @@
+{
+  "conclusion": "success",
+  "databaseId": 47453769735,
+  "headSha": "c589695d853c9a32f181d13fe5c9c8c305bcc78a",
+  "jobs": [
+    {
+      "conclusion": "success",
+      "databaseId": 145461920576,
+      "name": "Android native unit tests",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461920871,
+      "name": "Android native UI tests",
+      "status": "completed",
+      "steps": [
+        {
+          "conclusion": "success",
+          "name": "Set up job"
+        },
+        {
+          "conclusion": "success",
+          "name": "Checkout"
+        },
+        {
+          "conclusion": "success",
+          "name": "Set up JDK"
+        },
+        {
+          "conclusion": "success",
+          "name": "Set up Node for isolated app flows"
+        },
+        {
+          "conclusion": "success",
+          "name": "Install isolated test dependencies"
+        },
+        {
+          "conclusion": "success",
+          "name": "Set up Android SDK"
+        },
+        {
+          "conclusion": "success",
+          "name": "Compile app and tests before starting the disposable device"
+        },
+        {
+          "conclusion": "success",
+          "name": "Reserve disk space for the unchanged disposable Android device"
+        },
+        {
+          "conclusion": "success",
+          "name": "Select one validated full-matrix renderer"
+        },
+        {
+          "conclusion": "success",
+          "name": "Enable KVM group permissions"
+        },
+        {
+          "conclusion": "success",
+          "name": "Observe host DNS before disposable launch"
+        },
+        {
+          "conclusion": "success",
+          "name": "Run Android Compose UI tests"
+        },
+        {
+          "conclusion": "success",
+          "name": "Finish bounded read-only full-matrix host observation"
+        },
+        {
+          "conclusion": "success",
+          "name": "Upload Android instrumentation reports"
+        },
+        {
+          "conclusion": "success",
+          "name": "Post Set up Node for isolated app flows"
+        },
+        {
+          "conclusion": "success",
+          "name": "Post Set up JDK"
+        },
+        {
+          "conclusion": "success",
+          "name": "Post Checkout"
+        },
+        {
+          "conclusion": "success",
+          "name": "Complete job"
+        }
+      ]
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461920899,
+      "name": "Android focused safety UI tests / Isolated emergency-identity",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461920937,
+      "name": "Native UI flow coverage",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921126,
+      "name": "Android focused safety UI tests / Isolated team-draft",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921150,
+      "name": "Android focused safety UI tests / Isolated session-restoration",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921204,
+      "name": "Android focused safety UI tests / Isolated native-startup",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921234,
+      "name": "Android focused safety UI tests / Isolated team-conversation",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921256,
+      "name": "Android focused safety UI tests / Isolated team-access",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921258,
+      "name": "Android focused safety UI tests / Isolated team-read-components",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921265,
+      "name": "Android focused safety UI tests / Isolated chat-network-recovery",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921297,
+      "name": "Android focused safety UI tests / Isolated remote-ride-stop",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921323,
+      "name": "Android focused safety UI tests / Isolated session-disconnect",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145461921355,
+      "name": "Android focused safety UI tests / Isolated ride-observation",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "skipped",
+      "databaseId": 145461921916,
+      "name": "Android approved real-map UI integration",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "skipped",
+      "databaseId": 145461922064,
+      "name": "Android approved vehicle-map UI",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "skipped",
+      "databaseId": 145461922505,
+      "name": "iOS native checks",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "skipped",
+      "databaseId": 145461922746,
+      "name": "Android approved parent search and booking",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "skipped",
+      "databaseId": 145461923945,
+      "name": "iOS native UI tests",
+      "status": "completed",
+      "steps": []
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 145467322226,
+      "name": "Android focused safety UI tests / Isolated safety flows",
+      "status": "completed",
+      "steps": []
+    }
+  ],
+  "status": "completed"
+}

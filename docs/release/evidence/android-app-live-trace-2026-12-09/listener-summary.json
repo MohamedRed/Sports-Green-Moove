@@ -1,0 +1,16 @@
+{
+  "scope": "android-ride-observation-trace",
+  "observers": [
+    {
+      "observer": 1,
+      "lifetimeMs": 216852,
+      "connectionSamples": [
+        false
+      ],
+      "connectionErrors": 0,
+      "locationInvalidations": 0,
+      "locationInvalidationsWhileConnected": 0,
+      "completedRefreshes": 1
+    }
+  ]
+}

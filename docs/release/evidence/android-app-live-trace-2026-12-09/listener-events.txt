@@ -1,0 +1,6 @@
+row 12-09 00:46:14.110 I/SGM.RideObservation(11480): observer=1 sequence=1 elapsedMs=2 event=Opened
+row 12-09 00:46:14.144 I/SGM.RideObservation(11480): observer=1 sequence=2 elapsedMs=36 event=Connected connected=false
+row 12-09 00:46:14.237 I/SGM.RideObservation(11480): observer=1 sequence=3 elapsedMs=129 event=RideServer
+row 12-09 00:46:14.238 I/SGM.RideObservation(11480): observer=1 sequence=4 elapsedMs=130 event=FetchStarted
+row 12-09 00:46:14.374 I/SGM.RideObservation(11480): observer=1 sequence=5 elapsedMs=266 event=FetchCompleted
+row 12-09 00:49:50.960 I/SGM.RideObservation(11480): observer=1 sequence=6 elapsedMs=216852 event=Closed

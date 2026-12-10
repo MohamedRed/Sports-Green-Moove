@@ -1,0 +1,100 @@
+{
+  "scope": "isolated-android-ride-three-readbacks",
+  "invocationCounts": {
+    "startRide": 1,
+    "writeLocationBatch": 24,
+    "getActiveRide": 3
+  },
+  "samples": [
+    {
+      "scope": "isolated-driver-ride-readback",
+      "phase": "foreground-first",
+      "projectId": "demo-sgm-local-qa",
+      "measuredAt": "2026-12-05T11:35:58.273Z",
+      "approvedFixtureBooking": true,
+      "fixtureActiveRidePresent": false,
+      "fixtureVehicleSource": null,
+      "fixtureVehicleAtFirstPoint": false,
+      "fixtureVehicleAtSecondPoint": false,
+      "fixtureVehicleCaptureTime": null,
+      "fixtureVehicleUploadTime": null,
+      "selectedRide": {
+        "tripMatchedPreparedFixture": false,
+        "tripHadActiveRideBefore": false,
+        "sameDriver": true,
+        "tripLinkedToRide": true,
+        "bookingCount": 1,
+        "allBookingsApproved": true,
+        "liveMetaMatched": true,
+        "vehicleOwnerMatched": true,
+        "vehicleSource": "nativeFallback",
+        "vehicleAtFirstPoint": true,
+        "vehicleAtSecondPoint": false,
+        "vehicleCaptureTime": 1796470552819,
+        "vehicleUploadTime": 1796470553102
+      },
+      "protectedRootRecordCount": 164,
+      "protectedAccountCount": 5
+    },
+    {
+      "scope": "isolated-driver-ride-readback",
+      "phase": "foreground-moved",
+      "projectId": "demo-sgm-local-qa",
+      "measuredAt": "2026-12-05T11:36:43.229Z",
+      "approvedFixtureBooking": true,
+      "fixtureActiveRidePresent": false,
+      "fixtureVehicleSource": null,
+      "fixtureVehicleAtFirstPoint": false,
+      "fixtureVehicleAtSecondPoint": false,
+      "fixtureVehicleCaptureTime": null,
+      "fixtureVehicleUploadTime": null,
+      "selectedRide": {
+        "tripMatchedPreparedFixture": false,
+        "tripHadActiveRideBefore": false,
+        "sameDriver": true,
+        "tripLinkedToRide": true,
+        "bookingCount": 1,
+        "allBookingsApproved": true,
+        "liveMetaMatched": true,
+        "vehicleOwnerMatched": true,
+        "vehicleSource": "nativeFallback",
+        "vehicleAtFirstPoint": false,
+        "vehicleAtSecondPoint": true,
+        "vehicleCaptureTime": 1796470597315,
+        "vehicleUploadTime": 1796470597618
+      },
+      "protectedRootRecordCount": 164,
+      "protectedAccountCount": 5
+    },
+    {
+      "scope": "isolated-driver-ride-readback",
+      "phase": "final-read",
+      "projectId": "demo-sgm-local-qa",
+      "measuredAt": "2026-12-05T11:38:40.515Z",
+      "approvedFixtureBooking": true,
+      "fixtureActiveRidePresent": false,
+      "fixtureVehicleSource": null,
+      "fixtureVehicleAtFirstPoint": false,
+      "fixtureVehicleAtSecondPoint": false,
+      "fixtureVehicleCaptureTime": null,
+      "fixtureVehicleUploadTime": null,
+      "selectedRide": {
+        "tripMatchedPreparedFixture": false,
+        "tripHadActiveRideBefore": false,
+        "sameDriver": true,
+        "tripLinkedToRide": true,
+        "bookingCount": 1,
+        "allBookingsApproved": true,
+        "liveMetaMatched": true,
+        "vehicleOwnerMatched": true,
+        "vehicleSource": "nativeFallback",
+        "vehicleAtFirstPoint": false,
+        "vehicleAtSecondPoint": true,
+        "vehicleCaptureTime": 1796470717376,
+        "vehicleUploadTime": 1796470717673
+      },
+      "protectedRootRecordCount": 164,
+      "protectedAccountCount": 5
+    }
+  ]
+}

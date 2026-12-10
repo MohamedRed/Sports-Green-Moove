@@ -1,0 +1,37 @@
+{
+  "sameRide": true,
+  "simulatedLocations": true,
+  "productionWrites": false,
+  "checkpoints": [
+    {
+      "recordedAt": "2026-12-09T00:46:54.822Z",
+      "phase": "foreground-first",
+      "allOtherRootRecordsAndClaimsUnchanged": true,
+      "vehicle": {
+        "lat": 50.7167,
+        "lng": 4.6167,
+        "accuracyM": 1,
+        "captureClock": "serverElapsedRealtime",
+        "capturedAt": 1796777204755,
+        "deviceCapturedAt": 1796777203386,
+        "uploadedAt": 1796777205038,
+        "source": "nativeFallback"
+      }
+    },
+    {
+      "recordedAt": "2026-12-09T00:47:20.951Z",
+      "phase": "foreground-moved",
+      "allOtherRootRecordsAndClaimsUnchanged": true,
+      "vehicle": {
+        "lat": 50.7177,
+        "lng": 4.6177,
+        "accuracyM": 1,
+        "captureClock": "serverElapsedRealtime",
+        "capturedAt": 1796777234277,
+        "deviceCapturedAt": 1796777232906,
+        "uploadedAt": 1796777234568,
+        "source": "nativeFallback"
+      }
+    }
+  ]
+}

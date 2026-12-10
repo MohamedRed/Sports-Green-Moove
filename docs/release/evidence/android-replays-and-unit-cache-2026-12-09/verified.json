@@ -1,0 +1,269 @@
+{
+  "scope": "android-emulator-replays-and-native-unit-cache-verification",
+  "runs": [
+    {
+      "runId": 48203702480,
+      "sourceCommit": "b17a259126633bd964bd04645388fb8175172649",
+      "checkoutCommit": "46e59b172b90a4246a30f5d79c805ac38160c0aa",
+      "workflowConclusion": "failure",
+      "main": {
+        "jobId": 147962171136,
+        "archive": {
+          "artifactId": 16240259088,
+          "archiveSha256": "a5d4d84fd242f5435001f53e0d443bf8d6052282e2b248a440e5f48e5022551e",
+          "memberHashes": {
+            "outputs/store-review-screenshots/ordinary-results.json": "036a67cd7432d8fadee7b16fa3c2d76a703f3c2b85232e9edee14859b4a4116d",
+            "outputs/store-review-screenshots/ordinary-instrumentation.txt": "8d1b94f228d4de376bfb336641ec10d242a88cfee3c023ce79ca517336f1dbf0",
+            "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml": "9326888afbc9e3def1900a279e65d0752285cdb093844f0c7cbdd1aba13d79f6",
+            "outputs/store-review-screenshots/ordinary-clock-stream.json": "cab77444b94d59bc22a1483fcbcf30fdc20bde86be73ac19944863d5e5615bdb",
+            "outputs/store-review-screenshots/ordinary-clock-stream.log": "911c2f75eb38a4be1554a38e1356075f3712b5de88c5ae7efcdc6b1cb2624d43",
+            "outputs/store-review-screenshots/native-suite-status.json": "4f0522dbdf13e10918920a0897e5c328173ef29ba7898485f5700b0e0fd8402b",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/results.json": "370d4121717edf076c14cde656078bde9316317f2915b12064a2961518fe8fa8",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalAppFlowTest-LocalDriverFlowTest-LocalLandscapeLoginTest-LocalUiRegressionTest-SearchSessionFlowTest-SearchCriteriaFlowTest-instrumentation.txt": "9d1f5051f3441e5983414b78be8de1962b128e90e4b3ce62f0b4542f2c0416b1",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalBookingDecisionsFlowTest-instrumentation.txt": "e0ba3cf5370404c2bf2058f09a9212f558deab4a384e3f375d5276f5731c0741",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalBookingResponseLossTest#prepareUnconfirmedBooking-instrumentation.txt": "5b65cbe3866e472865842ab0e825173581a1ca64231f7cda81d80af8d940b0c7",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalBookingResponseLossTest#recoverUnconfirmedBooking-instrumentation.txt": "86b261faa9aac9d1c1435316eae9c465bf3b79baf2cd9e6610128a85c30e9b2d",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalChatFlowTest-instrumentation.txt": "b12c2743a8b98083bdd8ba41b54b92c854b1b7317e825fc472ac4e9072931401",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalBookingResponseLossUiTest-instrumentation.txt": "75401069bec48282eaa0863413af16849954a5798c0660b48f8a46dd1a3c4f7a",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalChatNetworkFlowTest-instrumentation.txt": "23e579141e5b28f0f0325f6a49a3330f54e8ba3c7f58446b06d6f4a131dd0bec",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt": "187efde7199461e632ad01d1ce7abeb282355d4713c9ef0f8f56b72e29a043dd",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt": "1bbd26a167430478403533a18690c804a5e370b8b197f40a38a50ecc7faaafc7",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalConversationDirectoryFlowTest-instrumentation.txt": "ee1050297dded7bdc3574410f118113d485f6623205a518f399224c07e28696b",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalChatResponseLossTest-instrumentation.txt": "cde73abe66f088a8da84fa38fd357854cc804485ce19aa02697929259009a6a1",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalEmergencyContactFlowTest-instrumentation.txt": "786072cabc7585dee2ebb8c8337c29ffc2e4dc261e9736a258350d7bed6cf734",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalGuardianVerificationFlowTest-instrumentation.txt": "e16d8857b3db9193abab8adb6e5233012ea86d5deb3d9a5715ad5f591528c627",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalMembershipFlowTest-instrumentation.txt": "760fd0ed8b4a623070c860428a85071c4ddcbae6b9991bc4a08821cc7a21779b",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalNotificationReadFlowTest#readSelectedNotificationAndSwitchAccounts-instrumentation.txt": "fa48cbe4a768d07cf01ad41ca11a7e2390a7f56ed7ca6342aa74320ab0650dc7",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalMultiSeatSdkTest-instrumentation.txt": "362285a33d819b457eaf4ba2199421d9d95436624685c63bf0bd93a6c4d2e815",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalRideFlowTest-instrumentation.txt": "2481ddbdcfae4dd62de4e7b6aaa2ab30d3ad38f115a5d9182a7c2443a2a07423",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalNotificationReadFlowTest#reopenReadNotificationAfterProcessDeath-instrumentation.txt": "404e1aabcaf571fab8af3550b53ec71e2f4286e974d8a81f99984b98f12859b3",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTeamEnrollmentFlowTest-instrumentation.txt": "f67c76f397b5a075386c7f19b0609b6135546bbdc4ffe00cc40189e884aeef9d",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalThemeRestartTest-instrumentation.txt": "da43a7fd120820f90dcbf041662813ebbe18c6f3fb1f7ae86e51942e22bae50b",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripCancellationFlowTest-instrumentation.txt": "14588a7f9c9044e8900fdb04b6b75cb7131ccc294f512b10f385582c024eba07",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripChangeFlowTest-instrumentation.txt": "3726e10f884f63d57eec94b9d21e6ea6ac1073cebd5ad76ea22ce5ad6665a395",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripChangeInputsFlowTest-instrumentation.txt": "56f2697171ca22a491b2dc7fb5150570d00e0f08de94ed5fc9a003d1307e08d2",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripChangeScheduleFlowTest-instrumentation.txt": "01f75027fca775bd7a6c82a6e14d34850049e51d3322b6d76471a1b41f66d875",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripConsentRecoveryTest#prepareRecoveryStates-instrumentation.txt": "8a5cccd2f6abffa606644455fe2b0a982f683e290c06385c22cc0570a949967f",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripConsentRecoveryTest#reopenRecoveryStates-instrumentation.txt": "0315f45c25425b58af78347bb6e106fd279b7d967d93ffcf1f39c38621d72ace",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripConsentRestartTest#prepareConfirmedConsent-instrumentation.txt": "0b930e9759ac8770049788826360e88d4b4bbd5b252564bb14e1ae16684394bf",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripConsentRestartTest#reopenConfirmedConsent-instrumentation.txt": "4e4add5d99fb98e30749972a2eaf45d18d0c11d56d5c0d0ae135a7821b764595",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripDraftRestartTest#prepareUnfinishedTripDraft-instrumentation.txt": "0ff82c7e7bfbeb4d9e17353b6a6f6f98884f5e9fc540f11777dff821ce883500",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripDraftRestartTest#recoverUnfinishedTripDraftInNewProcess-instrumentation.txt": "c8471f5ac13b11a35d814e64fb3f149234954de857915fca6d437879c0be7eae",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripScheduleDraftRestartTest#prepareScheduleDraft-instrumentation.txt": "a9adb4850261e3c19ad991028003b19213163353943270379d1185b05ccad0dd",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/LocalTripScheduleDraftRestartTest#recoverScheduleDraftInNewProcess-instrumentation.txt": "e251f5e8b13ecedb0c2cc64b03e69119a6b6f531306a9a03bfa1f6c100e19a26",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-booking-response-loss.json": "268fb65d5ea2bb8443c2f88f22b6f3c7836cac9ea84f6c48c03afa9fad36c9bc",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-booking-ui-response-loss.json": "af0c724eac5316f86d9ca7e2edf64d3bcf9f6c5bff8503a7a33517b1764f9a5f",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-confirmed-restart.json": "3f12f27a492bfce6c5d8673e5baa7a512ab82d17b6d22a4999e881939b914e70",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-emergency-contact.json": "78d9915a6c3a30e768f3bcc51f919b299b07f239babccf0b06ba4f52fcd4cca7",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-guardian-parent-verification.json": "79f9d8e979bb1fc39a9f388a8ff095ec11af9c9c5d0b12b33c57b57f2c88f5ea",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-network-recovery.json": "f4ab40f81ce9ce3cb8120dfe9501293fb69cc6ea32feb4f8aa2080c7706080ac",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-notification-read-restart.json": "6f137e9abc4cada4674831ee623092b03bb2b7e5fe3875a41a72b6136b11b825",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-response-loss.json": "5467aa5cf324ce7c791130148adde5d5eabeb7cf216851b94a8b479b50c59aca",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-ride-emergency.json": "7d4f68e25ff8dfc8e09b57698a4dc589ac1fc697eb485e49582caf36f0d1de7a",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-team-enrollment.json": "369090bcef8ded2c13cbfdd63ce87449138f0b62f3d4109f8276e65fe4ca61e6",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-change-inputs.json": "d1965155a86440dae7f59ed5d07f0ab4e32658b8b98fed9c3c78edbc9c68ac73",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-change-parent-confirmation.json": "52dff306e07d0e9214b4370e7f6d0bce0d1038822adc4a1e8da8f68ae0f9b189",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-change-schedule.json": "f2f232840ac1ad340ec02ecb50b230739287102622bb62b56256023b05fb1fcd",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-consent-recovery.json": "e09dc79f8c2341eb8cb797065ee168ad1b9e595b4d831f9fc36ecd879802db80",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-consent-restart.json": "2ac06b06427d3cdbd6b13c832c90d65d53d2923882d061bdaf196a579ced28bf",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-draft-restart.json": "ac25c8030e9360dda9d20cd2265d4b5d24d195e8fec31077b5652732124d1003",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/adb-pull-trip-schedule-draft-restart.json": "a334fa9ffa5355d400a9e6952849b6248c3dbff578628358a1a2d3359b8a78ac",
+            "outputs/local-ui-evidence/8c079d623752672a59a7b28ba61feaa3/local-chat-network-ui.json": "b2e55a8691e18f37d7c082e8c1bb2fe66b9390e38a010375cd2ea5fb827114bd",
+            "outputs/store-review-screenshots/disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+            "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json": "1c8c621aca502b8641ee13508a5c7b91b36c6994b47d9ab0254dbac4a696a98b"
+          }
+        },
+        "ordinary": {
+          "cases": 354,
+          "passed": 299,
+          "skipped": 55,
+          "failed": 0,
+          "clockRows": 708
+        },
+        "replay": {
+          "groups": 37,
+          "cases": 40,
+          "passingTranscripts": 32,
+          "verifiedPrimaryCopies": 17
+        },
+        "chat": {
+          "phases": [
+            "before",
+            "cellular-ready",
+            "offline",
+            "restored"
+          ],
+          "draftRetained": true,
+          "duplicateMessages": 0
+        },
+        "deviceRestorationVerified": true,
+        "emulatorExitObserved": true
+      },
+      "focused": {
+        "passed": 10,
+        "total": 11,
+        "chat": {
+          "jobId": 147962171673,
+          "archive": {
+            "artifactId": 16237857649,
+            "archiveSha256": "89ab560cbbbbe0e5e4f4eee6a07478d6870b90f64febdf66c1b2f74974443a5d",
+            "memberHashes": {
+              "focused-safety-ui/chat-network-recovery/network-readiness/outcome.json": "e2aed0411a0f71fe32ab3c5dd22df685b107eb7a8c7ce98b6ed7b6d1aee3e64f"
+            }
+          },
+          "failedPhase": "wifi-prerequisite-before-app-install",
+          "elapsedMs": 179999,
+          "sampleCount": 59
+        }
+      },
+      "unit": {
+        "jobId": 147962170756,
+        "phase": "gradle-dependency-resolution",
+        "mavenCentralStatus": 429,
+        "testsExecuted": false,
+        "logSha256": "6b06001636d347a3d5da1eb0d2afd987ac441e66ed08fb23922b8da198d3b8f1"
+      }
+    },
+    {
+      "runId": 48207046476,
+      "sourceCommit": "97bbf6b1409155c79192ef6daf1c5d3b34a36399",
+      "checkoutCommit": "520522c8a8f4fe090d62e2b9dcf55ed00e9b2915",
+      "workflowConclusion": "failure",
+      "main": {
+        "jobId": 147973460992,
+        "archive": {
+          "artifactId": 16240962742,
+          "archiveSha256": "27361e4aecc1fd8040c398ab6bfeab21b8f867bd8b79ebe281370058c17ba139",
+          "memberHashes": {
+            "outputs/store-review-screenshots/ordinary-results.json": "d07858506f47442059fdb53f7c3c35ec70f48bb7ea22ba4a998de6ee47bc432c",
+            "outputs/store-review-screenshots/ordinary-instrumentation.txt": "84ab11a771e419485365418aa50b08aa20e5e82065d2b3becd521119e0f4ace1",
+            "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml": "9326888afbc9e3def1900a279e65d0752285cdb093844f0c7cbdd1aba13d79f6",
+            "outputs/store-review-screenshots/ordinary-clock-stream.json": "a80355f969459424c9440a354be6b87d4bdd14659d701fffa9bac14be33194b4",
+            "outputs/store-review-screenshots/ordinary-clock-stream.log": "ae6ced8d6d74f27435a6700b0dc3d7038e220beff7edc4a8c6d95ee38ed597b0",
+            "outputs/store-review-screenshots/native-suite-status.json": "4f0522dbdf13e10918920a0897e5c328173ef29ba7898485f5700b0e0fd8402b",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/results.json": "7278901affa5b2d8b17f3a54cd25fbe3f9618a198bf2ae07778cd44e811d59b3",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalAppFlowTest-LocalDriverFlowTest-LocalLandscapeLoginTest-LocalUiRegressionTest-SearchSessionFlowTest-SearchCriteriaFlowTest-instrumentation.txt": "52a1f532615157aecc6645613e7c461e4488f6141248265a463e0a27664af077",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalBookingDecisionsFlowTest-instrumentation.txt": "562fc53a3eec80c503e3e0fa209511c7daab6415cbd469aa496489930b0a576e",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalBookingResponseLossTest#prepareUnconfirmedBooking-instrumentation.txt": "0500c4ae5e7e2d29549238e8eccd5557e5c9f0a2c5670ac5c406413d2c527922",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalBookingResponseLossTest#recoverUnconfirmedBooking-instrumentation.txt": "48df946df22521970f0307570c93c172ecb43eb9dbc0fba1241705bdbe442ac8",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalBookingResponseLossUiTest-instrumentation.txt": "1609e1c1f606be17f577679c5a4ac60794b94b2f3849d433cfc4b226066ce1af",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalChatFlowTest-instrumentation.txt": "7f58c22ce702831ca8d4d7fb51358a6e01887f31dd8edbaa85136a72b61fc70d",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalChatNetworkFlowTest-instrumentation.txt": "22a38fa5b8994fe84268ae687ba9c99898d0f2b0f6ff5a03e8127932c6bec759",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt": "aef22f80817ac086be32ea06ccb16fcd3f7d911f2797f2c40b64cfe2d8b4d217",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt": "28e8e9ba7bb37055d1ec12d70ea14e1cf863d8367c98c1e49935f07c9ef4d0fb",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalChatResponseLossTest-instrumentation.txt": "37516c357c051db5e1e2cfe0a0312d25c96f1bc9e298022cd2d662bd860e10db",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalConversationDirectoryFlowTest-instrumentation.txt": "6d8f1f6d5d2a04c99f0723348e55c193c1b5320f234d8e04d6d73c032f5beeef",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalEmergencyContactFlowTest-instrumentation.txt": "aa7a0a61ece5b8af80d6ab1ec349a454481fc4929409b0311b9c79d30330a500",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalGuardianVerificationFlowTest-instrumentation.txt": "ab67c7b59988fa8b3ef678685334451038b1d42eb894d4b20d5f28a5c3c645fb",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalMembershipFlowTest-instrumentation.txt": "0fb080a754b2619b0ef48d2ceb109baae1e8289937c2c404df4056d910e7001e",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalMultiSeatSdkTest-instrumentation.txt": "2fd360dccfe61efc328b2cce68a2d5b1254a537185b2ad80d497b967c8f879ff",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalNotificationReadFlowTest#readSelectedNotificationAndSwitchAccounts-instrumentation.txt": "2dee105c87e5252f1153363534fdb2ac50ee279f03140412a6d3d337b370c461",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalNotificationReadFlowTest#reopenReadNotificationAfterProcessDeath-instrumentation.txt": "5f8b658748699f69fa43660478ed92759dad2bdde51a4cdf3b7f3593d9ff757e",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalRideFlowTest-instrumentation.txt": "9928ffd4ffd5091b23e534979fdaf4d018517452ef84af156a41fed3a67c3d9d",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTeamEnrollmentFlowTest-instrumentation.txt": "85aa1866928a693f3f3e0e4465cb646bc266af5b2995e9a281a59b5aec247a53",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalThemeRestartTest-instrumentation.txt": "8e115888eb7d5640b5bc30bb4feb97c05dd6e633c705156100658782eaa90a1b",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripCancellationFlowTest-instrumentation.txt": "a75e7c199e8b8f4420cca2fe1b99b9b339b4fb090e47b2b0c8d125a9c372f5ba",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripChangeFlowTest-instrumentation.txt": "d569adda58bc0547ebd7f0a1de5cbb2f43f3ad88100b2fc462a2937cb8833280",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripChangeInputsFlowTest-instrumentation.txt": "e06086a220a0562e58d85e503f0b7fcaa3dd9f33fa2c98d0f497b5314115ed2b",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripChangeScheduleFlowTest-instrumentation.txt": "10d9de0727efdeece8b10e0d7eb91482515ad4916b90255eac4c7740a4373af1",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripConsentRecoveryTest#prepareRecoveryStates-instrumentation.txt": "fc3f3875c58cb88cc1cacda08e379340b5db4c8b3c10035a8db3bb9c88084223",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripConsentRecoveryTest#reopenRecoveryStates-instrumentation.txt": "b534913f70132f66e49086e29fa094054b5ec177485ed5e0fdcfda4e7a03f7fc",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripConsentRestartTest#prepareConfirmedConsent-instrumentation.txt": "e31204f6a4b553f32cddf8080d5d325acce2347bdfbbba8f3f3548b34c34ef8f",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripConsentRestartTest#reopenConfirmedConsent-instrumentation.txt": "867b7a9d4aabdccbfdf6a60907dfac5a8eb0d5ee74b71613fde90f3a25c491c8",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripDraftRestartTest#prepareUnfinishedTripDraft-instrumentation.txt": "f3b73fd867deab8748cb6dde7625a8e9c964a2e1c7ef7769fc421b9cca390329",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripDraftRestartTest#recoverUnfinishedTripDraftInNewProcess-instrumentation.txt": "8ebaf878b76992790ff59361473dbef932b41015ce4383832f34e6cee01ca07c",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripScheduleDraftRestartTest#prepareScheduleDraft-instrumentation.txt": "b65fdb23c49c115a8e65d02baa441d72c56c27686ea482f3d2c40554dc1a4f5c",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/LocalTripScheduleDraftRestartTest#recoverScheduleDraftInNewProcess-instrumentation.txt": "3ce384ec0028558bafe4d9ff9fe00e552573496a684f1e3de7cb7cb8d5b89d72",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-booking-response-loss.json": "83557f9666405025bf74ca424c851ebbe9e4a7d9e05d36c16c7604cfd3966e99",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-booking-ui-response-loss.json": "535e9dc18413f5135adf35e03ae6d9065fe7ec4fcdbf84406b42accad49e0ebd",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-confirmed-restart.json": "1450a1b78aebcdb3ba31f7a12fa8477ddc12614ac0099b1ef9eae83f740b8c7a",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-emergency-contact.json": "13d3935129470193d526a5226184fa3ccf9e8ddd2979f38006cfce623af4692a",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-guardian-parent-verification.json": "92a172230e96451b49ca370cb1568906747ddc4a429f047f3048742b940ac326",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-network-recovery.json": "bb76209b7fa13fcc8e1a27116eb800f98686866a62efbea2804d3527258042f8",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-notification-read-restart.json": "275186ee871327e680a34a3e05e9016e8ce075bd9994b9a7f1fd72959c3805e8",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-response-loss.json": "3de592871e6c2b26609e1c74802c9e7f58a55d75d0b27308a789a076f520117b",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-ride-emergency.json": "45a195f83e54a79bb51fe318ad9b93b64cf17668ee5b2e870ffa9f32a20c6a19",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-team-enrollment.json": "6ce63e2f80a152c023ef4ab5451aa70b0c76412858a5fea7b874d7c3ef140ee1",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-change-inputs.json": "73108400609601fb73594083bbb9b71f9570f9f6e75907ee299434b30b594ea8",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-change-parent-confirmation.json": "cab50ce43df395692705b80292cbe94b81418f60353bbf411eb3a94bee55d042",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-change-schedule.json": "bda785ae3a0a982f7f0dacbab4d3aacf46d07f0ce3574bad678c58b64010c76b",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-consent-recovery.json": "783f449a7a4e2f223c1431b74767b51da8e084cf0ff2311260c6f23ff9f60d6c",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-consent-restart.json": "6514bacb2820495e4ad53d3188d980a68ee109952aca7a01eb443f1fd0e0d720",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-draft-restart.json": "c1ffda83326acca3bccb6e1e38e78d69dabe91265dd1b31dd71957e59e533016",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/adb-pull-trip-schedule-draft-restart.json": "1e10e8ca38d1987adbc718d7fd0afc9976158ab3fa8c5bebe9c75b3b8455646f",
+            "outputs/local-ui-evidence/b0802c4a3ad7ee1dc88d2bea5404b95a/local-chat-network-ui.json": "8217725dabe4bf9cd321eb06e793276fbfceeb57f73c8da0fc9278e4a2cb7ee6",
+            "outputs/store-review-screenshots/disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+            "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json": "5086e75e65e96b85d75350cc20f3b12fe62730de7e18a429fa971eea354726d5"
+          }
+        },
+        "ordinary": {
+          "cases": 354,
+          "passed": 299,
+          "skipped": 55,
+          "failed": 0,
+          "clockRows": 708
+        },
+        "replay": {
+          "groups": 37,
+          "cases": 40,
+          "passingTranscripts": 32,
+          "verifiedPrimaryCopies": 17
+        },
+        "chat": {
+          "phases": [
+            "before",
+            "cellular-ready",
+            "offline",
+            "restored"
+          ],
+          "draftRetained": true,
+          "duplicateMessages": 0
+        },
+        "deviceRestorationVerified": true,
+        "emulatorExitObserved": true
+      },
+      "focused": {
+        "passed": 10,
+        "total": 11,
+        "chat": {
+          "jobId": 147973461836,
+          "archive": {
+            "artifactId": 16237944875,
+            "archiveSha256": "f73bffdff7f9c7b03d78edfad4d8f7420c28aaabe0eb2f7f535e7af8b6af0386",
+            "memberHashes": {
+              "focused-safety-ui/chat-network-recovery/network-readiness/outcome.json": "dab0a2f32842b2c49c10af5eca9f5bfe213b8f3c9f8acc771ca1e4369b80e269",
+              "local-ui-evidence/0695dd24eb208654cd15940fb34073d5/local-chat-network-ui.json": "744644d8befcd663e4042b740cce696ced27ca49febcfa0ccbeff2bb8e0c6d1e",
+              "local-ui-evidence/0695dd24eb208654cd15940fb34073d5/LocalChatNetworkFlowTest-instrumentation.txt": "75e65047c822ada9407a10812dbdf5e4a7a72aa3c5db7cdaf7d014a54e3807cd"
+            }
+          },
+          "failedPhase": "network-preparation",
+          "timeoutMs": 30000,
+          "wifiValidated": true,
+          "backendReachable": true,
+          "defaultDataSubscription": false,
+          "cellularAvailableCallbacks": 0,
+          "requestsReleased": true
+        }
+      },
+      "unit": {
+        "jobId": 147973460593,
+        "phase": "gradle-dependency-resolution",
+        "mavenCentralStatus": 429,
+        "testsExecuted": false,
+        "logSha256": "3ab2869db886865437dd8918f190a0948a1a47527535728373a0e3e646915231"
+      }
+    }
+  ],
+  "unitRecovery": {
+    "runId": 48211602476,
+    "jobId": 147988942423,
+    "sourceCommit": "abead444cc885ee58b5c115db5394257c14f6eac",
+    "checkoutCommit": "57d57020debafd87403ef112cafbd5a236561ae3",
+    "dependencyCacheRestored": true,
+    "taskExecuted": true,
+    "conclusion": "success",
+    "logSha256": "3f6edb44ef4258fc24a84a00cf94ad0f5dfb9369df6a795749db761bded63d60"
+  },
+  "physicalTrackingAccepted": false,
+  "releaseAccepted": false
+}

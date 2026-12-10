@@ -1,0 +1,61 @@
+{
+  "scope": "android-emulator-copy-guest-identity-comparison",
+  "github": {
+    "runId": 48200027809,
+    "jobId": 147949678805,
+    "sourceSha": "cea2b8f880cc19c56c251978f538461dbd41cb1f",
+    "artifactId": 16238056758,
+    "archiveSha256": "7ef0d3d923f37b41c016095852358d66c8e9a272b4ada7a70ca44577ce8dad81"
+  },
+  "workflowConclusion": "failure",
+  "ordinary": {
+    "passed": 299,
+    "skipped": 55,
+    "failed": 0
+  },
+  "focusedJobsPassed": 11,
+  "schedulePrimaryAndBackendVerificationPassed": true,
+  "chatRestartInstrumentationCasesPassed": 2,
+  "primaryCopy": {
+    "phase": "confirmed-restart",
+    "recordedAt": "2026-12-09T01:35:58.022Z",
+    "exitCode": 1,
+    "offlineChecks": [
+      "directory-stat",
+      "shell-listing",
+      "sync-listing"
+    ]
+  },
+  "cleanupCopy": {
+    "exitCode": 0,
+    "filesCopied": 131
+  },
+  "adb": {
+    "sameHostDaemonAndListener": true,
+    "hostPeerReplaced": true,
+    "hostEvent": "connection-terminated-read-failed",
+    "sameGuestBootObserved": true,
+    "sameGuestAdbdBirthObserved": true,
+    "guestEvent": "transport-write-failed",
+    "guestMillisecondsToReplacementReadThread": 502,
+    "continuityProven": false,
+    "rootCauseConfirmed": false
+  },
+  "replayCompleted": false,
+  "deviceRestorationVerified": true,
+  "emulatorExitObserved": true,
+  "membersSha256": {
+    "ordinary-results.json": "52e8e61e22328d6ced29ccaa209e4232720ad0e22484e0b798a077e577ee0692",
+    "native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+    "adb-pull-trip-change-schedule.json": "f1cd97780208e4d416a93db6da75b7821976af14d7a8b6281f02de085d615a89",
+    "trip-change-schedule-ui-stage.json": "97df8e52300bddf72bc35d5d1907ff976f9640ac15a4c64b14a8dcff323a9a05",
+    "LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt": "61d713b3e4113549094b82a4e23daac4a3e36794a007601da61ca1497da6b269",
+    "LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt": "122c31883f90b16da024e6c7fab9d480a67be251e55dcccb38b23c04aa7bb21b",
+    "adb-pull-confirmed-restart.json": "d2112ddbc9d064d4dd0454735d626441f9dcbb9d8023ff607a519298f897881a",
+    "adb-pull-failure-cleanup.json": "9681caab5b5c2f1fd1d962b4d03da2a08d4fc4d4e3bbc57f8b7455b2beeddb02",
+    "adb-sync-confirmed-restart-diagnostics.json": "db5be935b3594b9a1f66a0cd3b57c358a40e8eaf9d403cc6f23fa143e77082bf",
+    "adb-guest-recovery-confirmed-restart.json": "ac88c095795377d94156b522e7b780257a9b16d686fc2acdbfd80f276456f663",
+    "disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+    "full-matrix/host-shutdown/complete.json": "0fa4238ee08f9b7027fc4fbda5763c24d2c5e2afebbc1b5d964d6ec4697e51b0"
+  }
+}
