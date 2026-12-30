@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-04",
+  "originalSource": "6dcc4b92969ae5d4eab9e0e8f2e54c86b1027c0d",
+  "runId": 45065478296,
+  "jobId": 137340540974,
+  "artifactId": 14772970327,
+  "ordinaryObservation": {
+    "scope": "partial-ordinary-transcript-observation-not-complete-test-or-cause-proof",
+    "announcedCases": 354,
+    "startedCases": 291,
+    "endedCases": 290,
+    "endedWithZero": 237,
+    "skipped": 53,
+    "endedWithFailure": 0,
+    "lastObserved": {
+      "className": "be.sportgreenmoove.app.ui.SportsGreenMooveActionFlowTest",
+      "name": "paymentActionDispatchesSelectedBooking",
+      "current": 291,
+      "status": "started"
+    },
+    "completeRunnerResultObserved": false,
+    "lastCaseHangProven": false,
+    "flowAccepted": false
+  },
+  "fullMatrixPassed": false,
+  "rootCauseConfirmed": false,
+  "physicalDeviceAccepted": false,
+  "releaseAccepted": false
+}

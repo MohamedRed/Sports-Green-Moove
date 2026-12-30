@@ -1,0 +1,25 @@
+{
+  "scope": "isolated-authenticated-ride-http-response",
+  "projectId": "demo-sgm-local-qa",
+  "checks": {
+    "driverInitiallyHasNoVehiclePoint": true,
+    "firstDriverPointStale": true,
+    "secondDriverPointFresh": true,
+    "newerCaptureTime": true,
+    "explicitRideAndDriverMatched": true,
+    "parentReadsSameFreshPoint": true,
+    "unrelatedAccountDenied": true
+  },
+  "firstRespondedAgeMs": 125749,
+  "secondRespondedDriverAgeMs": 1034,
+  "secondRespondedParentAgeMs": 1655,
+  "sourceFiles": {
+    "functions/src/callables/rides.ts": "a6b2584e4538059b52b8a202a8c240a6c9180d00334cd2c953f9ccf07b20671a",
+    "functions/src/callables/locations.ts": "55088411cae3af08f2723fb55433d7c861b685bfffd172c47dda13065a0e4e48",
+    "functions/src/lib/activeRideLookup.ts": "95d00e584373f011bebf1641871ed143de76ed056716e80eb6a64d08de5ea075",
+    "functions/src/lib/clientTrips.ts": "d31a5a78220bcc7aecac4e667341d3755ba334418cd1232a0b8885f5d1a08ccd",
+    "functions/src/domain/vehicleMapPoint.ts": "3978d10b21b8956a5fb7d104b3771d8b83a45448f8651861b69c89ea64bbaff5",
+    "functions/src/lib/liveTrips.ts": "3c34120f897ddb06b6e03df6db3bc1be9231bdc781714a0c7d916ffb5d86552a"
+  },
+  "adminClientsClosed": true
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "hosted-generated-files-control-and-transport-failure",
+  "configuration": {
+    "versions": {
+      "emulator": "37.3.10",
+      "platform-tools": "37.0.3"
+    },
+    "platformTools": {
+      "version": "37.0.3",
+      "adbSha256": "7c8042370cb04ad0f6ead179174d8cc52f119ffbcafdefe6db9a4db49b731f95"
+    },
+    "renderer": "software",
+    "profile": "pixel_6",
+    "apiLevel": 35
+  },
+  "failed": {
+    "sourceCommit": "aa1a29353f48ccc0a99bd223050479839c4ae8e6",
+    "runId": 47569799265,
+    "archive": {
+      "id": 15954080275,
+      "size_in_bytes": 13454,
+      "digest": "sha256:4589f80d5f109595c580d78c2eb79ac06c8271dd7162a4dc0d5338599417019b"
+    },
+    "resultSha256": "caa49fd4e350d6e21391df01ecd9a5892ec2bce06b02f4ae8a0c5add2a5243dc",
+    "environmentSha256": "3d12cbf696e5e4367f47f4bbd2d9c84279b32115dbe4ab1b86b606aa43a4ff9f",
+    "plannedTransfers": 32,
+    "attemptedTransfers": 24,
+    "verifiedTransfers": 23,
+    "productAppInstalled": false,
+    "accountsUsed": false,
+    "cleanupVerified": true,
+    "firstFailure": {
+      "attempt": 24,
+      "status": 1,
+      "sameHostAdbDaemonAndListener": true,
+      "sameEmulatorHostProcessAndListeners": true,
+      "emulatorPeerPresentBefore": true,
+      "emulatorPeerPresentAfter": false,
+      "additionalHostReadFailures": 1,
+      "guestPidMatchedTransportEvents": true,
+      "guestIdentityAfterObserved": false,
+      "guestEvents": [
+        "transport-write-failed",
+        "offline",
+        "transport-destroyed",
+        "read-failed-reported-success",
+        "read-thread-started",
+        "write-thread-started",
+        "already-offline"
+      ]
+    }
+  },
+  "passed": {
+    "sourceCommit": "03af5f91f7731e8a48e80681881038cdd351ab87",
+    "runId": 47569271356,
+    "archive": {
+      "id": 15952708935,
+      "size_in_bytes": 16109,
+      "digest": "sha256:9c4f60ecbccfca136b4652b0325dd96bdf76ca228d8a99f5e5ed5a07ff2c47c1"
+    },
+    "resultSha256": "eee0da1d81a6bcc91272d6cf1052e47d7d02a851323bbc8834bcc6d49f0bc46b",
+    "environmentSha256": "3d12cbf696e5e4367f47f4bbd2d9c84279b32115dbe4ab1b86b606aa43a4ff9f",
+    "plannedTransfers": 32,
+    "attemptedTransfers": 32,
+    "verifiedTransfers": 32,
+    "productAppInstalled": false,
+    "accountsUsed": false,
+    "cleanupVerified": true
+  }
+}

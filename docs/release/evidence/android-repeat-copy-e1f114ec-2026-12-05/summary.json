@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-05",
+  "main": {
+    "sourceCommit": "e1f114ec5e1dc521168ce018304c7a1077eadbf4",
+    "runId": 47460287991,
+    "jobId": 145483877701,
+    "artifactId": 15907679905,
+    "archiveSha256": "3f26d460a99458f275ff24118415feb41d3b076e79bd3796f14337e1b05164e6",
+    "conclusion": "failure",
+    "ordinaryCases": 354,
+    "ordinaryPassed": 299,
+    "ordinarySkipped": 55,
+    "ordinaryFailed": 0,
+    "ordinaryElapsedMs": 1050619,
+    "failedPrimaryPhase": "trip-change-inputs",
+    "offlineDiagnostics": [
+      "directory-stat",
+      "shell-listing",
+      "sync-listing"
+    ],
+    "cleanupFilesCopied": 100,
+    "hostAdbProcessSampleMatched": true,
+    "devicePolicyRestored": true,
+    "hostEmulatorExitObserved": true,
+    "memberSha256": {
+      "outputs/store-review-screenshots/ordinary-results.json": "26e984db90f8df0f28c9e78b5e30f87d2de63c639735e2f5700ebd14966d41c3",
+      "outputs/store-review-screenshots/ordinary-process.json": "d315d992b4a040c799ad14fc5a831f6c22db6cdae09b1b0a1657e9f905c4e4ba",
+      "outputs/store-review-screenshots/native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+      "outputs/local-ui-evidence/1f8ce70c9e04d45d1575db8fe9f38552/adb-pull-trip-change-inputs.json": "6b2e9e228c8fd51a3979cc8c238ad1dabbade10fbb7c18d40d9233e712d78f7d",
+      "outputs/local-ui-evidence/1f8ce70c9e04d45d1575db8fe9f38552/adb-pull-failure-cleanup.json": "ed4b46f969fa3c73b9908222354068aa0e5473b7b134c56a1ada6a5715528d00",
+      "outputs/local-ui-evidence/1f8ce70c9e04d45d1575db8fe9f38552/adb-sync-trip-change-inputs-diagnostics.json": "be97fc6fcb99ba3ad789b3c678f25cb8d5a657d40fe0d7973bcd0ee3b55d5284",
+      "outputs/store-review-screenshots/disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+      "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json": "deca05fde9a56e8cbfcf4876f1bbedee7a065a7dff800e7a9a8f972e59c4903e"
+    }
+  },
+  "maven429": {
+    "sameRunId": 47460287991,
+    "jobId": 145483877929,
+    "httpStatus": 429,
+    "failedStep": "Compile isolated app before starting the device",
+    "deviceTestStarted": false
+  },
+  "focusedChat": {
+    "sourceCommit": "f751d44f0d2f7bc09de957f93b3e80a91a742ad3",
+    "runId": 47463472623,
+    "jobId": 145494410120,
+    "artifactId": 15908718558,
+    "archiveSha256": "b11df8b02b256edb36a75f68667dc379e52638ffe2fa3b5b5dce17f870705188",
+    "conclusion": "failure",
+    "line": 83,
+    "deadlineMs": 30000,
+    "wifiReady": true,
+    "backendReachable": true,
+    "cellularRequestRegistered": true,
+    "hasDefaultDataSubscription": false,
+    "cellularAvailableCallbacks": 0,
+    "devicePolicyRestored": true,
+    "hostEmulatorExitObserved": true,
+    "memberSha256": {
+      "focused-safety-ui/chat-network-recovery/network-readiness/outcome.json": "d905fc47a6c59c3275773f693aecd373e8478d800d7275a4c7b09b2c4b22bc2e",
+      "local-ui-evidence/51ab2888fd496b52a8c21be65db688d1/local-chat-network-ui.json": "9b28b092e9d8474ad8b6f2bf669083cedee830ab20ab62a2c033dd72bbd4edca",
+      "focused-safety-ui/chat-network-recovery/disposable-device-restore.json": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37",
+      "focused-safety-ui/chat-network-recovery/host-shutdown/complete.json": "21e092f14e333704e4d9ceec25b138d190ac42cad6cc6e83113e08c5b2fa5cf1",
+      "local-ui-evidence/51ab2888fd496b52a8c21be65db688d1/LocalChatNetworkFlowTest-instrumentation.txt": "2ca7da6ba6ee8b61ee701bddabbde19f5d8a1550860cdae775f7c8404cb49394"
+    }
+  },
+  "rootCauseConfirmed": false,
+  "fullAndroidRepeatPassed": false,
+  "releaseAccepted": false
+}

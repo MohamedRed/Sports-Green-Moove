@@ -1,0 +1,57 @@
+{
+  "source": "171fa7f73f79cb2f525fd0e14bdb00660f344d74",
+  "runId": 47448704288,
+  "jobId": 145444664082,
+  "artifactId": 15904275108,
+  "archiveSha256": "202e992fccb8499923c5a4f665d620c64984cf81b0b235e755b300c52809da81",
+  "members": [
+    {
+      "member": "outputs/store-review-screenshots/ordinary-instrumentation.txt",
+      "file": "ordinary-instrumentation.txt.gz",
+      "encoding": "gzip",
+      "originalBytes": 317569,
+      "originalSha256": "ef4840af984f0b7524e0f8df6c69c29607dc5654cfddffef5fa2fbfa140547ea",
+      "retainedSha256": "2eaa599418bf4d4aeaa194760dfe488345bc7587fa474fad9263ff736c564cb2"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-clock-stream.log",
+      "file": "ordinary-clock-stream.log.gz",
+      "encoding": "gzip",
+      "originalBytes": 172961,
+      "originalSha256": "99eecec84fbe81971f69111a2e58cbda650ca8de89274af8446e14e442b54c55",
+      "retainedSha256": "77cc2831c155e5fe53f50d8604c6442d3ee20f0731b1bab4a2e8b009375d2d62"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-clock-stream.json",
+      "file": "ordinary-clock-stream.json",
+      "encoding": "identity",
+      "originalBytes": 2283,
+      "originalSha256": "bc07bbb2850b6bba94080478984693699cea48807426a0ac83861fe59420d763",
+      "retainedSha256": "bc07bbb2850b6bba94080478984693699cea48807426a0ac83861fe59420d763"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-clock-observation.json",
+      "file": "ordinary-clock-observation.json",
+      "encoding": "identity",
+      "originalBytes": 2820,
+      "originalSha256": "dd84cd94b4eb5a4835ace4938e84ac2d8e185cc0caf72b9bda4b07a72c5b227a",
+      "retainedSha256": "dd84cd94b4eb5a4835ace4938e84ac2d8e185cc0caf72b9bda4b07a72c5b227a"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-process.json",
+      "file": "ordinary-process.json",
+      "encoding": "identity",
+      "originalBytes": 180,
+      "originalSha256": "c20a8ef4a3faac2fa4ae662cf8b320d4c0dfaef289ac6d12f5bc9e5275311805",
+      "retainedSha256": "c20a8ef4a3faac2fa4ae662cf8b320d4c0dfaef289ac6d12f5bc9e5275311805"
+    },
+    {
+      "member": "outputs/store-review-screenshots/native-suite-status.json",
+      "file": "native-suite-status.json",
+      "encoding": "identity",
+      "originalBytes": 115,
+      "originalSha256": "2c4c2c3756e1e92db3b9a4234b5c17a24c859ccb8af65681f2157788c17cf0eb",
+      "retainedSha256": "2c4c2c3756e1e92db3b9a4234b5c17a24c859ccb8af65681f2157788c17cf0eb"
+    }
+  ]
+}

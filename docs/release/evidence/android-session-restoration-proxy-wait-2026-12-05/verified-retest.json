@@ -1,0 +1,94 @@
+{
+  "sourceCommit": "f3f6a5fc3ab669974c11b42c76e4eda4da4aa9c0",
+  "runId": 47573156664,
+  "jobId": 145840388776,
+  "artifact": {
+    "id": 15955650154,
+    "digest": "sha256:08398af5d3b7e3a9ef342476b3c3661488d17bb7624f236e651a02a5525b4cec",
+    "sizeInBytes": 1128395
+  },
+  "nativeCases": 1,
+  "restorationStatuses": [
+    503,
+    503,
+    200,
+    200
+  ],
+  "sourceFileCount": 31,
+  "captureCount": 5,
+  "failedStateSurvivedRotation": true,
+  "explicitRetryRecoveredSameParent": true,
+  "healthyRotationRestoredSameParent": true,
+  "originalDevicePolicyVerified": true,
+  "emulatorExitObserved": true,
+  "members": {
+    "LocalSessionRestorationTest-instrumentation.txt": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/LocalSessionRestorationTest-instrumentation.txt",
+      "sha256": "6fd10553e95648629c5d8629eb8de4a172d5d32255915b3f1a079c211ee1612e"
+    },
+    "adb-pull-session-restoration.json": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/adb-pull-session-restoration.json",
+      "sha256": "9b1771db462deb0130dbc64859d44fa14c73f57ad718bd2d7ee2366385ba2738"
+    },
+    "local-session-restoration-device.json": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/local-session-restoration-device.json",
+      "sha256": "e8da87f710d44105204155de0af5d40a28cc3d067897cf9629b976c81af0d3df"
+    },
+    "local-session-restoration-identity.png": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/local-session-restoration-identity.png",
+      "sha256": "85bb5e702f2a13410cbdab3cc2b7cbdb6d50e490951bd0035f0670fb4d9acb05"
+    },
+    "local-session-restoration-error.png": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/local-session-restoration-error.png",
+      "sha256": "de684bfdb94e606821244ea7e6b23bf3495d6e126ea5b6f2d4a30821f97937a9"
+    },
+    "local-session-restoration-restored.png": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/local-session-restoration-restored.png",
+      "sha256": "5facf18feeb28627970654126626eb094a91e89de656b7395f73d3083f2447d6"
+    },
+    "local-session-restoration-recovered.png": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/local-session-restoration-recovered.png",
+      "sha256": "39275e47c856b75ad470280d1aaf12f28c02f51759d0c3485f49927a7ac00e7d"
+    },
+    "local-session-restoration-rotated-error.png": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/local-session-restoration-rotated-error.png",
+      "sha256": "4b3d48e31bf91b73127f77dc6c712bb83a62e1310c45679e943a4621ffbf3791"
+    },
+    "session-restoration-app-results.json": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/session-restoration-app-results.json",
+      "sha256": "055b815fc7276e9b5c68178ec624f3eb4b5fc47bb795af67c2022aa6b0fba59d"
+    },
+    "session-restoration-proxy.json": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/session-restoration-proxy.json",
+      "sha256": "3e1701a5051ed625778740fd69411c596e7a2bb415ebc01d5a5ee06f474e0e81"
+    },
+    "session-restoration-results.json": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/session-restoration-results.json",
+      "sha256": "e9d5d8144e64349ad4d01d0e5caef51aa51c4c656c519de1ffb069fb365bd34d"
+    },
+    "session-transport-observations.json": {
+      "path": "local-ui-evidence/8b7e606e48a8138ca4e5f17756e25dfa/session-transport-observations.json",
+      "sha256": "caa23704492257e85da868f7e7318b571483774fb36dfb7d449dc59c066c6112"
+    },
+    "disposable-device-setup.json": {
+      "path": "focused-safety-ui/session-restoration/disposable-device-setup.json",
+      "sha256": "e4d96218a4d10df14bbd023c675a628751a0af01489bc0355f74a43d17e30186"
+    },
+    "disposable-device-setup.json.claimed": {
+      "path": "focused-safety-ui/session-restoration/disposable-device-setup.json.claimed",
+      "sha256": "19302763e2bff1e35da0a42834a772c055519952c343717f116dd335c3175f73"
+    },
+    "disposable-device-restore.json": {
+      "path": "focused-safety-ui/session-restoration/disposable-device-restore.json",
+      "sha256": "ce0609a9e5f2dd24722dfa5fa8dd49ff54d61e6e3344a50ab8e7a7804195f48f"
+    },
+    "session-restoration-suite-status.json": {
+      "path": "focused-safety-ui/session-restoration/session-restoration-suite-status.json",
+      "sha256": "66c1bcb4a4945c635073aa81ea248d0616e9159090a5f3c0aec35841e31156d2"
+    },
+    "complete.json": {
+      "path": "focused-safety-ui/session-restoration/host-shutdown/complete.json",
+      "sha256": "03eaa58d48bb5616cbdf495924243af57eaf2d96b7123aa8bd516729c00df109"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "isolated-tracking-observer-early-tty-command",
+  "command": "prepared",
+  "enteredBeforeBaseline": true,
+  "before": {
+    "recordedAt": "2026-12-09T00:57:42.430Z",
+    "phases": [],
+    "adminClientClosed": true,
+    "firestoreClientTerminated": true,
+    "completed": false,
+    "productionWrites": false
+  },
+  "after": {
+    "recordedAt": "2026-12-09T00:58:05.836Z",
+    "phases": [
+      "prepared"
+    ],
+    "adminClientClosed": true,
+    "firestoreClientTerminated": true,
+    "completed": false,
+    "productionWrites": false
+  }
+}

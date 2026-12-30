@@ -1,0 +1,56 @@
+{
+  "scope": "android-emulator-checked-copy-interruption",
+  "github": {
+    "runId": 48201083139,
+    "jobId": 147953264439,
+    "sourceSha": "8f0605ecf24fe8bd75be8b920aba23c9149b46e8",
+    "artifactId": 16237865883,
+    "archiveSha256": "460ca355a6cc2ce63ff283926b0112651b9cdc6bc2cd8f5debe31213484d828a"
+  },
+  "workflowConclusion": "failure",
+  "ordinary": {
+    "passed": 299,
+    "skipped": 55,
+    "failed": 0
+  },
+  "focusedJobsPassed": 11,
+  "scheduleInstrumentationPassed": true,
+  "scheduleConfirmationObserved": true,
+  "schedulePrimaryEvidenceVerified": false,
+  "primaryCopy": {
+    "phase": "trip-change-schedule",
+    "recordedAt": "2026-12-09T01:24:57.229Z",
+    "exitCode": 1,
+    "offlineChecks": [
+      "directory-stat",
+      "shell-listing",
+      "sync-listing"
+    ]
+  },
+  "cleanupCopy": {
+    "recordedAt": "2026-12-09T01:24:59.020Z",
+    "exitCode": 0,
+    "filesCopied": 102
+  },
+  "adb": {
+    "sameHostDaemonAndListener": true,
+    "peerDisappeared": true,
+    "newPeerPresentAtCleanup": true,
+    "event": "connection-terminated-read-failed"
+  },
+  "replayCompleted": false,
+  "deviceRestorationVerified": true,
+  "emulatorExitObserved": true,
+  "rootCauseConfirmed": false,
+  "membersSha256": {
+    "ordinary-results.json": "006f09b81c050c2e0160012cfd078a108804ce758260387400bc7269724dc055",
+    "native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+    "LocalTripChangeScheduleFlowTest-instrumentation.txt": "59e61a982252dc1fc1e92e18a4ba6a93f6569223c562611edab3be8726ec9b8a",
+    "local-trip-change-schedule-ui.json": "5f6a3b4595446e7d79c7b1f2adff9a90fb25b580cad81865eed0a3153895a20c",
+    "adb-pull-trip-change-schedule.json": "526d3377f70893ede319bf3b6efa447105c582967f6863f239d11eba96d412e0",
+    "adb-pull-failure-cleanup.json": "999da73db191ef945d0ddc0b03ff0456c524905c753c37b85988dca0612fdafa",
+    "adb-sync-trip-change-schedule-diagnostics.json": "0e575dd8497795b3ef404524dc804ae943b3227de4df8e6eb5e8551f836db54a",
+    "disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+    "full-matrix/host-shutdown/complete.json": "45e949c4ecc7e70ef7b014084a5fb9928db328da0ba6599da05cdf407a18fde6"
+  }
+}

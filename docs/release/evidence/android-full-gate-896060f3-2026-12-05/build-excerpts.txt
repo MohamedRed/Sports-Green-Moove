@@ -1,0 +1,4 @@
+2026-12-05T02:13:45.0474144Z Cache restored from key: setup-java-Linux-x64-gradle-1bc96ef726e5ce737cf63900e2770cf7d2b27ad34b0001fc7edbada8f4700c21
+2026-12-05T02:15:39.2662796Z BUILD SUCCESSFUL in 1m 25s
+2026-12-05T02:16:00.1316350Z BUILD SUCCESSFUL in 20s
+2026-12-05T02:42:09.5556166Z Cache saving is skipped because cache-read-only is enabled.

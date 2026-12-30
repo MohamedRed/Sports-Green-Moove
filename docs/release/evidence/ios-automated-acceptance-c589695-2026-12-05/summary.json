@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-12-05",
+  "sourceCommit": "c589695d853c9a32f181d13fe5c9c8c305bcc78a",
+  "fixtureGateProof": {
+    "source": "docs/release/evidence/ios-fixture-gate-c589695-2026-12-05/summary.json",
+    "sha256": "b098bdb3ba2f35890566e3d7550efa9363df398af865e7bf9d5e7ec9cd469bba"
+  },
+  "manifestBeforeSha256": "49777e3b142080dfb562137018aa1b4c3cef771feae01fdaf09cbb768d8343e8",
+  "manifestAfterSha256": "7d265a0a5e873760b924f164fb376807c372007d8bbb0113bbdbeabc33857cb7",
+  "inheritedIndex": {
+    "source": "docs/release/evidence/automated-user-flow-evidence-2026-11-17T023934000Z-133763493621-accepted.json",
+    "sha256": "6ea6c1243c329a9e12efa2ed01b23707cef6e538b54cb87b288630c681da5a67"
+  },
+  "indexAfterSha256": "ede847e266e8589d51268225f8e15102ed1cb8461e153b19dcbdf00d0194d0da",
+  "acceptedIds": [
+    "ios_sdk_build_ci",
+    "ios_fixture_ui_ci"
+  ],
+  "allOtherManifestSectionsPreserved": true,
+  "allOtherAutomatedEntriesPreserved": true,
+  "physicalDeviceAccepted": false,
+  "operationalEvidenceAccepted": false,
+  "releaseComplete": false
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "hosted-emulator-driver-gps-refresh",
+  "runId": 47550089207,
+  "jobId": 145767548640,
+  "artifactId": 15945127711,
+  "nativeCases": 1,
+  "ageBeforeSeconds": 30,
+  "ageAfterSeconds": 0,
+  "captureAdvanceMs": 30226,
+  "rideScreenStayedOpen": true,
+  "hashedSourceFiles": 41,
+  "verifiedCaptureCount": 5,
+  "isolatedRuntimeDestroyed": true,
+  "allServiceEndpointsClosed": true,
+  "packageRemoved": true,
+  "mockPermissionRestored": true,
+  "deviceRestoreScope": "single-case-device-restoration-not-flow-proof",
+  "physicalDevice": false,
+  "deviceRestorationVerified": true,
+  "sourceSha": "18879f498fcb576d2e5fd36549b9e1bcb130b4be"
+}

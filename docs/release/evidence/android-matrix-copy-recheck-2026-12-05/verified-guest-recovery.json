@@ -1,0 +1,75 @@
+{
+  "sourceCommit": "1a3f8dd604d33a6823170347abc68a8d18229e99",
+  "workflowRunId": 47570900698,
+  "jobId": 145833229035,
+  "workflowConclusion": "failure",
+  "jobConclusion": "failure",
+  "artifact": {
+    "id": 15955640184,
+    "sizeBytes": 30463105,
+    "digest": "sha256:273ba70c6f5cbb6c8bccc41ecdc9613684b0e3208723dc554b772c2be5a2a54e"
+  },
+  "suite": {
+    "scope": "native-suite-exit-status-not-flow-verification",
+    "ordinaryTests": 0,
+    "componentEvidence": 0,
+    "localReplay": 1
+  },
+  "ordinary": {
+    "cases": 354,
+    "passed": 299,
+    "failed": 0,
+    "skipped": 55,
+    "pairedRows": 708
+  },
+  "failedTransfer": {
+    "phase": "trip-change-parent-confirmation",
+    "status": 1,
+    "completed": false,
+    "cleanupStatus": 0
+  },
+  "guestRecovery": {
+    "phase": "trip-change-parent-confirmation",
+    "beforeSampleComplete": true,
+    "afterSampleComplete": true,
+    "sameBootObserved": true,
+    "sameAdbdBirthObserved": true,
+    "eventsBefore": [],
+    "eventsAfter": [
+      "transport-write-failed",
+      "offline",
+      "transport-destroyed",
+      "read-failed-reported-success",
+      "write-thread-started",
+      "read-thread-started",
+      "already-offline"
+    ]
+  },
+  "restorationVerified": true,
+  "host": {
+    "finalState": "zombie",
+    "targetExitObserved": false
+  },
+  "members": {
+    "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/adb-pull-failure-cleanup.json": {
+      "path": "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/adb-pull-failure-cleanup.json",
+      "sha256": "a03820a8f17c705fe126b1bcff540bcb07aed39d9d79ce24bfae839752de9ea2"
+    },
+    "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/adb-pull-trip-change-parent-confirmation.json": {
+      "path": "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/adb-pull-trip-change-parent-confirmation.json",
+      "sha256": "a7a4a329e9110167ca8524af1efe2c7a6a454077cb9e2d3bdc23779131069ea2"
+    },
+    "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/adb-guest-recovery-trip-change-parent-confirmation.json": {
+      "path": "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/adb-guest-recovery-trip-change-parent-confirmation.json",
+      "sha256": "d449fa5b4a525eec63ae8fbb11a8a32b155fe3f8202968c3c014415630c4c9e5"
+    },
+    "LocalTripChangeFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/20b51c3d0e0b5971712fb1f82945e65a/LocalTripChangeFlowTest-instrumentation.txt",
+      "sha256": "13e3a5c230bcbd8443ff7bc9a9a6014ce0a3dc72e3480f01da9122fd4b3b71aa"
+    },
+    "disposable-store-restore.json": {
+      "path": "outputs/store-review-screenshots/disposable-store-restore.json",
+      "sha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f"
+    }
+  }
+}

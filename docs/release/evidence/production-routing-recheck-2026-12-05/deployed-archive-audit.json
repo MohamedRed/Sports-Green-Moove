@@ -1,0 +1,249 @@
+{
+  "project": "sports-green-moove-prod",
+  "auditBaseCommit": "bb40266692a227430ad0872190b7a6652baf5f3f",
+  "sourceArchivesCheckedAt": "2026-12-05T09:20:10.118996+00:00",
+  "scope": {
+    "sourceArchivesRetainedLocally": false,
+    "sourceArchivesExecuted": false,
+    "customerDataRead": false,
+    "secretVersionsAccessed": false,
+    "productionWrites": false,
+    "rollbackExecuted": false,
+    "containerImagesPulled": false,
+    "trafficChanged": false
+  },
+  "sourceTotals": {
+    "deployedFunctions": 31,
+    "verifiedArchiveBytes": 5450385,
+    "verifiedArchiveChecksumsAndCrcs": 31,
+    "withResolvedBuildProvenance": 28,
+    "withRootPackageManifest": 31,
+    "withRootNpmLock": 0,
+    "withDeclaredRuntimeModule": 31
+  },
+  "servingRevisionTotals": {
+    "deployedFunctions": 31,
+    "singleActiveRevisionAtFullTraffic": 31,
+    "readyWithIdentifiedImageDigest": 31,
+    "matchesCloudFunctionsRevisionField": 28
+  },
+  "functions": {
+    "approveBooking": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "cancelBooking": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "createReport": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "createRidePaymentIntent": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "createStripeAccount": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "createStripeAccountLink": {
+      "archiveSha256": "adb8fc60c73c14cc523c1b602626bc97d6c9f5a1b1796883286879a2941b179b",
+      "archiveBytes": 193562,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:1d0d7f613a3f545e9c2a533a9e415b1433b4a0b04e7c6ac9aeaf91b1848f5ec0",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "createTrip": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "endRide": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "getActiveRide": {
+      "archiveSha256": "2202151a22bdb4e898fb21c6d432fd7c0ee8aaf3c444e0618b465c86ffa5c69a",
+      "archiveBytes": 164011,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:a8b289232596d1322f0bd0619d38ea6c66db3ca5db0cf2c20f8b2bc74d3bf38f",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "getInbox": {
+      "archiveSha256": "2202151a22bdb4e898fb21c6d432fd7c0ee8aaf3c444e0618b465c86ffa5c69a",
+      "archiveBytes": 164011,
+      "sourceBasis": "configured-storage-source",
+      "servingImageDigest": "sha256:d576c6ae8d5bb7ec3da807330bf0b479e5edc8b19f563e9aab7a3da682135636",
+      "matchesCloudFunctionsRevisionField": false
+    },
+    "initializeUserProfile": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "issueRewardPayout": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "listDriverBookingRequests": {
+      "archiveSha256": "2202151a22bdb4e898fb21c6d432fd7c0ee8aaf3c444e0618b465c86ffa5c69a",
+      "archiveBytes": 164011,
+      "sourceBasis": "configured-storage-source",
+      "servingImageDigest": "sha256:d576c6ae8d5bb7ec3da807330bf0b479e5edc8b19f563e9aab7a3da682135636",
+      "matchesCloudFunctionsRevisionField": false
+    },
+    "listTrips": {
+      "archiveSha256": "2202151a22bdb4e898fb21c6d432fd7c0ee8aaf3c444e0618b465c86ffa5c69a",
+      "archiveBytes": 164011,
+      "sourceBasis": "configured-storage-source",
+      "servingImageDigest": "sha256:d576c6ae8d5bb7ec3da807330bf0b479e5edc8b19f563e9aab7a3da682135636",
+      "matchesCloudFunctionsRevisionField": false
+    },
+    "markDropoff": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "markPickup": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "radarWebhook": {
+      "archiveSha256": "0ce9b3e72681534a22d01a212a0c177052024622a4c6d617647b9b0b6136686b",
+      "archiveBytes": 167148,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:aca4b454f9ebdddebdec6b54a234756d038c3413ee160958bbf7b6eaae46c713",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "requestBooking": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "requestClubMembership": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "resolvePlace": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "reviewReport": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "searchTrips": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "sendChatMessage": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "setUserRoles": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "startRide": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "stripeConnectRefresh": {
+      "archiveSha256": "adb8fc60c73c14cc523c1b602626bc97d6c9f5a1b1796883286879a2941b179b",
+      "archiveBytes": 193562,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:1d0d7f613a3f545e9c2a533a9e415b1433b4a0b04e7c6ac9aeaf91b1848f5ec0",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "stripeConnectReturn": {
+      "archiveSha256": "adb8fc60c73c14cc523c1b602626bc97d6c9f5a1b1796883286879a2941b179b",
+      "archiveBytes": 193562,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:1d0d7f613a3f545e9c2a533a9e415b1433b4a0b04e7c6ac9aeaf91b1848f5ec0",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "stripeWebhook": {
+      "archiveSha256": "cc150b9a1592bf52846b81778bec8fada68de71cb710a3c7f516fe3d44588532",
+      "archiveBytes": 172989,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:ccab3eca993a3e8b75dd67218ba27efff6267b55b44076a859e19954dc7523a7",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "submitRating": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "suggestPlaces": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    },
+    "writeLocationBatch": {
+      "archiveSha256": "e1348460c284c35323aaf699d7006fb8f4f11f807c8daeb24da7a83046bbec1f",
+      "archiveBytes": 176069,
+      "sourceBasis": "resolved-build-provenance",
+      "servingImageDigest": "sha256:e55a4519853a75df3ed800e8f0b24e5831120129f74805a3b34de5bb1e0ce9ef",
+      "matchesCloudFunctionsRevisionField": true
+    }
+  }
+}

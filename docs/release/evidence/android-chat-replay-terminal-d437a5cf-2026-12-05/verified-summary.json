@@ -1,0 +1,88 @@
+{
+  "scope": "Android CI synthetic runs",
+  "sourceCommit": "d437a5cf7fb662663dd4e4ecec93a84102f84b31",
+  "runId": 47554286133,
+  "conclusion": "failure",
+  "matrix": {
+    "jobId": 145780841219,
+    "artifact": {
+      "id": 15948356825,
+      "size": 27835401,
+      "sha256": "bca801ca4ffd9d06d71ced101121f5183c65ec6f325dcb1531fb69efae7f56f1"
+    },
+    "ordinary": {
+      "complete": true,
+      "caseCount": 354,
+      "passed": 299,
+      "skipped": 55,
+      "failed": 0
+    },
+    "componentEvidenceExit": 0,
+    "localReplayExit": 1,
+    "failedCheckpoint": "parent-home-after-driver-reply-and-account-switch",
+    "waitMs": 60000,
+    "rootCauseConfirmed": false,
+    "deviceRestorationVerified": true,
+    "hostEmulatorExitObserved": true,
+    "members": {
+      "ordinary-results.json": {
+        "path": "outputs/store-review-screenshots/ordinary-results.json",
+        "sha256": "9dba7a2ef0fb9bbf44a5e6b86746b001e2c6cbbce77fc511df629491a1d3c37d"
+      },
+      "native-suite-status.json": {
+        "path": "outputs/store-review-screenshots/native-suite-status.json",
+        "sha256": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b"
+      },
+      "LocalChatFlowTest-instrumentation.txt": {
+        "path": "outputs/local-ui-evidence/07e594881cc21922e3bc800d2aff5ffa/LocalChatFlowTest-instrumentation.txt",
+        "sha256": "9b3f26a67db28d50345e9f9fe1245be034c08d7edb98114f4fa11a202e08b133"
+      },
+      "local-chat-driver-reply.png": {
+        "path": "outputs/local-ui-evidence/07e594881cc21922e3bc800d2aff5ffa/local-chat-driver-reply.png",
+        "sha256": "b3f96f3937cdb99b433a7ba8106a11790a66b34ab431f209d77788e605c50fe5"
+      },
+      "disposable-store-restore.json": {
+        "path": "outputs/store-review-screenshots/disposable-store-restore.json",
+        "sha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f"
+      },
+      "complete.json": {
+        "path": "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json",
+        "sha256": "4b13a6fc6809677066be3b59471e54db4b317574f45784be5bd5b0758b231b4a"
+      }
+    }
+  },
+  "focusedNetwork": {
+    "jobId": 145780841789,
+    "artifact": {
+      "id": 15947556338,
+      "size": 375105,
+      "sha256": "1149704bf68db93ec87d58ea9241bbc5322b5101bdc0b61e4090448c8011ddcc"
+    },
+    "phase": "network-preparation",
+    "exit": 1,
+    "activeInternetTransports": [
+      "wifi"
+    ],
+    "backendReachable": true,
+    "hasDefaultDataSubscription": false,
+    "cellularAvailableCallbacks": 0,
+    "cellularRequestReleased": true,
+    "wifiRequestReleased": true,
+    "deviceRestorationVerified": true,
+    "members": {
+      "local-chat-network-ui.json": {
+        "path": "local-ui-evidence/db796a85fdc2f4929f101f6ad18a9aa3/local-chat-network-ui.json",
+        "sha256": "b2a8c677aa50ae78542d2dee07e330ac799a5fc74bf714a114764165a7112d63"
+      },
+      "chat-network-recovery-suite-status.json": {
+        "path": "focused-safety-ui/chat-network-recovery/chat-network-recovery-suite-status.json",
+        "sha256": "7546255782463053b4a1ae6462a6c692fe853fc07504464678f84c43a49b7013"
+      },
+      "disposable-device-restore.json": {
+        "path": "focused-safety-ui/chat-network-recovery/disposable-device-restore.json",
+        "sha256": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37"
+      }
+    }
+  },
+  "physicalReleaseEvidenceAdded": false
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "isolated-android-emulator-driver-connection-interruption",
+  "sourceSha": "f842777cac3ce0ecbe5dd173d8112f93d6ffa682",
+  "runId": 47551482271,
+  "jobId": 145771957786,
+  "artifactId": 15947026837,
+  "confirmedConnectionBeforeInterruption": true,
+  "confirmedDisconnection": true,
+  "freshBackendReadWhileWarning": true,
+  "backendFreshnessBoundMs": 45000,
+  "rideScreenStayedOpen": true,
+  "reconnectObserved": false,
+  "reconnectWaitMs": 20000,
+  "nativeCasePassed": false,
+  "deviceRestorationVerified": true,
+  "failureCaptureTransferCompleted": true,
+  "disconnectedCaptureSha256": "fd6376e02211f49a6fb8d24c1a4b3adc9955d3f473b7303750c562b1b17b87bd",
+  "handshake": {
+    "scope": "unauthenticated-loopback-emulator-handshake",
+    "outboundAddress": "127.0.0.1:9000",
+    "androidEmulatorHostHeader": "10.0.2.2:9000",
+    "initialGreetingHost": "127.0.0.1:9000",
+    "reconnectGreetingHost": "127.0.0.1:9000",
+    "identifiedByServerGreeting": true
+  }
+}

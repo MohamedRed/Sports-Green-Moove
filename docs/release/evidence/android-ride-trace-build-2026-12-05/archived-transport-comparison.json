@@ -1,0 +1,42 @@
+{
+  "scope": "archived phone trace and compiled Android network path comparison",
+  "checkedOn": "2026-12-05",
+  "archivedTest": {
+    "record": "docs/release/evidence/tracking-observation-diagnostics-2026-10-25/summary.json",
+    "apkSha256": "ccda6879ca36d8384592a47c2ce3c37bccce2c2050c3bf518d166b679d124612",
+    "completedRefreshes": 4,
+    "listenerLifetimesMs": [
+      470107,
+      135537
+    ],
+    "databaseConnectionEstablished": false,
+    "locationInvalidationsObserved": 0
+  },
+  "currentDiagnostic": {
+    "sourceCommit": "a63ea58729b167eb39fd376aa71c0e7178fab8b4",
+    "apkSha256": "796fde8bcf40164dca2e95cedd439f18e5de23079f494ee4f6ee2d6d20715040",
+    "dexEntry": "classes11.dex",
+    "dexSha256": "4ea07b924ebefbe440041e3cfcbdfb4ad0c412415fa9c100f0b011d774665b27",
+    "class": "com.google.firebase.database.tubesock.WebSocket",
+    "method": "createSocket",
+    "plainWebSocketConstructor": "java.net.Socket(String, int)"
+  },
+  "matchedSourceSha256": {
+    "android/app/src/main/java/be/sportgreenmoove/app/services/FirebaseAndroidRideObservationGateway.kt": "e77d9b2114ad56864f928b99c52c75cedcfecefa93200bdbc9129602e9548cb3",
+    "android/app/src/main/java/be/sportgreenmoove/app/services/LocalRideObservationTrace.kt": "c1570a7664655da211215c4723e65f8c262523a8fa9447b079caed7b3b013a8a",
+    "android/app/src/main/java/be/sportgreenmoove/app/services/RideObservationTrace.kt": "3601e9354271616c908b67227a616e2be46ecf970d6fab39e064e80033427e54"
+  },
+  "matchedRuntimeSection": {
+    "path": "android/app/src/main/java/be/sportgreenmoove/app/services/FirebaseAndroidRuntime.kt",
+    "section": "FirebaseAndroidEmulatorConfig",
+    "sha256": "a62e8b89c3ddfb051755d31f2c12201526f292a7cc23c7228dc07bd5539ce424",
+    "liveDatabaseDelegateIdentical": true
+  },
+  "appLiveUploadSearch": {
+    "scope": "All Apps",
+    "archivedTraceMatches": 0,
+    "currentTraceMatches": 0
+  },
+  "currentDeviceConnectionObserved": false,
+  "physicalTrackingAccepted": false
+}

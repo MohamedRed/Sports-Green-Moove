@@ -1,0 +1,30 @@
+{
+  "artifactId": 14772970327,
+  "archiveSha256": "da3309fe45261c79a64915e8af4c267f9cea40feb8ae7ebcb9dde0a44df18d54",
+  "members": [
+    {
+      "member": "outputs/store-review-screenshots/ordinary-instrumentation.txt",
+      "file": "ordinary-instrumentation.txt.gz",
+      "encoding": "gzip",
+      "originalBytes": 276114,
+      "originalSha256": "114fa896847e452f8fe892aadc44def3a2800d94cdc500be638292bd00ae07c9",
+      "retainedSha256": "0a1a235bcb65bfd55edab753eec5ae06ac2e673cc86bde361b8ae6ba0d4792dc"
+    },
+    {
+      "member": "outputs/store-review-screenshots/ordinary-process.json",
+      "file": "ordinary-process.json",
+      "encoding": "identity",
+      "originalBytes": 180,
+      "originalSha256": "0713a7ccc61439862bfc592c13a05861a6c981048da0424bc6e1db5a87c1f26a",
+      "retainedSha256": "0713a7ccc61439862bfc592c13a05861a6c981048da0424bc6e1db5a87c1f26a"
+    },
+    {
+      "member": "outputs/store-review-screenshots/native-suite-status.json",
+      "file": "native-suite-status.json",
+      "encoding": "identity",
+      "originalBytes": 115,
+      "originalSha256": "2c4c2c3756e1e92db3b9a4234b5c17a24c859ccb8af65681f2157788c17cf0eb",
+      "retainedSha256": "2c4c2c3756e1e92db3b9a4234b5c17a24c859ccb8af65681f2157788c17cf0eb"
+    }
+  ]
+}

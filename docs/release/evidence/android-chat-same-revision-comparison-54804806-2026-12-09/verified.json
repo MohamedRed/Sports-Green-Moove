@@ -1,0 +1,86 @@
+{
+  "scope": "same-revision-android-emulator-chat-network-comparison",
+  "github": {
+    "runId": 48202727347,
+    "sourceSha": "54804806247bee60dda515c472fe8605c0a344b8",
+    "main": {
+      "jobId": 147958878363,
+      "artifactId": 16239113587,
+      "archiveSha256": "19e97fc273611c4da81495599028cccf19ed0ae7c8aa94f4170a21f24b3d9d97",
+      "conclusion": "failure"
+    },
+    "focusedChat": {
+      "jobId": 147958879199,
+      "artifactId": 16238715494,
+      "archiveSha256": "507dbaba220cd0958b4d80d404efd5f2d4a54c6dfada297df71b9a06780b8815",
+      "conclusion": "success"
+    }
+  },
+  "ordinary": {
+    "passed": 299,
+    "skipped": 55,
+    "failed": 0
+  },
+  "focusedJobsPassed": 11,
+  "main": {
+    "priorChatRestartPrimaryCapturePassed": true,
+    "failedPhase": "network-preparation",
+    "timedOutAtMs": 30000,
+    "defaultDataBeforeApps": false,
+    "defaultDataAtPreparation": false,
+    "simBeforeApps": "READY",
+    "wifiValidated": true,
+    "cellularAvailableCallbacks": 0,
+    "backendReachable": true,
+    "requestsReleased": true
+  },
+  "focusedChat": {
+    "defaultDataBeforeApps": false,
+    "defaultDataAtInitialAppObservation": true,
+    "simBeforeApps": "LOADED",
+    "cellularAvailableCallbacks": 1,
+    "networkSequence": [
+      "before",
+      "cellular-ready",
+      "offline",
+      "restored"
+    ],
+    "draftRetained": true,
+    "messageCount": 2,
+    "duplicateMessages": 0,
+    "notificationCount": 2,
+    "nativeCasesPassed": 1,
+    "sourceFilesVerified": 31
+  },
+  "deviceRestorationVerifiedForBoth": true,
+  "emulatorExitObservedForBoth": true,
+  "fullReplayCompleted": false,
+  "physicalTrackingAccepted": false,
+  "rootCauseConfirmed": false,
+  "memberHashes": {
+    "main": {
+      "ordinary-results.json": "de689f892372d0fbb10633803c96b1558cf65fb3db6baa33a253696ea79febeb",
+      "native-suite-status.json": "18479a658d44df5ab7972e655dae82c62c2879556330f7240e0f46d4f9ce747b",
+      "adb-pull-confirmed-restart.json": "6ef9ff2bab702c902c5006449115cb61dec0b976a01aa677b90a4501b7ee9e3e",
+      "local-chat-network-ui.json": "177634a5c9ab5b7cc111e931e2997d5cfe4fa0561deb997aca3321d8e5ab5a96",
+      "LocalChatNetworkFlowTest-instrumentation.txt": "56d70bc71ec6c48f565fb69bc515f9fd7fb2e05853cfb36f882a645740762320",
+      "adb-pull-failure-cleanup.json": "b9356ecc159e289f290aa9d50f8de9a660d4509b2f6663a445dbc5b93364974d",
+      "outputs/store-review-screenshots/network-bootstrap/complete.json": "485f9ad0959e5a32ef5829341acebe71cc2fea5c2d353c0dad249836e13ea888",
+      "outputs/store-review-screenshots/network-readiness/outcome.json": "0a44e5cb5bfdb0f4a4a3fd72059736f33818ce36b91b86b47744a9bd51ab72ac",
+      "outputs/store-review-screenshots/network-bootstrap/chat-subscriptions-before.json": "bc15913027c1c2d7b656abb38cd04b70569b1bb2300d9663017215a1719fb5a5",
+      "disposable-store-restore.json": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f",
+      "full-matrix/host-shutdown/complete.json": "761d3ee0a522528c59e1088beb67fc65d604088b09d0ae5305517dcd99da32d4"
+    },
+    "focused": {
+      "focused-safety-ui/chat-network-recovery/network-bootstrap/complete.json": "2e50a3981399dbb78cc4d116a7cddc660d4886472c87c9f33cacf63e47dfe89d",
+      "focused-safety-ui/chat-network-recovery/network-readiness/outcome.json": "f85d72c09a4f3f121d57019f37ead16c54d59fe6c39d7144227936f9838e1936",
+      "focused-safety-ui/chat-network-recovery/network-bootstrap/chat-subscriptions-before.json": "e215ee5a5f947b71e6a5cd618f14e5680eb2e547959cb508e1118bb7a4136ad5",
+      "local-chat-network-ui.json": "b9a4d209416bc064ffd646befc32ff5462745fbda8cae9ec1ddc0389e58a3fb0",
+      "chat-network-recovery-results.json": "7739e356ce1a73fb2541365b6505bc14cab04f87f4be5389f37a6736d96ab40d",
+      "adb-pull-network-recovery.json": "8e755883e6a1e04362a98e52fdef11e6636e3554aa79ab4f323dfb3b64553218",
+      "LocalChatNetworkFlowTest-instrumentation.txt": "c4ec334ed378a76363b58c456e717b7152608a4a16a0b15b03d0e4a875eeca9f",
+      "focused-safety-ui/chat-network-recovery/disposable-device-restore.json": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37",
+      "focused-safety-ui/chat-network-recovery/host-shutdown/complete.json": "285624f99ad8ded1bae7791e3342364fa75c0770881960d642bc13294737d95d"
+    }
+  }
+}

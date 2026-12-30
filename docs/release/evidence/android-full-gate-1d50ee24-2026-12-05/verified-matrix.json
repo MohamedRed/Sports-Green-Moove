@@ -1,0 +1,463 @@
+{
+  "sourceCommit": "1d50ee24f8b58a09b368b14f61cb62fd89990a33",
+  "workflowRunId": 47566140240,
+  "jobId": 145818204366,
+  "artifact": {
+    "id": 15954385795,
+    "sizeBytes": 34017575,
+    "digest": "sha256:ad74f5f3cfdaf393c513277ade5c9cddc86a63d3419525620dec4f90ea454559"
+  },
+  "ordinary": {
+    "cases": 354,
+    "passed": 299,
+    "skipped": 55,
+    "failed": 0,
+    "clockRecords": 708,
+    "elapsedMs": 963751
+  },
+  "replay": {
+    "groups": 37,
+    "cases": 40,
+    "originalTranscripts": 32,
+    "primaryCopies": 17
+  },
+  "deviceRestorationVerified": true,
+  "host": {
+    "finalState": "gone",
+    "targetExitObserved": true
+  },
+  "focusedJobs": [
+    {
+      "id": 145818204609,
+      "name": "Android focused safety UI tests / Isolated chat-network-recovery",
+      "conclusion": "success",
+      "artifactId": 15952760548,
+      "sizeBytes": 633545,
+      "archiveDigest": "sha256:a4f7042ed8c1ebdf06408f775fd8f54e103e4eaefa540de33c25ea45082e3c53",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/chat-network-recovery/chat-network-recovery-suite-status.json",
+        "sha256": "859609943ea143d1f54cbbe6c899138f4e18787aa0fc93ebe84c6e7ad0b3a958"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/chat-network-recovery/disposable-device-restore.json",
+        "sha256": "e0cf022be30001cf0cee177b7b5771b3b3f9286a6a211581bc33bacb3b42ca37"
+      }
+    },
+    {
+      "id": 145818204341,
+      "name": "Android focused safety UI tests / Isolated emergency-identity",
+      "conclusion": "success",
+      "artifactId": 15952466216,
+      "sizeBytes": 452977,
+      "archiveDigest": "sha256:af80dea1472a8a1482c8839a762d3ce1de9863856e3467fb6f359cfa358c21a0",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/emergency-identity/emergency-identity-suite-status.json",
+        "sha256": "79403f2449143329a2766eda0f6d619bda79e60c2efb4fb230bc8f0246e10b5f"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/emergency-identity/disposable-device-restore.json",
+        "sha256": "2039739225b4ec2042554b1567fcc3fe4112fbdfef2c2255ae7d9523fde3f303"
+      }
+    },
+    {
+      "id": 145818204594,
+      "name": "Android focused safety UI tests / Isolated native-startup",
+      "conclusion": "success",
+      "artifactId": 15952243392,
+      "sizeBytes": 2398640,
+      "archiveDigest": "sha256:e37de6453c2e69517da633471f3c6c51601480065acce45c784a469aa0779af9",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/native-startup/native-startup-suite-status.json",
+        "sha256": "47121b34628122ee0a5329f8489a16bd3b33590d1fa577ec720ca387fbdee1e1"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/native-startup/disposable-device-restore.json",
+        "sha256": "c3d00e0e2adb85c90fd8e5a5094a63dfcec913cc6c0d5fe2460a904f43949cdc"
+      }
+    },
+    {
+      "id": 145818204625,
+      "name": "Android focused safety UI tests / Isolated remote-ride-stop",
+      "conclusion": "success",
+      "artifactId": 15951544323,
+      "sizeBytes": 691724,
+      "archiveDigest": "sha256:bc1492dd46f20bd54cb8cdf46b5fa1d754a89581f5c00f5e1eb89b7f2d96686c",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/remote-ride-stop/remote-ride-stop-suite-status.json",
+        "sha256": "5e242d2912dff3feee899a3561d6a004b3ee059c3c00ea66825e1a5fdb35de77"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/remote-ride-stop/disposable-device-restore.json",
+        "sha256": "65911bb7fbe5b82ff68ef977b3d7dd4f74a459d652f4cab224f115b5dfb60ab4"
+      }
+    },
+    {
+      "id": 145818204665,
+      "name": "Android focused safety UI tests / Isolated ride-observation",
+      "conclusion": "success",
+      "artifactId": 15952119136,
+      "sizeBytes": 2313167,
+      "archiveDigest": "sha256:2390e0948284026f756c9a64f4fa878e648d9c9a0357332b6e99582aff5f1df0",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/ride-observation/ride-observation-suite-status.json",
+        "sha256": "a5619273b6aba465d080eff12e3b0b0f6a2d2a78074a5e67d60e7643af61dba7"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/ride-observation/disposable-device-restore.json",
+        "sha256": "48e718fb8002e332fb45aa96cb5026090b548b7b145b628ae20648be32adbc14"
+      }
+    },
+    {
+      "id": 145818204605,
+      "name": "Android focused safety UI tests / Isolated session-disconnect",
+      "conclusion": "success",
+      "artifactId": 15951909381,
+      "sizeBytes": 665696,
+      "archiveDigest": "sha256:35e2e271e76b2175452d1c1d414f454c1bd89d7348c0a2cf9a658204d91b8582",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/session-disconnect/session-disconnect-suite-status.json",
+        "sha256": "8573f3f1846d7532397c999da43d422f44fd4c89454fd4a146a4166fa56de967"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/session-disconnect/disposable-device-restore.json",
+        "sha256": "8332df4c8cad8e9749946d91b0519f73a20f10b5be6ab9c46f9d542be45a59bf"
+      }
+    },
+    {
+      "id": 145818204618,
+      "name": "Android focused safety UI tests / Isolated session-restoration",
+      "conclusion": "success",
+      "artifactId": 15951864639,
+      "sizeBytes": 1131492,
+      "archiveDigest": "sha256:83d637ff7c0c4f9ac28150e71a2543e0b8a8bc4e4371fae6fccf2a053d99d8f2",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/session-restoration/session-restoration-suite-status.json",
+        "sha256": "66c1bcb4a4945c635073aa81ea248d0616e9159090a5f3c0aec35841e31156d2"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/session-restoration/disposable-device-restore.json",
+        "sha256": "ce0609a9e5f2dd24722dfa5fa8dd49ff54d61e6e3344a50ab8e7a7804195f48f"
+      }
+    },
+    {
+      "id": 145818204603,
+      "name": "Android focused safety UI tests / Isolated team-access",
+      "conclusion": "success",
+      "artifactId": 15952361461,
+      "sizeBytes": 852910,
+      "archiveDigest": "sha256:d3e9165f555ec4913e863c692124da4a2f2e163da5704a7f1674db5080e7381e",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-access/team-access-suite-status.json",
+        "sha256": "7af041587e45a347462900121f2d76b3b1018586e146342d1701c08405abed71"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-access/disposable-device-restore.json",
+        "sha256": "22c5d2534d0a24da2d326fe6d280708caa18fedb2c025f741c393391edf7b94f"
+      }
+    },
+    {
+      "id": 145818204686,
+      "name": "Android focused safety UI tests / Isolated team-conversation",
+      "conclusion": "success",
+      "artifactId": 15952805387,
+      "sizeBytes": 955267,
+      "archiveDigest": "sha256:b26a667f05214e280391dd777f83306b7910eb0838126e6f6992aec410fc376d",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-conversation/team-conversation-suite-status.json",
+        "sha256": "dc0aa6494c89f15665ff66aa0b0170e7eaeca1ff8d19d617d98f86454da05a52"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-conversation/disposable-device-restore.json",
+        "sha256": "1002f8ec8cf4fddfbf1c64448c085a18491cf6012bf1abf4ce94dd4cdb5c69c2"
+      }
+    },
+    {
+      "id": 145818204674,
+      "name": "Android focused safety UI tests / Isolated team-draft",
+      "conclusion": "success",
+      "artifactId": 15952148727,
+      "sizeBytes": 934191,
+      "archiveDigest": "sha256:2d033581f1709bb77b3e62733a9ed3601ea471a73cb80d81295a5d4662dc680c",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-draft/team-draft-suite-status.json",
+        "sha256": "2a2d9698f3671f61e63f26d0adf3079fe8d13b5c2cd8c971b635a7b0e34ca577"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-draft/disposable-device-restore.json",
+        "sha256": "2fff0d3ae02ad48ec1ed5ee87a3109945ce75f3532689b4a51aa652fec7a2907"
+      }
+    },
+    {
+      "id": 145818204640,
+      "name": "Android focused safety UI tests / Isolated team-read-components",
+      "conclusion": "success",
+      "artifactId": 15951909724,
+      "sizeBytes": 2448214,
+      "archiveDigest": "sha256:42cd4200ba739c50efe484ceb371abefd04422a4788cc9fc866ac145218c31a6",
+      "suiteExit": 0,
+      "restorationVerified": true,
+      "suiteStatus": {
+        "path": "focused-safety-ui/team-read-components/team-read-components-suite-status.json",
+        "sha256": "451777604b9d601756ae432c55b1146129e85915b48c214c19a5647a741434a7"
+      },
+      "deviceRestoration": {
+        "path": "focused-safety-ui/team-read-components/disposable-device-restore.json",
+        "sha256": "d86d9b2fe8c3a97a7e74b437fb2d1f03c0a2060201e9ca0ba46ed773936e1651"
+      }
+    }
+  ],
+  "members": {
+    "native-suite-status.json": {
+      "path": "outputs/store-review-screenshots/native-suite-status.json",
+      "sha256": "4f0522dbdf13e10918920a0897e5c328173ef29ba7898485f5700b0e0fd8402b"
+    },
+    "ordinary-instrumentation.txt": {
+      "path": "outputs/store-review-screenshots/ordinary-instrumentation.txt",
+      "sha256": "864305b433f9408a7cebe49b002ed5ca5a17a139a6eb434b84aa3c197b9d65c1"
+    },
+    "ordinary-results.json": {
+      "path": "outputs/store-review-screenshots/ordinary-results.json",
+      "sha256": "679891b9e83a2b5f26e394b6ffd6f6532d7603b13b8dac1c1e0dcbf82fcb4e0f"
+    },
+    "TEST-guarded-components.xml": {
+      "path": "outputs/androidTest-results/connected/debug/TEST-guarded-components.xml",
+      "sha256": "9326888afbc9e3def1900a279e65d0752285cdb093844f0c7cbdd1aba13d79f6"
+    },
+    "ordinary-process.json": {
+      "path": "outputs/store-review-screenshots/ordinary-process.json",
+      "sha256": "55ff3f851ca195697c9f887605732c1f5c19a36772c3b23ebd8da18d6b8ba7ec"
+    },
+    "ordinary-clock-stream.log": {
+      "path": "outputs/store-review-screenshots/ordinary-clock-stream.log",
+      "sha256": "1f36d79c003b37e78778ace366638de0d1dd8e149d702a51c6679d3b7f779711"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/results.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/results.json",
+      "sha256": "41f79676d6b3b90c01efda104e46eef74a9846dc1f6043afcac677eb321c4a49"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalAppFlowTest-LocalDriverFlowTest-LocalLandscapeLoginTest-LocalUiRegressionTest-SearchSessionFlowTest-SearchCriteriaFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalAppFlowTest-LocalDriverFlowTest-LocalLandscapeLoginTest-LocalUiRegressionTest-SearchSessionFlowTest-SearchCriteriaFlowTest-instrumentation.txt",
+      "sha256": "a23a0194e97ad67b19341f5913939eaec9172e6a4685697650c5c666d965a50e"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingDecisionsFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingDecisionsFlowTest-instrumentation.txt",
+      "sha256": "36a11b3607da6dbf19dd282e2cd2c3c7a0f1674180cb0daecb99fe96f99755d7"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingResponseLossTest#prepareUnconfirmedBooking-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingResponseLossTest#prepareUnconfirmedBooking-instrumentation.txt",
+      "sha256": "9755226336da086a64220e00a327d733adb57b43d388c33cd6cf1f6f04a19f09"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingResponseLossTest#recoverUnconfirmedBooking-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingResponseLossTest#recoverUnconfirmedBooking-instrumentation.txt",
+      "sha256": "518e674c7a8de63b0bb4b343f738bfa8b20333cc32faa06d1e934f8871da98f6"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingResponseLossUiTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalBookingResponseLossUiTest-instrumentation.txt",
+      "sha256": "f6bbaaf788548d3bb99cd2e74540983e763b4ab317bbf12aeddc89e856f82d8a"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatFlowTest-instrumentation.txt",
+      "sha256": "52f7a83da64e2525fed4a3c87ba7d794af19b056167462adb5ab5bbe6a51c889"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatNetworkFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatNetworkFlowTest-instrumentation.txt",
+      "sha256": "966c51f4d0aafa70763560a5c6bdc2aef3795bcde889dbc3af4070ae743c904e"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatProcessRestartTest#prepareConfirmedConversation-instrumentation.txt",
+      "sha256": "9e77062614ea794105e3c76ec715f3a84778d626a09b2c1ac1be61885aabaf0a"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatProcessRestartTest#reopenConfirmedConversation-instrumentation.txt",
+      "sha256": "aa3d433a5fe94dc185f0cbea7cbb95016f4d677e2eb25afdf67f8fcdb9660ecc"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatResponseLossTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalChatResponseLossTest-instrumentation.txt",
+      "sha256": "beec1adb10671b95986f93e0e8312581afe24e87eaaacfd6f4b88d5c037b8184"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalEmergencyContactFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalEmergencyContactFlowTest-instrumentation.txt",
+      "sha256": "4ad3963ed147677723b5edc14dda5610939affb7085a19b50e72b3b6f96a4a0d"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalConversationDirectoryFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalConversationDirectoryFlowTest-instrumentation.txt",
+      "sha256": "34bf362ffee7e318cda161a26550e180f9daadbf4f9dbb090c1559474b4af843"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalGuardianVerificationFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalGuardianVerificationFlowTest-instrumentation.txt",
+      "sha256": "417bc2dfacc19db328b1a8875d4c78a031f0129beee43eab3d0a58da145bd9b2"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalMembershipFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalMembershipFlowTest-instrumentation.txt",
+      "sha256": "64300521f4f6c0358cee99ae2f96283d56daf38943e7f5741e7fb5d645c3c882"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalMultiSeatSdkTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalMultiSeatSdkTest-instrumentation.txt",
+      "sha256": "4c6aa4c9e5d67f81b06fb5f08068139ccfdbe0660aa26c428e239bcaa7d9dd9b"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalNotificationReadFlowTest#readSelectedNotificationAndSwitchAccounts-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalNotificationReadFlowTest#readSelectedNotificationAndSwitchAccounts-instrumentation.txt",
+      "sha256": "48ee7ecccd3f9bdb9245320cea2da41f6e60e7c79175df025fda14a443ed1b0b"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalNotificationReadFlowTest#reopenReadNotificationAfterProcessDeath-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalNotificationReadFlowTest#reopenReadNotificationAfterProcessDeath-instrumentation.txt",
+      "sha256": "ca3e0abbb1892ed104a38522cc4a89f297c23588f4b1340324921ef729ff3b7b"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalRideFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalRideFlowTest-instrumentation.txt",
+      "sha256": "b4293862e5169d4fcd25476f9242ec8c98e7e7a6d965fd47d39984ca6e632b8e"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTeamEnrollmentFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTeamEnrollmentFlowTest-instrumentation.txt",
+      "sha256": "7005f471a1a7eb895b4a13431ee8de209d1eaee549ce17f335e70dff60448f69"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalThemeRestartTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalThemeRestartTest-instrumentation.txt",
+      "sha256": "27c4392a6a454e15f03a7cbd2af8dc6315242dc1fd6af6cc77ee8e73ae38770d"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripChangeFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripChangeFlowTest-instrumentation.txt",
+      "sha256": "05cd7eb9ff0e0070b666487f45179f3f8b77e7a746af0dc4220cb49c50d9ae47"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripCancellationFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripCancellationFlowTest-instrumentation.txt",
+      "sha256": "335f0c7b2a6947d7271044cae3c0cb9eaedf063b1f15595090c6f04bfd92b6b8"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripChangeInputsFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripChangeInputsFlowTest-instrumentation.txt",
+      "sha256": "d5339f6b81858a98dcc21db670d43ebf618dd4a9c8c875b18924c8d8eb0849c4"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripChangeScheduleFlowTest-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripChangeScheduleFlowTest-instrumentation.txt",
+      "sha256": "8f0b479553393e47ef2eb35b92f26661c3cab2d4923c64a301aa45d7ecca92ac"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRecoveryTest#prepareRecoveryStates-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRecoveryTest#prepareRecoveryStates-instrumentation.txt",
+      "sha256": "4d0067f99310cd1456fa99d923b9b079aa814194f2be63d6e96450dad8a13d2b"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRecoveryTest#reopenRecoveryStates-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRecoveryTest#reopenRecoveryStates-instrumentation.txt",
+      "sha256": "5e85ab9f0f6a98140e7e514b5c916c1b4d3a4758e40ed517f801683fb5f9b992"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripDraftRestartTest#prepareUnfinishedTripDraft-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripDraftRestartTest#prepareUnfinishedTripDraft-instrumentation.txt",
+      "sha256": "c6ade020f07e7caf174d3bea366b6774b869f225c54bc4196da97e91c4f14f9d"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRestartTest#prepareConfirmedConsent-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRestartTest#prepareConfirmedConsent-instrumentation.txt",
+      "sha256": "ad4432207c4555edfd62252a6c061d4ce92f6ee6f071deebee789665682f8cc0"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripDraftRestartTest#recoverUnfinishedTripDraftInNewProcess-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripDraftRestartTest#recoverUnfinishedTripDraftInNewProcess-instrumentation.txt",
+      "sha256": "a383c5f45a1b32c122d9f560ce2481ad88de621f9c828599e61f25721aec8ad1"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRestartTest#reopenConfirmedConsent-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripConsentRestartTest#reopenConfirmedConsent-instrumentation.txt",
+      "sha256": "b744144a7803c77f14f871db6997a3ec16dc163bf6340c44f483870731b30d65"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripScheduleDraftRestartTest#prepareScheduleDraft-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripScheduleDraftRestartTest#prepareScheduleDraft-instrumentation.txt",
+      "sha256": "13e2d51877699e7b24ee43b9a59b8e4899e37fc839a52c0c8bfb3be06c510172"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripScheduleDraftRestartTest#recoverScheduleDraftInNewProcess-instrumentation.txt": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/LocalTripScheduleDraftRestartTest#recoverScheduleDraftInNewProcess-instrumentation.txt",
+      "sha256": "3265c1e2585f3a89b3ccd0b58e92e573a7e12595fe16172c69a4326e08d76f7f"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-booking-response-loss.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-booking-response-loss.json",
+      "sha256": "2a777557017eac69de45f97e94143ad3f4db1f9432b2a2c2bf8c4dbda61e5a57"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-booking-ui-response-loss.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-booking-ui-response-loss.json",
+      "sha256": "6b3a08e2e9495d28f3740cdc4d6a981fb3d31b6d8ab9385af544bc874c32fe04"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-confirmed-restart.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-confirmed-restart.json",
+      "sha256": "8913cbea3e1facb785a7b314f45edef1f1fa2d892367af5286b5d0a41e7afce2"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-emergency-contact.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-emergency-contact.json",
+      "sha256": "94de3f424ffe0fdfa5879c69a339aea9b954a66c15fabbbc32cbb68a98dc57c4"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-guardian-parent-verification.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-guardian-parent-verification.json",
+      "sha256": "d373fda49e890444058690bf2a17aabd7b68fcf285f38da5155d4c2976143eb0"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-network-recovery.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-network-recovery.json",
+      "sha256": "b5c2ea896efb23ad942d813521f0c48ad3d47cd00ec930ab9eb6164c531d88ba"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-notification-read-restart.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-notification-read-restart.json",
+      "sha256": "0b862fabfa3ac15bdf2633dae6470426739a1d30f12e6f22133d14633c10ac89"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-response-loss.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-response-loss.json",
+      "sha256": "ed0a263ff97ad9e940b7e68a714a45c6059b3fdb4a8a6d28427b4493e87c292f"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-ride-emergency.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-ride-emergency.json",
+      "sha256": "a39dd9205104a566382505816593a63a4137514df650a5b03605d31707aa9c3c"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-team-enrollment.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-team-enrollment.json",
+      "sha256": "dc70e22dc6e960c39f75ce04a3cb0589b791e07d1ae95070e77b5cbe0a652fc5"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-change-inputs.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-change-inputs.json",
+      "sha256": "929b4c3fcca1d897e8e8a209a51df13234e09512f22b2f62d8419f0ae7f81134"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-change-parent-confirmation.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-change-parent-confirmation.json",
+      "sha256": "b66fdadda11998fb551fbc402a8c336e06e3b8be555a4dd76564c6066e5594f7"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-change-schedule.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-change-schedule.json",
+      "sha256": "ea629054386f5c59daf03ade7407e061608507ad6e76f7b98578d54dd4c55cf3"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-consent-recovery.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-consent-recovery.json",
+      "sha256": "c51511190536ebf48987a088eccd086a6a290d51d1ec0d9396363a12e8520708"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-consent-restart.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-consent-restart.json",
+      "sha256": "b0cd9c60e159bcff27ea7d1b154bf008a1c1664248bbbee13291d6c9cf8d1eef"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-draft-restart.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-draft-restart.json",
+      "sha256": "51127d94d2a7db1009b2a25d7e8678dcb329945121fae49666ad138e287c50a1"
+    },
+    "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-schedule-draft-restart.json": {
+      "path": "outputs/local-ui-evidence/2334ae7d26c07538f25f2a9d1dc8ba6f/adb-pull-trip-schedule-draft-restart.json",
+      "sha256": "b605ed841e2735db7517c597d3adb66eebc652cf91623858be686c5adb4b1ab5"
+    },
+    "disposable-store-restore.json": {
+      "path": "outputs/store-review-screenshots/disposable-store-restore.json",
+      "sha256": "3ca860c3a97e3696efd28e3b0035b8324f3422a9eaf7e04f1dc1e5a09416b77f"
+    },
+    "host-shutdown/complete.json": {
+      "path": "outputs/focused-safety-ui/full-matrix/host-shutdown/complete.json",
+      "sha256": "6aea8fb8a2d0c773447a5b9e86606608287ca0a97aa2a76f9590b84ec509e72d"
+    }
+  }
+}

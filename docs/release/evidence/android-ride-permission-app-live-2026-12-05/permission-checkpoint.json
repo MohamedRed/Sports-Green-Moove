@@ -1,0 +1,11 @@
+{
+  "scope": "isolated-driver-permission-gate",
+  "projectId": "demo-sgm-local-qa",
+  "measuredAt": "2026-12-05T11:21:29.875Z",
+  "approvedFixtureBooking": true,
+  "fixtureActiveRidePresent": false,
+  "fixtureVehiclePointPresent": false,
+  "allOtherRootRecordsAndClaimsUnchanged": true,
+  "protectedRootRecordCount": 163,
+  "protectedAccountCount": 5
+}

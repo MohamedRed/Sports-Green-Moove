@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "checkedAt": "2026-12-05",
+  "sourceCommit": "c589695d853c9a32f181d13fe5c9c8c305bcc78a",
+  "runId": 47453769687,
+  "jobId": 145469625511,
+  "conclusion": "success",
+  "sdkBuild": "success",
+  "fixtureTests": "success",
+  "plannedCases": 11,
+  "passedCases": 11,
+  "failedCases": 0,
+  "deadlineMinutes": 50,
+  "disposal": "success",
+  "artifactCount": 0,
+  "newMedia": 0,
+  "sourceFixtureGateAccepted": true,
+  "nativeServiceIntegrationAccepted": false,
+  "physicalDeviceAccepted": false,
+  "releaseComplete": false,
+  "records": [
+    {
+      "file": "terminal-job.json",
+      "sha256": "40c3933b330735c2335435c48393e4d6d3cfa625f082b20aa164dc33fe5df7e0"
+    },
+    {
+      "file": "cases.json",
+      "sha256": "779698867748a8dbf769cdc8af9433d47f7981e0655b784ed1d904eb9c318f20"
+    },
+    {
+      "file": "selected-tests.txt",
+      "sha256": "12fc9ca9fed432237a658254256308ebcbbab98b60f715f26e24f3d88ff76f9c"
+    },
+    {
+      "file": "artifacts.json",
+      "sha256": "7a7cdeca2dbf2839a56f1d206cef74df40eb38973fe1536821291613f06c5197"
+    },
+    {
+      "file": "source-sha256.json",
+      "sha256": "565146e6ed1a12425f4dc6b84f9898dd9300404de09f9957d76498323f9bf592"
+    },
+    {
+      "file": "build-input-sha256.json",
+      "sha256": "b258993a8287373df35e2d63ef8baa19065adeec5001beb74105ac9b6f237ec1"
+    }
+  ]
+}

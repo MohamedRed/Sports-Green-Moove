@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-05T01:27:37.345Z",
+  "candidateCommit": "9b9c05290a07db94ac9711da437b7d526e6fc273",
+  "host": "https://us-central1-sports-green-moove-prod.cloudfunctions.net",
+  "browserOrigin": "https://sports-green-moove-prod.web.app",
+  "method": "OPTIONS",
+  "requestedMethod": "POST",
+  "requestedHeaders": [
+    "authorization",
+    "content-type"
+  ],
+  "observations": [
+    {
+      "endpoint": "startRide",
+      "status": 204,
+      "preflightAllowsOrigin": true
+    },
+    {
+      "endpoint": "getActiveRide",
+      "status": 204,
+      "preflightAllowsOrigin": true
+    },
+    {
+      "endpoint": "getEmergencyContact",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    },
+    {
+      "endpoint": "getCurrentChildRideEmergencyContact",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    },
+    {
+      "endpoint": "listReservations",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    },
+    {
+      "endpoint": "registerTeamPushDevice",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    },
+    {
+      "endpoint": "getChatConversation",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    },
+    {
+      "endpoint": "submitSupportReport",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    },
+    {
+      "endpoint": "getRidePaymentStatus",
+      "status": 404,
+      "preflightAllowsOrigin": false
+    }
+  ]
+}
